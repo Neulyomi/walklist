@@ -1,0 +1,1849 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generator": "WalkList Automated Network Harvester v2.0",
+    "region_name": "부산 서면·전포 중심가",
+    "harvested_at": "2026-10-14 16:43:48",
+    "count": 16,
+    "avg_score_100": 95.2,
+    "min_length_m": 100.0
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm_131872833",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.063803,
+            35.16043
+          ],
+          [
+            129.063809,
+            35.160089
+          ],
+          [
+            129.063814,
+            35.159753
+          ],
+          [
+            129.063819,
+            35.159377
+          ],
+          [
+            129.063825,
+            35.159028
+          ],
+          [
+            129.063828,
+            35.158858
+          ],
+          [
+            129.06383,
+            35.158668
+          ],
+          [
+            129.063833,
+            35.158496
+          ],
+          [
+            129.063836,
+            35.158288
+          ],
+          [
+            129.063849,
+            35.157815
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_131872833",
+        "street_name": "서전로37번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 291m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 290.8,
+        "center": [
+          129.063825,
+          35.15908
+        ],
+        "bbox": [
+          129.063803,
+          35.157815,
+          129.063849,
+          35.16043
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_131872841",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.064799,
+            35.157821
+          ],
+          [
+            129.064804,
+            35.158296
+          ],
+          [
+            129.064802,
+            35.158507
+          ],
+          [
+            129.0648,
+            35.158683
+          ],
+          [
+            129.064798,
+            35.158871
+          ],
+          [
+            129.064797,
+            35.159049
+          ],
+          [
+            129.064794,
+            35.159384
+          ],
+          [
+            129.06479,
+            35.159753
+          ],
+          [
+            129.064788,
+            35.160049
+          ],
+          [
+            129.064814,
+            35.160666
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_131872841",
+        "street_name": "서전로47번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 316m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 316.4,
+        "center": [
+          129.064799,
+          35.159108
+        ],
+        "bbox": [
+          129.064788,
+          35.157821,
+          129.064814,
+          35.160666
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_165581877",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062332,
+            35.159365
+          ],
+          [
+            129.062955,
+            35.15937
+          ],
+          [
+            129.063819,
+            35.159377
+          ],
+          [
+            129.064794,
+            35.159384
+          ],
+          [
+            129.065201,
+            35.159385
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_165581877",
+        "street_name": "전포대로255번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 261m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 260.8,
+        "center": [
+          129.06382,
+          35.159376
+        ],
+        "bbox": [
+          129.062332,
+          35.159365,
+          129.065201,
+          35.159385
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_165581880",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062961,
+            35.15901
+          ],
+          [
+            129.063825,
+            35.159028
+          ],
+          [
+            129.064797,
+            35.159049
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_165581880",
+        "street_name": "서전로37번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 167m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 167.0,
+        "center": [
+          129.063861,
+          35.159029
+        ],
+        "bbox": [
+          129.062961,
+          35.15901,
+          129.064797,
+          35.159049
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_165581884",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062968,
+            35.158655
+          ],
+          [
+            129.06383,
+            35.158668
+          ],
+          [
+            129.0648,
+            35.158683
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_165581884",
+        "street_name": "부산 서면·전포 중심가 생활보행로 165581884",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 167m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 166.6,
+        "center": [
+          129.063866,
+          35.158669
+        ],
+        "bbox": [
+          129.062968,
+          35.158655,
+          129.0648,
+          35.158683
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_432992245",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.054579,
+            35.164813
+          ],
+          [
+            129.054474,
+            35.164897
+          ],
+          [
+            129.053515,
+            35.166874
+          ],
+          [
+            129.05315,
+            35.16768
+          ],
+          [
+            129.053058,
+            35.167916
+          ],
+          [
+            129.052985,
+            35.168086
+          ],
+          [
+            129.052869,
+            35.16834
+          ],
+          [
+            129.052311,
+            35.169424
+          ],
+          [
+            129.052318,
+            35.169488
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_432992245",
+        "street_name": "부산시민공원 왕벚나무 산책길",
+        "highway_type": "footway",
+        "surface": "grass",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 산책로 (OSM highway=footway) (총연장 561m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.95,
+        "car_control_label": "산책로 (OSM highway=footway)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 561.0,
+        "center": [
+          129.053251,
+          35.167502
+        ],
+        "bbox": [
+          129.052311,
+          35.164813,
+          129.054579,
+          35.169488
+        ],
+        "highlight_tag": "#OSM수집 #footway #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 95.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_432993236",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.056337,
+            35.165951
+          ],
+          [
+            129.055595,
+            35.166237
+          ],
+          [
+            129.05546,
+            35.166321
+          ],
+          [
+            129.05523,
+            35.166461
+          ],
+          [
+            129.055031,
+            35.166658
+          ],
+          [
+            129.05502,
+            35.166672
+          ],
+          [
+            129.054844,
+            35.166876
+          ],
+          [
+            129.054764,
+            35.16704
+          ],
+          [
+            129.054714,
+            35.167185
+          ],
+          [
+            129.054696,
+            35.167282
+          ],
+          [
+            129.054657,
+            35.167487
+          ],
+          [
+            129.054661,
+            35.167528
+          ],
+          [
+            129.054671,
+            35.167628
+          ],
+          [
+            129.054685,
+            35.167762
+          ],
+          [
+            129.054718,
+            35.167899
+          ],
+          [
+            129.054755,
+            35.168022
+          ],
+          [
+            129.054778,
+            35.168086
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_432993236",
+        "street_name": "부산시민공원 역사의 길",
+        "highway_type": "footway",
+        "surface": "paved",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 산책로 (OSM highway=footway) (총연장 312m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.95,
+        "car_control_label": "산책로 (OSM highway=footway)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 312.1,
+        "center": [
+          129.054977,
+          35.167123
+        ],
+        "bbox": [
+          129.054657,
+          35.165951,
+          129.056337,
+          35.168086
+        ],
+        "highlight_tag": "#OSM수집 #footway #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 95.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_432993243",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.055304,
+            35.169318
+          ],
+          [
+            129.055417,
+            35.1691
+          ],
+          [
+            129.055584,
+            35.169034
+          ],
+          [
+            129.055723,
+            35.168933
+          ],
+          [
+            129.055781,
+            35.168862
+          ],
+          [
+            129.055809,
+            35.168828
+          ],
+          [
+            129.055895,
+            35.16867
+          ],
+          [
+            129.05592,
+            35.168558
+          ],
+          [
+            129.055957,
+            35.168378
+          ],
+          [
+            129.055992,
+            35.168193
+          ],
+          [
+            129.056012,
+            35.168092
+          ],
+          [
+            129.056036,
+            35.167961
+          ],
+          [
+            129.056119,
+            35.167524
+          ],
+          [
+            129.056147,
+            35.167376
+          ],
+          [
+            129.056163,
+            35.167293
+          ],
+          [
+            129.056249,
+            35.166835
+          ],
+          [
+            129.056278,
+            35.166684
+          ],
+          [
+            129.056341,
+            35.166373
+          ],
+          [
+            129.056343,
+            35.166253
+          ],
+          [
+            129.056345,
+            35.166122
+          ],
+          [
+            129.056335,
+            35.166021
+          ],
+          [
+            129.056337,
+            35.165951
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_432993243",
+        "street_name": "부산시민공원 말굽거리",
+        "highway_type": "footway",
+        "surface": "paved",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 산책로 (OSM highway=footway) (총연장 399m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.95,
+        "car_control_label": "산책로 (OSM highway=footway)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 399.0,
+        "center": [
+          129.056004,
+          35.167744
+        ],
+        "bbox": [
+          129.055304,
+          35.165951,
+          129.056345,
+          35.169318
+        ],
+        "highlight_tag": "#OSM수집 #footway #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 95.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_432993245",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062356,
+            35.167866
+          ],
+          [
+            129.062498,
+            35.167907
+          ],
+          [
+            129.062514,
+            35.168074
+          ],
+          [
+            129.062541,
+            35.168131
+          ],
+          [
+            129.062112,
+            35.168955
+          ],
+          [
+            129.061876,
+            35.1691
+          ],
+          [
+            129.061705,
+            35.16944
+          ],
+          [
+            129.061275,
+            35.170295
+          ],
+          [
+            129.061294,
+            35.170369
+          ],
+          [
+            129.061339,
+            35.170473
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_432993245",
+        "street_name": "부산시민공원 참여의 숲길",
+        "highway_type": "footway",
+        "surface": "paved",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 산책로 (OSM highway=footway) (총연장 330m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.95,
+        "car_control_label": "산책로 (OSM highway=footway)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 329.9,
+        "center": [
+          129.061951,
+          35.169061
+        ],
+        "bbox": [
+          129.061275,
+          35.167866,
+          129.062541,
+          35.170473
+        ],
+        "highlight_tag": "#OSM수집 #footway #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 95.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_492497975",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.063846,
+            35.156521
+          ],
+          [
+            129.063851,
+            35.156117
+          ],
+          [
+            129.063855,
+            35.155761
+          ],
+          [
+            129.063859,
+            35.155381
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_492497975",
+        "street_name": "서전로38번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 127m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 126.8,
+        "center": [
+          129.063853,
+          35.155945
+        ],
+        "bbox": [
+          129.063846,
+          35.155381,
+          129.063859,
+          35.156521
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_535863181",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062343,
+            35.158277
+          ],
+          [
+            129.062434,
+            35.158277
+          ],
+          [
+            129.062972,
+            35.158282
+          ],
+          [
+            129.063836,
+            35.158288
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_535863181",
+        "street_name": "동천로108번길",
+        "highway_type": "living_street",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 보행자 우선도로 (OSM highway=living_street) (총연장 136m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자 우선도로 (OSM highway=living_street)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 135.7,
+        "center": [
+          129.062896,
+          35.158281
+        ],
+        "bbox": [
+          129.062343,
+          35.158277,
+          129.063836,
+          35.158288
+        ],
+        "highlight_tag": "#OSM수집 #living_street #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 94.8,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_835987311",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.062356,
+            35.167866
+          ],
+          [
+            129.061595,
+            35.16785
+          ],
+          [
+            129.061099,
+            35.16787
+          ],
+          [
+            129.061024,
+            35.167875
+          ],
+          [
+            129.060517,
+            35.167909
+          ],
+          [
+            129.060302,
+            35.167924
+          ],
+          [
+            129.059785,
+            35.167989
+          ],
+          [
+            129.059729,
+            35.167994
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_835987311",
+        "street_name": "부산시민공원 자연의 숲길",
+        "highway_type": "footway",
+        "surface": "paved",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 산책로 (OSM highway=footway) (총연장 240m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 3.8,
+        "car_control": 0.95,
+        "car_control_label": "산책로 (OSM highway=footway)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 239.7,
+        "center": [
+          129.060801,
+          35.16791
+        ],
+        "bbox": [
+          129.059729,
+          35.16785,
+          129.062356,
+          35.167994
+        ],
+        "highlight_tag": "#OSM수집 #footway #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 95,
+        "score_precise": 95.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_1375601299",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.064943,
+            35.165116
+          ],
+          [
+            129.064836,
+            35.164974
+          ],
+          [
+            129.064937,
+            35.164923
+          ],
+          [
+            129.065011,
+            35.164885
+          ],
+          [
+            129.065046,
+            35.164868
+          ],
+          [
+            129.065114,
+            35.164833
+          ],
+          [
+            129.06518,
+            35.1648
+          ],
+          [
+            129.065228,
+            35.164806
+          ],
+          [
+            129.065281,
+            35.164946
+          ],
+          [
+            129.065157,
+            35.165009
+          ],
+          [
+            129.065146,
+            35.165015
+          ],
+          [
+            129.065135,
+            35.165
+          ],
+          [
+            129.065124,
+            35.164986
+          ],
+          [
+            129.065133,
+            35.164981
+          ],
+          [
+            129.065231,
+            35.164931
+          ],
+          [
+            129.065198,
+            35.164888
+          ],
+          [
+            129.065099,
+            35.164938
+          ],
+          [
+            129.065022,
+            35.164977
+          ],
+          [
+            129.065056,
+            35.165021
+          ],
+          [
+            129.065098,
+            35.164999
+          ],
+          [
+            129.065109,
+            35.165013
+          ],
+          [
+            129.065119,
+            35.165026
+          ],
+          [
+            129.065094,
+            35.165039
+          ],
+          [
+            129.065048,
+            35.165062
+          ],
+          [
+            129.064978,
+            35.165098
+          ],
+          [
+            129.064943,
+            35.165116
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_1375601299",
+        "street_name": "부산 서면·전포 중심가 보행자전용길 1375601299",
+        "highway_type": "pedestrian",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 완전 보행자 전용거리 (OSM highway=pedestrian) (총연장 163m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행자 전용거리 (OSM highway=pedestrian)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 163.0,
+        "center": [
+          129.065087,
+          35.164971
+        ],
+        "bbox": [
+          129.064836,
+          35.1648,
+          129.065281,
+          35.165116
+        ],
+        "highlight_tag": "#OSM수집 #pedestrian #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 96,
+        "score_precise": 96.0,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_1375601301",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.065584,
+            35.166126
+          ],
+          [
+            129.065546,
+            35.166078
+          ],
+          [
+            129.065509,
+            35.166032
+          ],
+          [
+            129.065544,
+            35.166019
+          ],
+          [
+            129.065654,
+            35.165978
+          ],
+          [
+            129.065751,
+            35.165942
+          ],
+          [
+            129.065793,
+            35.165926
+          ],
+          [
+            129.065867,
+            35.165898
+          ],
+          [
+            129.065918,
+            35.165879
+          ],
+          [
+            129.065952,
+            35.165918
+          ],
+          [
+            129.066006,
+            35.165983
+          ],
+          [
+            129.065949,
+            35.166003
+          ],
+          [
+            129.065926,
+            35.16601
+          ],
+          [
+            129.065742,
+            35.166073
+          ],
+          [
+            129.065584,
+            35.166126
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_1375601301",
+        "street_name": "부산 서면·전포 중심가 보행자전용길 1375601301",
+        "highway_type": "pedestrian",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 완전 보행자 전용거리 (OSM highway=pedestrian) (총연장 109m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행자 전용거리 (OSM highway=pedestrian)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 109.0,
+        "center": [
+          129.065755,
+          35.165999
+        ],
+        "bbox": [
+          129.065509,
+          35.165879,
+          129.066006,
+          35.166126
+        ],
+        "highlight_tag": "#OSM수집 #pedestrian #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 96,
+        "score_precise": 96.0,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_1375601303",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.066214,
+            35.166824
+          ],
+          [
+            129.065742,
+            35.166073
+          ],
+          [
+            129.065584,
+            35.166126
+          ],
+          [
+            129.066159,
+            35.166854
+          ],
+          [
+            129.066214,
+            35.166824
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_1375601303",
+        "street_name": "부산 서면·전포 중심가 보행자전용길 1375601303",
+        "highway_type": "pedestrian",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 완전 보행자 전용거리 (OSM highway=pedestrian) (총연장 212m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행자 전용거리 (OSM highway=pedestrian)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 211.8,
+        "center": [
+          129.065983,
+          35.16654
+        ],
+        "bbox": [
+          129.065584,
+          35.166073,
+          129.066214,
+          35.166854
+        ],
+        "highlight_tag": "#OSM수집 #pedestrian #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 96,
+        "score_precise": 96.0,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm_1375601304",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            129.066159,
+            35.166854
+          ],
+          [
+            129.066205,
+            35.166913
+          ],
+          [
+            129.066458,
+            35.166788
+          ],
+          [
+            129.067091,
+            35.167763
+          ],
+          [
+            129.067255,
+            35.167694
+          ],
+          [
+            129.067396,
+            35.16792
+          ],
+          [
+            129.067417,
+            35.167913
+          ],
+          [
+            129.067485,
+            35.167885
+          ],
+          [
+            129.066632,
+            35.166812
+          ],
+          [
+            129.066688,
+            35.166784
+          ],
+          [
+            129.066666,
+            35.166757
+          ],
+          [
+            129.066565,
+            35.166634
+          ],
+          [
+            129.066414,
+            35.166716
+          ],
+          [
+            129.06638,
+            35.166734
+          ],
+          [
+            129.066214,
+            35.166824
+          ],
+          [
+            129.066159,
+            35.166854
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm_1375601304",
+        "street_name": "부산 서면·전포 중심가 보행자전용길 1375601304",
+        "highway_type": "pedestrian",
+        "surface": "paving_stones",
+        "dong_name": "부산 서면·전포 중심가 도로망",
+        "vibe_desc": "OSM 도로망 데이터에서 자동 추출된 완전 보행자 전용거리 (OSM highway=pedestrian) (총연장 424m)",
+        "theme": "🚶 도로망·탐색",
+        "category": "local",
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행자 전용거리 (OSM highway=pedestrian)",
+        "slope_pct": 1.0,
+        "density_dist_m": 5.0,
+        "event_freq": 0.85,
+        "local_spot": 0.88,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "total_length_m": 424.0,
+        "center": [
+          129.066699,
+          35.167115
+        ],
+        "bbox": [
+          129.066159,
+          35.166634,
+          129.067485,
+          35.16792
+        ],
+        "highlight_tag": "#OSM수집 #pedestrian #자동추출",
+        "is_landmark": false,
+        "events_list": [
+          "OSM 자동 도로망 스크래퍼 추출 구간"
+        ],
+        "source": "OpenStreetMap Overpass API Automated Harvester",
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.865,
+        "sub_score_tra": 0.935,
+        "score_100": 96,
+        "score_precise": 96.0,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 보행권역",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 4.0,
+          "status": "황금 이격거리 (최적 5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        }
+      }
+    }
+  ]
+}

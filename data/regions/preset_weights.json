@@ -1,0 +1,61 @@
+{
+  "clusters": {
+    "healing": {
+      "id": "healing",
+      "label": "조용한 힐링형",
+      "icon": "🌲",
+      "weights": {
+        "env": 0.25,
+        "pop": 0.5,
+        "eve": 0.15,
+        "tra": 0.1
+      },
+      "weights_percent": {
+        "env": 25,
+        "pop": 50,
+        "eve": 15,
+        "tra": 10
+      },
+      "cluster_index": 1,
+      "desc": "도보환경 25% · 쾌적밀도 50% 중심의 고요한 숲·호수 산책"
+    },
+    "cafe": {
+      "id": "cafe",
+      "label": "감성 카페탐방형",
+      "icon": "☕",
+      "weights": {
+        "env": 0.3,
+        "pop": 0.2,
+        "eve": 0.25,
+        "tra": 0.25
+      },
+      "weights_percent": {
+        "env": 30,
+        "pop": 20,
+        "eve": 25,
+        "tra": 25
+      },
+      "cluster_index": 0,
+      "desc": "로컬 카페·상설 문화스팟 25% 중심의 골목투어"
+    },
+    "shopping": {
+      "id": "shopping",
+      "label": "활기찬 아이쇼핑형",
+      "icon": "🛍️",
+      "weights": {
+        "env": 0.2,
+        "pop": 0.1,
+        "eve": 0.3,
+        "tra": 0.4
+      },
+      "weights_percent": {
+        "env": 20,
+        "pop": 10,
+        "eve": 30,
+        "tra": 40
+      },
+      "cluster_index": 2,
+      "desc": "팝업스토어·이벤트 30% & 초역세권 40% 중심의 번화가 투어"
+    }
+  }
+}

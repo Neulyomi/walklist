@@ -1,0 +1,308 @@
+{
+  "version": "2.0.0",
+  "total_count": 295,
+  "target_regions": [
+    "seoul",
+    "incheon",
+    "gyeonggi",
+    "gangwon",
+    "daejeon",
+    "chungcheong",
+    "daegu",
+    "busan",
+    "gyeongsang",
+    "gwangju",
+    "jeolla",
+    "jeju"
+  ],
+  "regions": {
+    "seoul": {
+      "name_ko": "서울특별시",
+      "short_name": "서울",
+      "count": 50,
+      "avg_score_100": 64.7,
+      "bbox": [
+        126.734,
+        37.413,
+        127.269,
+        37.715
+      ],
+      "center": [
+        126.978,
+        37.5665
+      ],
+      "default_zoom": 12.5,
+      "geojson_url": "data/regions/seoul.geojson",
+      "landmark_count": 33,
+      "landmarks": [
+        "성수동 연무장길",
+        "익선동 한옥마을 골목",
+        "덕수궁 돌담길"
+      ]
+    },
+    "incheon": {
+      "name_ko": "인천광역시",
+      "short_name": "인천",
+      "count": 15,
+      "avg_score_100": 75.4,
+      "bbox": [
+        126.35,
+        37.3,
+        126.85,
+        37.65
+      ],
+      "center": [
+        126.65,
+        37.45
+      ],
+      "default_zoom": 11.5,
+      "geojson_url": "data/regions/incheon.geojson",
+      "landmark_count": 9,
+      "landmarks": [
+        "송도 센트럴파크 해수공원길",
+        "인천 개항장 근대문화거리",
+        "차이나타운 & 송월동 동화마을길"
+      ]
+    },
+    "gyeonggi": {
+      "name_ko": "경기도",
+      "short_name": "경기",
+      "count": 40,
+      "avg_score_100": 67.3,
+      "bbox": [
+        126.35,
+        36.85,
+        127.85,
+        38.3
+      ],
+      "center": [
+        127.1,
+        37.4
+      ],
+      "default_zoom": 10.5,
+      "geojson_url": "data/regions/gyeonggi.geojson",
+      "landmark_count": 32,
+      "landmarks": [
+        "수원 화성행궁 행리단길",
+        "판교 백현동 카페거리",
+        "분당 율동공원 호수산책로"
+      ]
+    },
+    "gangwon": {
+      "name_ko": "강원특별자치도",
+      "short_name": "강원",
+      "count": 18,
+      "avg_score_100": 69.7,
+      "bbox": [
+        127.0,
+        37.0,
+        129.4,
+        38.6
+      ],
+      "center": [
+        128.3,
+        37.75
+      ],
+      "default_zoom": 9.2,
+      "geojson_url": "data/regions/gangwon.geojson",
+      "landmark_count": 14,
+      "landmarks": [
+        "강릉 안목해변 커피거리",
+        "초당 순두부마을 해송숲길",
+        "경포호수 벚꽃·가시연습지 둘레길"
+      ]
+    },
+    "daejeon": {
+      "name_ko": "대전광역시",
+      "short_name": "대전",
+      "count": 12,
+      "avg_score_100": 71.8,
+      "bbox": [
+        127.25,
+        36.2,
+        127.55,
+        36.48
+      ],
+      "center": [
+        127.3845,
+        36.3504
+      ],
+      "default_zoom": 12.0,
+      "geojson_url": "data/regions/daejeon.geojson",
+      "landmark_count": 7,
+      "landmarks": [
+        "소제동 철도관사촌 카페거리",
+        "엑스포 수변공원 & 엑스포다리",
+        "한밭수목원 도심 숲길"
+      ]
+    },
+    "chungcheong": {
+      "name_ko": "충청·세종권",
+      "short_name": "충청",
+      "count": 12,
+      "avg_score_100": 82.0,
+      "bbox": [
+        126.15,
+        36.0,
+        128.2,
+        37.15
+      ],
+      "center": [
+        127.15,
+        36.6
+      ],
+      "default_zoom": 9.5,
+      "geojson_url": "data/regions/chungcheong.geojson",
+      "landmark_count": 10,
+      "landmarks": [
+        "세종 호수공원 & 국립세종수목원 산책로",
+        "세종 금강보행교(이응다리) 원형복층교",
+        "공주 제민천 생태하천 하숙마을길"
+      ]
+    },
+    "daegu": {
+      "name_ko": "대구광역시",
+      "short_name": "대구",
+      "count": 40,
+      "avg_score_100": 66.3,
+      "bbox": [
+        128.35,
+        35.6,
+        128.8,
+        36.05
+      ],
+      "center": [
+        128.6014,
+        35.8714
+      ],
+      "default_zoom": 12.5,
+      "geojson_url": "data/regions/daegu.geojson",
+      "landmark_count": 21,
+      "landmarks": [
+        "수성못 수변산책로",
+        "봉산문화거리",
+        "김광석 다시그리기길"
+      ]
+    },
+    "busan": {
+      "name_ko": "부산광역시",
+      "short_name": "부산",
+      "count": 40,
+      "avg_score_100": 66.5,
+      "bbox": [
+        128.75,
+        34.9,
+        129.35,
+        35.4
+      ],
+      "center": [
+        129.0756,
+        35.1796
+      ],
+      "default_zoom": 12.0,
+      "geojson_url": "data/regions/busan.geojson",
+      "landmark_count": 27,
+      "landmarks": [
+        "광안리 해변보행로",
+        "해운대 구남로 문화광장",
+        "전포 카페거리"
+      ]
+    },
+    "gyeongsang": {
+      "name_ko": "경상·영남권",
+      "short_name": "경상",
+      "count": 18,
+      "avg_score_100": 78.3,
+      "bbox": [
+        127.8,
+        34.6,
+        129.6,
+        37.15
+      ],
+      "center": [
+        128.8,
+        35.8
+      ],
+      "default_zoom": 9.0,
+      "geojson_url": "data/regions/gyeongsang.geojson",
+      "landmark_count": 16,
+      "landmarks": [
+        "경주 황리단길 한옥카페거리",
+        "경주 대릉원 돌담길 & 포토존",
+        "경주 동궁과 월지 & 첨성대 야경길"
+      ]
+    },
+    "gwangju": {
+      "name_ko": "광주광역시",
+      "short_name": "광주",
+      "count": 12,
+      "avg_score_100": 78.4,
+      "bbox": [
+        126.65,
+        35.05,
+        127.05,
+        35.25
+      ],
+      "center": [
+        126.8526,
+        35.1595
+      ],
+      "default_zoom": 12.0,
+      "geojson_url": "data/regions/gwangju.geojson",
+      "landmark_count": 9,
+      "landmarks": [
+        "동명동 동리단길 카페거리",
+        "양림동 펭귄마을 근대역사문화길",
+        "국립아시아문화전당(ACC) 하늘마당길"
+      ]
+    },
+    "jeolla": {
+      "name_ko": "전라·호남권",
+      "short_name": "전라",
+      "count": 18,
+      "avg_score_100": 80.6,
+      "bbox": [
+        125.8,
+        34.2,
+        127.9,
+        36.15
+      ],
+      "center": [
+        127.15,
+        35.3
+      ],
+      "default_zoom": 9.2,
+      "geojson_url": "data/regions/jeolla.geojson",
+      "landmark_count": 15,
+      "landmarks": [
+        "전주 한옥마을 경기전 돌담길",
+        "전주 객사 객리단길",
+        "전주 덕진공원 연화교 수변산책로"
+      ]
+    },
+    "jeju": {
+      "name_ko": "제주특별자치도",
+      "short_name": "제주",
+      "count": 20,
+      "avg_score_100": 68.5,
+      "bbox": [
+        126.1,
+        33.15,
+        126.98,
+        33.6
+      ],
+      "center": [
+        126.5312,
+        33.4996
+      ],
+      "default_zoom": 11.0,
+      "geojson_url": "data/regions/jeju.geojson",
+      "landmark_count": 19,
+      "landmarks": [
+        "애월 한담해안산책로",
+        "종달리 수국마을 돌담길",
+        "서귀포 이중섭 문화거리"
+      ]
+    }
+  }
+}
