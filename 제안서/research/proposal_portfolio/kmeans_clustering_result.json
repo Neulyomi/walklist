@@ -1,0 +1,68 @@
+{
+  "optimal_k": 3,
+  "k_metrics": [
+    {
+      "k": 2,
+      "sse": 792310.3887661938,
+      "silhouette": 0.27467677894632714
+    },
+    {
+      "k": 3,
+      "sse": 648755.3875949809,
+      "silhouette": 0.27007226823376623
+    },
+    {
+      "k": 4,
+      "sse": 570416.2556818138,
+      "silhouette": 0.2610548904497454
+    },
+    {
+      "k": 5,
+      "sse": 455330.1383581073,
+      "silhouette": 0.31859513768620434
+    },
+    {
+      "k": 6,
+      "sse": 436135.50975568744,
+      "silhouette": 0.27142747697393416
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": 0,
+      "count": 340692,
+      "pct": 34.1,
+      "avg_age": 48.8,
+      "pct_male": 100.0,
+      "top_family_type": "배우자와 거주 (30.7%)",
+      "feat_nature": 0.526,
+      "feat_urban": 0.306,
+      "feat_family_safe": 0.495,
+      "feat_transit": 0.414
+    },
+    {
+      "cluster": 1,
+      "count": 313732,
+      "pct": 31.4,
+      "avg_age": 49.5,
+      "pct_male": 49.4,
+      "top_family_type": "배우자·자녀와 거주 (86.2%)",
+      "feat_nature": 0.575,
+      "feat_urban": 0.309,
+      "feat_family_safe": 0.647,
+      "feat_transit": 0.426
+    },
+    {
+      "cluster": 2,
+      "count": 345576,
+      "pct": 34.6,
+      "avg_age": 53.5,
+      "pct_male": 0.0,
+      "top_family_type": "배우자와 거주 (29.4%)",
+      "feat_nature": 0.563,
+      "feat_urban": 0.342,
+      "feat_family_safe": 0.507,
+      "feat_transit": 0.425
+    }
+  ]
+}

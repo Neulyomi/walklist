@@ -1,0 +1,2636 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sido_code": "jeolla",
+    "name_ko": "전라·호남권",
+    "short_name": "전라",
+    "count": 18,
+    "avg_score_100": 80.6,
+    "bbox": [
+      125.8,
+      34.2,
+      127.9,
+      36.15
+    ],
+    "center": [
+      127.15,
+      35.3
+    ],
+    "default_zoom": 9.2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "jeolla_jeonju_hanok",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1544,
+              35.81525
+            ],
+            [
+              127.15388,
+              35.81672
+            ],
+            [
+              127.15245,
+              35.8178
+            ],
+            [
+              127.1505,
+              35.81819
+            ],
+            [
+              127.14855,
+              35.8178
+            ],
+            [
+              127.14712,
+              35.81672
+            ],
+            [
+              127.1466,
+              35.81525
+            ],
+            [
+              127.14712,
+              35.81378
+            ],
+            [
+              127.14855,
+              35.8127
+            ],
+            [
+              127.1505,
+              35.81231
+            ],
+            [
+              127.15245,
+              35.8127
+            ],
+            [
+              127.15388,
+              35.81378
+            ],
+            [
+              127.1544,
+              35.81525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_jeonju_hanok",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "전주시",
+        "dong": "풍남동",
+        "dong_name": "전라 풍남동",
+        "street_name": "전주 한옥마을 경기전 돌담길",
+        "vibe_desc": "700채 한옥 처마 곡선과 태조 이성계의 어진을 모신 경기전의 고즈넉한 돌담",
+        "theme": "🏛️ 한옥·경기전",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#전주한옥마을 #경기전돌담길 #전통한옥체험",
+        "events_list": [
+          "전주 한지문화축제",
+          "전주문화재야행"
+        ],
+        "center": [
+          127.1505,
+          35.815233
+        ],
+        "bbox": [
+          127.148,
+          35.8135,
+          127.153,
+          35.817
+        ],
+        "total_length_m": 595.6,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 전통마을길",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.0,
+        "event_freq": 0.98,
+        "local_spot": 0.98,
+        "spots_per_100m": 8.4,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 12,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.98,
+        "sub_score_tra": 0.984,
+        "score_100": 80,
+        "score_precise": 80.1,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.98,
+          "s_local_spot": 0.98
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.148,
+            35.8135
+          ],
+          [
+            127.1505,
+            35.8152
+          ],
+          [
+            127.153,
+            35.817
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_jeonju_gaekridan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1464,
+              35.81915
+            ],
+            [
+              127.14588,
+              35.82057
+            ],
+            [
+              127.14445,
+              35.82161
+            ],
+            [
+              127.1425,
+              35.82199
+            ],
+            [
+              127.14055,
+              35.82161
+            ],
+            [
+              127.13912,
+              35.82057
+            ],
+            [
+              127.1386,
+              35.81915
+            ],
+            [
+              127.13912,
+              35.81773
+            ],
+            [
+              127.14055,
+              35.81669
+            ],
+            [
+              127.1425,
+              35.81631
+            ],
+            [
+              127.14445,
+              35.81669
+            ],
+            [
+              127.14588,
+              35.81773
+            ],
+            [
+              127.1464,
+              35.81915
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_jeonju_gaekridan",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "전주시",
+        "dong": "고사동",
+        "dong_name": "전라 고사동",
+        "street_name": "전주 객사 객리단길",
+        "vibe_desc": "전주 객사 옆 구도심을 젊은 셰프들의 퓨전 다이닝과 트렌디한 카페로 채운 거리",
+        "theme": "🍽️ 객리단길·다이닝",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#전주객리단길 #전주객사 #감성다이닝",
+        "events_list": [
+          "전주국제영화제 거리축제"
+        ],
+        "center": [
+          127.1425,
+          35.8191
+        ],
+        "bbox": [
+          127.14,
+          35.8175,
+          127.145,
+          35.8208
+        ],
+        "total_length_m": 581.9,
+        "width_m": 3.8,
+        "car_control": 0.88,
+        "car_control_label": "보행자우선 맛집골목",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.2,
+        "event_freq": 0.94,
+        "local_spot": 0.98,
+        "spots_per_100m": 10.0,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 10,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 0.958,
+        "sub_score_pop": 0.906,
+        "sub_score_eve": 0.96,
+        "sub_score_tra": 0.984,
+        "score_100": 77,
+        "score_precise": 77.0,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.88,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.2,
+          "sigma": 1.8,
+          "status": "도란도란 (5.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.98
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.14,
+            35.8175
+          ],
+          [
+            127.1425,
+            35.819
+          ],
+          [
+            127.145,
+            35.8208
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_jeonju_weridan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1504,
+              35.816
+            ],
+            [
+              127.14988,
+              35.81735
+            ],
+            [
+              127.14845,
+              35.81833
+            ],
+            [
+              127.1465,
+              35.81869
+            ],
+            [
+              127.14455,
+              35.81833
+            ],
+            [
+              127.14312,
+              35.81735
+            ],
+            [
+              127.1426,
+              35.816
+            ],
+            [
+              127.14312,
+              35.81466
+            ],
+            [
+              127.14455,
+              35.81367
+            ],
+            [
+              127.1465,
+              35.81331
+            ],
+            [
+              127.14845,
+              35.81367
+            ],
+            [
+              127.14988,
+              35.81466
+            ],
+            [
+              127.1504,
+              35.816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_jeonju_weridan",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "전주시",
+        "dong": "중앙동",
+        "dong_name": "전라 중앙동",
+        "street_name": "전주 웨딩거리 웨리단길",
+        "vibe_desc": "옛 웨딩드레스 거리에 감각적인 에스프레소 바와 와인 비스트로가 깃든 골목",
+        "theme": "☕ 에스프레소·와인",
+        "category": "local",
+        "is_landmark": false,
+        "highlight_tag": "#웨리단길 #웨딩거리카페 #전주감성골목",
+        "events_list": [
+          "웨리단길 골목마켓"
+        ],
+        "center": [
+          127.1465,
+          35.816
+        ],
+        "bbox": [
+          127.144,
+          35.8145,
+          127.149,
+          35.8175
+        ],
+        "total_length_m": 560.8,
+        "width_m": 3.6,
+        "car_control": 0.9,
+        "car_control_label": "보행우선 감성골목",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.8,
+        "event_freq": 0.88,
+        "local_spot": 0.95,
+        "spots_per_100m": 7.1,
+        "linear_spot_score": 0.8915,
+        "cafe_interval_m": 14,
+        "transit_walk_min": 2.8,
+        "transit_diversity": 0.95,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.915,
+        "sub_score_tra": 0.98,
+        "score_100": 84,
+        "score_precise": 84.3,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 2.8
+        },
+        "line_coords": [
+          [
+            127.144,
+            35.8145
+          ],
+          [
+            127.1465,
+            35.816
+          ],
+          [
+            127.149,
+            35.8175
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_jeonju_deokjin",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1254,
+              35.84835
+            ],
+            [
+              127.12488,
+              35.84987
+            ],
+            [
+              127.12345,
+              35.85098
+            ],
+            [
+              127.1215,
+              35.85139
+            ],
+            [
+              127.11955,
+              35.85098
+            ],
+            [
+              127.11812,
+              35.84987
+            ],
+            [
+              127.1176,
+              35.84835
+            ],
+            [
+              127.11812,
+              35.84683
+            ],
+            [
+              127.11955,
+              35.84572
+            ],
+            [
+              127.1215,
+              35.84531
+            ],
+            [
+              127.12345,
+              35.84572
+            ],
+            [
+              127.12488,
+              35.84683
+            ],
+            [
+              127.1254,
+              35.84835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_jeonju_deokjin",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "전주시",
+        "dong": "덕진동",
+        "dong_name": "전라 덕진동",
+        "street_name": "전주 덕진공원 연화교 수변산책로",
+        "vibe_desc": "호수를 뒤덮는 거대한 연꽃 군락과 새로 지은 한옥 연화정 도서관을 잇는 목교길",
+        "theme": "🪷 연꽃·한옥도서관",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#덕진공원 #연화정도서관 #연꽃호수산책",
+        "events_list": [
+          "덕진공원 연꽃축제"
+        ],
+        "center": [
+          127.1215,
+          35.8484
+        ],
+        "bbox": [
+          127.119,
+          35.8465,
+          127.124,
+          35.8502
+        ],
+        "total_length_m": 610.7,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.5,
+        "event_freq": 0.92,
+        "local_spot": 0.88,
+        "spots_per_100m": 3.9,
+        "linear_spot_score": 0.4912,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.9,
+        "sub_score_tra": 0.951,
+        "score_100": 87,
+        "score_precise": 86.9,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.5,
+          "sigma": 0.0,
+          "status": "오순도순 (7.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.94,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.119,
+            35.8465
+          ],
+          [
+            127.1215,
+            35.8485
+          ],
+          [
+            127.124,
+            35.8502
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_gunsan_modern",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7094,
+              35.98825
+            ],
+            [
+              126.70888,
+              35.98972
+            ],
+            [
+              126.70745,
+              35.9908
+            ],
+            [
+              126.7055,
+              35.99119
+            ],
+            [
+              126.70355,
+              35.9908
+            ],
+            [
+              126.70212,
+              35.98972
+            ],
+            [
+              126.7016,
+              35.98825
+            ],
+            [
+              126.70212,
+              35.98678
+            ],
+            [
+              126.70355,
+              35.9857
+            ],
+            [
+              126.7055,
+              35.98531
+            ],
+            [
+              126.70745,
+              35.9857
+            ],
+            [
+              126.70888,
+              35.98678
+            ],
+            [
+              126.7094,
+              35.98825
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_gunsan_modern",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "군산시",
+        "dong": "장미동",
+        "dong_name": "전라 장미동",
+        "street_name": "군산 시간여행마을 근대역사거리",
+        "vibe_desc": "초원사진관, 히로쓰 가옥, 옛 군산세관을 걸으며 타임머신을 타는 1930년대 감성길",
+        "theme": "📷 근대역사·초원사진관",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#군산근대역사거리 #초원사진관 #히로쓰가옥",
+        "events_list": [
+          "군산 시간여행축제"
+        ],
+        "center": [
+          126.7055,
+          35.988233
+        ],
+        "bbox": [
+          126.703,
+          35.9865,
+          126.708,
+          35.99
+        ],
+        "total_length_m": 594.9,
+        "width_m": 4.5,
+        "car_control": 0.9,
+        "car_control_label": "보행자우선 역사특화거리",
+        "slope_pct": 0.3,
+        "density_dist_m": 5.6,
+        "event_freq": 0.95,
+        "local_spot": 0.95,
+        "spots_per_100m": 6.7,
+        "linear_spot_score": 0.8405,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.9756,
+        "sub_score_eve": 0.95,
+        "sub_score_tra": 0.968,
+        "score_100": 84,
+        "score_precise": 84.3,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.6,
+          "sigma": 1.8,
+          "status": "도란도란 (5.6m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            126.703,
+            35.9865
+          ],
+          [
+            126.7055,
+            35.9882
+          ],
+          [
+            126.708,
+            35.99
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_gunsan_railroad",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7364,
+              35.98125
+            ],
+            [
+              126.73588,
+              35.98272
+            ],
+            [
+              126.73445,
+              35.9838
+            ],
+            [
+              126.7325,
+              35.98419
+            ],
+            [
+              126.73055,
+              35.9838
+            ],
+            [
+              126.72912,
+              35.98272
+            ],
+            [
+              126.7286,
+              35.98125
+            ],
+            [
+              126.72912,
+              35.97978
+            ],
+            [
+              126.73055,
+              35.9787
+            ],
+            [
+              126.7325,
+              35.97831
+            ],
+            [
+              126.73445,
+              35.9787
+            ],
+            [
+              126.73588,
+              35.97978
+            ],
+            [
+              126.7364,
+              35.98125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_gunsan_railroad",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "군산시",
+        "dong": "경암동",
+        "dong_name": "전라 경암동",
+        "street_name": "군산 경암동 철길마을",
+        "vibe_desc": "판잣집 사이를 아슬아슬하게 통과하던 옛 기찻길을 따라 달고나와 교복체험을 즐기는 길",
+        "theme": "🚂 철길·추억",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#경암동철길마을 #달고나체험 #옛날교복",
+        "events_list": [
+          "철길 레트로 축제"
+        ],
+        "center": [
+          126.7325,
+          35.981233
+        ],
+        "bbox": [
+          126.73,
+          35.9795,
+          126.735,
+          35.983
+        ],
+        "total_length_m": 594.9,
+        "width_m": 3.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 철길",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.8,
+        "event_freq": 0.92,
+        "local_spot": 0.94,
+        "spots_per_100m": 8.4,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 12,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8007,
+        "sub_score_eve": 0.93,
+        "sub_score_tra": 0.943,
+        "score_100": 65,
+        "score_precise": 65.4,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.8,
+          "sigma": 1.8,
+          "status": "북적북적 (4.8m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.94
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.73,
+            35.9795
+          ],
+          [
+            126.7325,
+            35.9812
+          ],
+          [
+            126.735,
+            35.983
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_iksan_agape",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9324,
+              36.0125
+            ],
+            [
+              126.93188,
+              36.0141
+            ],
+            [
+              126.93045,
+              36.01526
+            ],
+            [
+              126.9285,
+              36.01569
+            ],
+            [
+              126.92655,
+              36.01526
+            ],
+            [
+              126.92512,
+              36.0141
+            ],
+            [
+              126.9246,
+              36.0125
+            ],
+            [
+              126.92512,
+              36.01091
+            ],
+            [
+              126.92655,
+              36.00974
+            ],
+            [
+              126.9285,
+              36.00931
+            ],
+            [
+              126.93045,
+              36.00974
+            ],
+            [
+              126.93188,
+              36.01091
+            ],
+            [
+              126.9324,
+              36.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_iksan_agape",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "익산시",
+        "dong": "황등면",
+        "dong_name": "전라 황등면",
+        "street_name": "익산 아가페정원 메타세쿼이아길",
+        "vibe_desc": "하늘 높이 솟은 40m 메타세쿼이아 숲길이 비밀의 정원처럼 펼쳐지는 힐링 명소",
+        "theme": "🌲 메타세쿼이아·비밀정원",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#익산아가페정원 #메타세쿼이아길 #비밀의정원",
+        "events_list": [
+          "정원 힐링 페스타"
+        ],
+        "center": [
+          126.9285,
+          36.0125
+        ],
+        "bbox": [
+          126.926,
+          36.0105,
+          126.931,
+          36.0145
+        ],
+        "total_length_m": 632.5,
+        "width_m": 4.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 정원 보행로",
+        "slope_pct": 0.2,
+        "density_dist_m": 8.5,
+        "event_freq": 0.85,
+        "local_spot": 0.82,
+        "spots_per_100m": 2.5,
+        "linear_spot_score": 0.3162,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.8,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.835,
+        "sub_score_tra": 0.77,
+        "score_100": 64,
+        "score_precise": 63.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.5,
+          "sigma": 0.0,
+          "status": "설렁설렁 (8.5m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.82
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.8,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            126.926,
+            36.0105
+          ],
+          [
+            126.9285,
+            36.0125
+          ],
+          [
+            126.931,
+            36.0145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_yeosu_jongpo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.7469,
+              34.73925
+            ],
+            [
+              127.74634,
+              34.74072
+            ],
+            [
+              127.74483,
+              34.7418
+            ],
+            [
+              127.74275,
+              34.74219
+            ],
+            [
+              127.74067,
+              34.7418
+            ],
+            [
+              127.73916,
+              34.74072
+            ],
+            [
+              127.7386,
+              34.73925
+            ],
+            [
+              127.73916,
+              34.73778
+            ],
+            [
+              127.74067,
+              34.7367
+            ],
+            [
+              127.74275,
+              34.73631
+            ],
+            [
+              127.74483,
+              34.7367
+            ],
+            [
+              127.74634,
+              34.73778
+            ],
+            [
+              127.7469,
+              34.73925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_yeosu_jongpo",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "여수시",
+        "dong": "종화동",
+        "dong_name": "전라 종화동",
+        "street_name": "여수 종포 해양공원 & 하멜등대 낭만로드",
+        "vibe_desc": "여수 밤바다 낭만포차와 빨간 하멜등대, 거북선대교 조명이 반짝이는 밤 산책로",
+        "theme": "🌉 여수밤바다·하멜등대",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#여수밤바다 #종포해양공원 #하멜등대야경",
+        "events_list": [
+          "여수 밤바다 불꽃축제",
+          "해양공원 버스킹"
+        ],
+        "center": [
+          127.742667,
+          34.739233
+        ],
+        "bbox": [
+          127.74,
+          34.7375,
+          127.7455,
+          34.741
+        ],
+        "total_length_m": 635.9,
+        "width_m": 6.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 해안공원 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.5,
+        "event_freq": 0.98,
+        "local_spot": 0.96,
+        "spots_per_100m": 7.1,
+        "linear_spot_score": 0.8845,
+        "cafe_interval_m": 14,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9622,
+        "sub_score_eve": 0.97,
+        "sub_score_tra": 0.968,
+        "score_100": 91,
+        "score_precise": 91.2,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 산책로",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.5,
+          "sigma": 1.8,
+          "status": "도란도란 (5.5m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.98,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.74,
+            34.7375
+          ],
+          [
+            127.7425,
+            34.7392
+          ],
+          [
+            127.7455,
+            34.741
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_yeosu_gosodong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.7424,
+              34.74125
+            ],
+            [
+              127.74188,
+              34.74272
+            ],
+            [
+              127.74045,
+              34.7438
+            ],
+            [
+              127.7385,
+              34.74419
+            ],
+            [
+              127.73655,
+              34.7438
+            ],
+            [
+              127.73512,
+              34.74272
+            ],
+            [
+              127.7346,
+              34.74125
+            ],
+            [
+              127.73512,
+              34.73978
+            ],
+            [
+              127.73655,
+              34.7387
+            ],
+            [
+              127.7385,
+              34.73831
+            ],
+            [
+              127.74045,
+              34.7387
+            ],
+            [
+              127.74188,
+              34.73978
+            ],
+            [
+              127.7424,
+              34.74125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_yeosu_gosodong",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "여수시",
+        "dong": "고소동",
+        "dong_name": "전라 고소동",
+        "street_name": "여수 고소동 천사벽화마을 오션뷰길",
+        "vibe_desc": "돌산대교와 장군도를 굽어보는 언덕배기 벽화골목과 루프탑 오션뷰 카페촌",
+        "theme": "🎨 벽화·오션뷰루프탑",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#고소동벽화마을 #여수오션뷰카페 #장군도전망",
+        "events_list": [
+          "고소동 골목투어"
+        ],
+        "center": [
+          127.7385,
+          34.741233
+        ],
+        "bbox": [
+          127.736,
+          34.7395,
+          127.741,
+          34.743
+        ],
+        "total_length_m": 600.2,
+        "width_m": 3.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 골목 보행전용길",
+        "slope_pct": 3.5,
+        "density_dist_m": 6.2,
+        "event_freq": 0.9,
+        "local_spot": 0.96,
+        "spots_per_100m": 8.3,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 12,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.88,
+        "sub_score_env": 0.9375,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.93,
+        "sub_score_tra": 0.902,
+        "score_100": 74,
+        "score_precise": 74.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 0.8571,
+          "s_car": 1.0,
+          "s_slope": 0.9583
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.88,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.736,
+            34.7395
+          ],
+          [
+            127.7385,
+            34.7412
+          ],
+          [
+            127.741,
+            34.743
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_yeosu_yeulmaru",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.6759,
+              34.7525
+            ],
+            [
+              127.67534,
+              34.75409
+            ],
+            [
+              127.67383,
+              34.75526
+            ],
+            [
+              127.67175,
+              34.75569
+            ],
+            [
+              127.66967,
+              34.75526
+            ],
+            [
+              127.66816,
+              34.75409
+            ],
+            [
+              127.6676,
+              34.7525
+            ],
+            [
+              127.66816,
+              34.7509
+            ],
+            [
+              127.66967,
+              34.74974
+            ],
+            [
+              127.67175,
+              34.74931
+            ],
+            [
+              127.67383,
+              34.74974
+            ],
+            [
+              127.67534,
+              34.7509
+            ],
+            [
+              127.6759,
+              34.7525
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_yeosu_yeulmaru",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "여수시",
+        "dong": "웅천동",
+        "dong_name": "전라 웅천동",
+        "street_name": "여수 웅천 예울마루 예술산책로",
+        "vibe_desc": "도미니크 페로가 설계한 지붕 위 잔디밭과 예술의 섬 장도를 잇는 진섬다리길",
+        "theme": "🏝️ 예술의섬·장도",
+        "category": "culture",
+        "is_landmark": false,
+        "highlight_tag": "#예울마루 #장도예술의섬 #웅천마리나뷰",
+        "events_list": [
+          "예울마루 야외 페스티벌"
+        ],
+        "center": [
+          127.671667,
+          34.7525
+        ],
+        "bbox": [
+          127.669,
+          34.7505,
+          127.6745,
+          34.7545
+        ],
+        "total_length_m": 671.7,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 예술공원",
+        "slope_pct": 1.0,
+        "density_dist_m": 8.0,
+        "event_freq": 0.92,
+        "local_spot": 0.88,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.5024,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 4.5,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.9,
+        "sub_score_tra": 0.877,
+        "score_100": 79,
+        "score_precise": 79.3,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.0,
+          "sigma": 0.0,
+          "status": "오순도순 (8.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.875,
+          "s_diversity": 0.88,
+          "transit_walk_min": 4.5
+        },
+        "line_coords": [
+          [
+            127.669,
+            34.7505
+          ],
+          [
+            127.6715,
+            34.7525
+          ],
+          [
+            127.6745,
+            34.7545
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_suncheon_garden",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.5139,
+              34.9315
+            ],
+            [
+              127.51334,
+              34.9331
+            ],
+            [
+              127.51183,
+              34.93426
+            ],
+            [
+              127.50975,
+              34.93469
+            ],
+            [
+              127.50767,
+              34.93426
+            ],
+            [
+              127.50616,
+              34.9331
+            ],
+            [
+              127.5056,
+              34.9315
+            ],
+            [
+              127.50616,
+              34.9299
+            ],
+            [
+              127.50767,
+              34.92874
+            ],
+            [
+              127.50975,
+              34.92831
+            ],
+            [
+              127.51183,
+              34.92874
+            ],
+            [
+              127.51334,
+              34.9299
+            ],
+            [
+              127.5139,
+              34.9315
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_suncheon_garden",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "순천시",
+        "dong": "오천동",
+        "dong_name": "전라 오천동",
+        "street_name": "순천만 국가정원 호수정원길",
+        "vibe_desc": "세계적인 정원 디자이너 찰스 젱스가 빚어낸 봉화언덕과 순천호를 걷는 국가정원길",
+        "theme": "🌷 국가정원·호수언덕",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#순천만국가정원 #봉화언덕 #세계정원투어",
+        "events_list": [
+          "순천만 정원박람회"
+        ],
+        "center": [
+          127.509667,
+          34.9315
+        ],
+        "bbox": [
+          127.507,
+          34.9295,
+          127.5125,
+          34.9335
+        ],
+        "total_length_m": 670.9,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 정원길",
+        "slope_pct": 0.4,
+        "density_dist_m": 7.8,
+        "event_freq": 0.98,
+        "local_spot": 0.9,
+        "spots_per_100m": 3.3,
+        "linear_spot_score": 0.4099,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.94,
+        "sub_score_tra": 0.951,
+        "score_100": 91,
+        "score_precise": 91.2,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 산책로",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.8,
+          "sigma": 0.0,
+          "status": "오순도순 (7.8m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.98,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.94,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.507,
+            34.9295
+          ],
+          [
+            127.5095,
+            34.9315
+          ],
+          [
+            127.5125,
+            34.9335
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_suncheon_wetland",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.5164,
+              34.8865
+            ],
+            [
+              127.51588,
+              34.88809
+            ],
+            [
+              127.51445,
+              34.88926
+            ],
+            [
+              127.5125,
+              34.88969
+            ],
+            [
+              127.51055,
+              34.88926
+            ],
+            [
+              127.50912,
+              34.88809
+            ],
+            [
+              127.5086,
+              34.8865
+            ],
+            [
+              127.50912,
+              34.8849
+            ],
+            [
+              127.51055,
+              34.88374
+            ],
+            [
+              127.5125,
+              34.88331
+            ],
+            [
+              127.51445,
+              34.88374
+            ],
+            [
+              127.51588,
+              34.8849
+            ],
+            [
+              127.5164,
+              34.8865
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_suncheon_wetland",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "순천시",
+        "dong": "대대동",
+        "dong_name": "전라 대대동",
+        "street_name": "순천만습지 갈대밭 데크산책로",
+        "vibe_desc": "끝없이 펼쳐지는 5.4㎢ 갈대밭 사이 목재 데크와 칠면초 붉은 융단을 걷는 생태길",
+        "theme": "🌾 갈대밭·용산전망대",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#순천만습지 #순천만갈대밭 #용산전망대일몰",
+        "events_list": [
+          "순천만 갈대축제"
+        ],
+        "center": [
+          127.5125,
+          34.8865
+        ],
+        "bbox": [
+          127.51,
+          34.8845,
+          127.515,
+          34.8885
+        ],
+        "total_length_m": 637.0,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 생태탐방 보행데크",
+        "slope_pct": 0.2,
+        "density_dist_m": 8.5,
+        "event_freq": 0.94,
+        "local_spot": 0.82,
+        "spots_per_100m": 2.8,
+        "linear_spot_score": 0.3532,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.84,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.88,
+        "sub_score_tra": 0.836,
+        "score_100": 74,
+        "score_precise": 73.5,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.5,
+          "sigma": 0.0,
+          "status": "설렁설렁 (8.5m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.82
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.84,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            127.51,
+            34.8845
+          ],
+          [
+            127.5125,
+            34.8865
+          ],
+          [
+            127.515,
+            34.8885
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_damyang_juknokwon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9894,
+              35.3255
+            ],
+            [
+              126.98888,
+              35.3271
+            ],
+            [
+              126.98745,
+              35.32826
+            ],
+            [
+              126.9855,
+              35.32869
+            ],
+            [
+              126.98355,
+              35.32826
+            ],
+            [
+              126.98212,
+              35.3271
+            ],
+            [
+              126.9816,
+              35.3255
+            ],
+            [
+              126.98212,
+              35.32391
+            ],
+            [
+              126.98355,
+              35.32274
+            ],
+            [
+              126.9855,
+              35.32231
+            ],
+            [
+              126.98745,
+              35.32274
+            ],
+            [
+              126.98888,
+              35.32391
+            ],
+            [
+              126.9894,
+              35.3255
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_damyang_juknokwon",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "담양군",
+        "dong": "담양읍",
+        "dong_name": "전라 담양읍",
+        "street_name": "담양 죽녹원 대나무숲길",
+        "vibe_desc": "하늘을 찌를 듯 솟은 31만㎡ 대나무 숲길 사이 청량한 바람과 음이온 산책",
+        "theme": "🎋 대나무숲·죽림욕",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#죽녹원 #담양대나무숲 #죽림욕산책",
+        "events_list": [
+          "담양 대나무축제"
+        ],
+        "center": [
+          126.9855,
+          35.3255
+        ],
+        "bbox": [
+          126.983,
+          35.3235,
+          126.988,
+          35.3275
+        ],
+        "total_length_m": 635.3,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 숲속 보행전용길",
+        "slope_pct": 1.5,
+        "density_dist_m": 7.5,
+        "event_freq": 0.95,
+        "local_spot": 0.92,
+        "spots_per_100m": 5.0,
+        "linear_spot_score": 0.6296,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.935,
+        "sub_score_tra": 0.927,
+        "score_100": 88,
+        "score_precise": 88.1,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.5,
+          "sigma": 0.0,
+          "status": "오순도순 (7.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.88,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.983,
+            35.3235
+          ],
+          [
+            126.9855,
+            35.3255
+          ],
+          [
+            126.988,
+            35.3275
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_damyang_gwanbang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9924,
+              35.32125
+            ],
+            [
+              126.99188,
+              35.32272
+            ],
+            [
+              126.99045,
+              35.3238
+            ],
+            [
+              126.9885,
+              35.32419
+            ],
+            [
+              126.98655,
+              35.3238
+            ],
+            [
+              126.98512,
+              35.32272
+            ],
+            [
+              126.9846,
+              35.32125
+            ],
+            [
+              126.98512,
+              35.31978
+            ],
+            [
+              126.98655,
+              35.3187
+            ],
+            [
+              126.9885,
+              35.31831
+            ],
+            [
+              126.99045,
+              35.3187
+            ],
+            [
+              126.99188,
+              35.31978
+            ],
+            [
+              126.9924,
+              35.32125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_damyang_gwanbang",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "담양군",
+        "dong": "객사리",
+        "dong_name": "전라 객사리",
+        "street_name": "담양 관방제림 천연기념물 숲길",
+        "vibe_desc": "영산강 상류 제방을 따라 늘어선 300년 수령 푸조나무와 팽나무 그늘길",
+        "theme": "🌳 노거수·관방제림",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#관방제림 #300년고목 #담양국수거리",
+        "events_list": [
+          "관방제림 달빛 걷기"
+        ],
+        "center": [
+          126.9885,
+          35.321233
+        ],
+        "bbox": [
+          126.986,
+          35.3195,
+          126.991,
+          35.323
+        ],
+        "total_length_m": 597.8,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 제방숲길",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.8,
+        "event_freq": 0.92,
+        "local_spot": 0.9,
+        "spots_per_100m": 5.5,
+        "linear_spot_score": 0.6901,
+        "cafe_interval_m": 18,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.9,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.91,
+        "sub_score_tra": 0.96,
+        "score_100": 89,
+        "score_precise": 88.9,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.8,
+          "sigma": 0.0,
+          "status": "오순도순 (7.8m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            126.986,
+            35.3195
+          ],
+          [
+            126.9885,
+            35.3212
+          ],
+          [
+            126.991,
+            35.323
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_mokpo_modern",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.3854,
+              34.78825
+            ],
+            [
+              126.38488,
+              34.78972
+            ],
+            [
+              126.38345,
+              34.7908
+            ],
+            [
+              126.3815,
+              34.79119
+            ],
+            [
+              126.37955,
+              34.7908
+            ],
+            [
+              126.37812,
+              34.78972
+            ],
+            [
+              126.3776,
+              34.78825
+            ],
+            [
+              126.37812,
+              34.78678
+            ],
+            [
+              126.37955,
+              34.7857
+            ],
+            [
+              126.3815,
+              34.78531
+            ],
+            [
+              126.38345,
+              34.7857
+            ],
+            [
+              126.38488,
+              34.78678
+            ],
+            [
+              126.3854,
+              34.78825
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_mokpo_modern",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "목포시",
+        "dong": "대의동",
+        "dong_name": "전라 대의동",
+        "street_name": "목포 근대역사문화거리 & 적산가옥골목",
+        "vibe_desc": "붉은 벽돌 옛 일본영사관과 호텔 델루나 촬영지, 유달산 자락 근대 골목길",
+        "theme": "🏛️ 근대역사·유달산",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#목포근대역사관 #호텔델루나촬영지 #유달산골목",
+        "events_list": [
+          "목포 문화재 야행"
+        ],
+        "center": [
+          126.3815,
+          34.788233
+        ],
+        "bbox": [
+          126.379,
+          34.7865,
+          126.384,
+          34.79
+        ],
+        "total_length_m": 600.0,
+        "width_m": 4.0,
+        "car_control": 0.9,
+        "car_control_label": "보행자우선 역사골목",
+        "slope_pct": 1.2,
+        "density_dist_m": 6.0,
+        "event_freq": 0.9,
+        "local_spot": 0.94,
+        "spots_per_100m": 6.7,
+        "linear_spot_score": 0.8333,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.95,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.98,
+        "score_100": 86,
+        "score_precise": 85.6,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.0,
+          "sigma": 0.0,
+          "status": "도란도란 (6.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.94
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            126.379,
+            34.7865
+          ],
+          [
+            126.3815,
+            34.7882
+          ],
+          [
+            126.384,
+            34.79
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_mokpo_peace",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.4324,
+              34.7925
+            ],
+            [
+              126.43188,
+              34.7941
+            ],
+            [
+              126.43045,
+              34.79526
+            ],
+            [
+              126.4285,
+              34.79569
+            ],
+            [
+              126.42655,
+              34.79526
+            ],
+            [
+              126.42512,
+              34.7941
+            ],
+            [
+              126.4246,
+              34.7925
+            ],
+            [
+              126.42512,
+              34.79091
+            ],
+            [
+              126.42655,
+              34.78974
+            ],
+            [
+              126.4285,
+              34.78931
+            ],
+            [
+              126.43045,
+              34.78974
+            ],
+            [
+              126.43188,
+              34.79091
+            ],
+            [
+              126.4324,
+              34.7925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_mokpo_peace",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "목포시",
+        "dong": "상동",
+        "dong_name": "전라 상동",
+        "street_name": "목포 평화광장 춤추는 바다분수길",
+        "vibe_desc": "영산강 하구 바다를 따라 펼쳐진 수변 광장과 세계 최초 초대형 바다분수 쇼",
+        "theme": "⛲ 바다분수·수변광장",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#평화광장 #춤추는바다분수 #목포바다야경",
+        "events_list": [
+          "목포 항구축제",
+          "바다분수 해상 쇼"
+        ],
+        "center": [
+          126.4285,
+          34.7925
+        ],
+        "bbox": [
+          126.426,
+          34.7905,
+          126.431,
+          34.7945
+        ],
+        "total_length_m": 637.4,
+        "width_m": 6.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 광장로",
+        "slope_pct": 0.1,
+        "density_dist_m": 6.2,
+        "event_freq": 0.96,
+        "local_spot": 0.92,
+        "spots_per_100m": 6.3,
+        "linear_spot_score": 0.7844,
+        "cafe_interval_m": 16,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.94,
+        "sub_score_tra": 0.943,
+        "score_100": 90,
+        "score_precise": 90.3,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 산책로",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.96,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.426,
+            34.7905
+          ],
+          [
+            126.4285,
+            34.7925
+          ],
+          [
+            126.431,
+            34.7945
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_naju_gomtang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7224,
+              35.03325
+            ],
+            [
+              126.72188,
+              35.03472
+            ],
+            [
+              126.72045,
+              35.0358
+            ],
+            [
+              126.7185,
+              35.03619
+            ],
+            [
+              126.71655,
+              35.0358
+            ],
+            [
+              126.71512,
+              35.03472
+            ],
+            [
+              126.7146,
+              35.03325
+            ],
+            [
+              126.71512,
+              35.03178
+            ],
+            [
+              126.71655,
+              35.0307
+            ],
+            [
+              126.7185,
+              35.03031
+            ],
+            [
+              126.72045,
+              35.0307
+            ],
+            [
+              126.72188,
+              35.03178
+            ],
+            [
+              126.7224,
+              35.03325
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_naju_gomtang",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "나주시",
+        "dong": "금계동",
+        "dong_name": "전라 금계동",
+        "street_name": "나주 금성관 돌담길 & 곰탕거리",
+        "vibe_desc": "조선시대 객사 금성관의 장중한 돌담과 100년 전통 나주곰탕 노포가 빚는 맛과 멋",
+        "theme": "🍲 금성관·곰탕거리",
+        "category": "heritage",
+        "is_landmark": false,
+        "highlight_tag": "#나주금성관 #나주곰탕거리 #전통돌담산책",
+        "events_list": [
+          "나주 영산강 축제"
+        ],
+        "center": [
+          126.7185,
+          35.033233
+        ],
+        "bbox": [
+          126.716,
+          35.0315,
+          126.721,
+          35.035
+        ],
+        "total_length_m": 599.0,
+        "width_m": 4.5,
+        "car_control": 0.88,
+        "car_control_label": "보행우선 전통거리",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.8,
+        "event_freq": 0.88,
+        "local_spot": 0.92,
+        "spots_per_100m": 5.0,
+        "linear_spot_score": 0.6261,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "sub_score_env": 0.958,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.9,
+        "sub_score_tra": 0.935,
+        "score_100": 77,
+        "score_precise": 77.0,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.88,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.716,
+            35.0315
+          ],
+          [
+            126.7185,
+            35.0332
+          ],
+          [
+            126.721,
+            35.035
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jeolla_boseong_greentea",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0859,
+              34.7155
+            ],
+            [
+              127.08534,
+              34.7171
+            ],
+            [
+              127.08383,
+              34.71826
+            ],
+            [
+              127.08175,
+              34.71869
+            ],
+            [
+              127.07967,
+              34.71826
+            ],
+            [
+              127.07816,
+              34.7171
+            ],
+            [
+              127.0776,
+              34.7155
+            ],
+            [
+              127.07816,
+              34.71391
+            ],
+            [
+              127.07967,
+              34.71274
+            ],
+            [
+              127.08175,
+              34.71231
+            ],
+            [
+              127.08383,
+              34.71274
+            ],
+            [
+              127.08534,
+              34.71391
+            ],
+            [
+              127.0859,
+              34.7155
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "jeolla_boseong_greentea",
+        "province": "전라",
+        "sido_code": "jeolla",
+        "sgg": "보성군",
+        "dong": "보성읍",
+        "dong_name": "전라 보성읍",
+        "street_name": "보성 대한다원 녹차밭 삼나무길",
+        "vibe_desc": "초록빛 카펫을 깐 듯한 계단식 차밭과 울창한 삼나무 가로수길의 이국적 풍경",
+        "theme": "🍵 녹차밭·삼나무",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#대한다원 #보성녹차밭 #삼나무가로수길",
+        "events_list": [
+          "보성 다향대축제"
+        ],
+        "center": [
+          127.081667,
+          34.7155
+        ],
+        "bbox": [
+          127.079,
+          34.7135,
+          127.0845,
+          34.7175
+        ],
+        "total_length_m": 671.9,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 차밭 보행전용길",
+        "slope_pct": 2.2,
+        "density_dist_m": 8.0,
+        "event_freq": 0.92,
+        "local_spot": 0.85,
+        "spots_per_100m": 2.8,
+        "linear_spot_score": 0.3535,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.5,
+        "transit_diversity": 0.8,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.885,
+        "sub_score_tra": 0.795,
+        "score_100": 70,
+        "score_precise": 70.2,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.0,
+          "sigma": 0.0,
+          "status": "오순도순 (8.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.85
+        },
+        "tra_detail": {
+          "s_walk": 0.7917,
+          "s_diversity": 0.8,
+          "transit_walk_min": 5.5
+        },
+        "line_coords": [
+          [
+            127.079,
+            34.7135
+          ],
+          [
+            127.0815,
+            34.7155
+          ],
+          [
+            127.0845,
+            34.7175
+          ]
+        ]
+      }
+    }
+  ]
+}

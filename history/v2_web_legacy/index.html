@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WalkList | 감성 로컬 산책거리 추천 & 큐레이션</title>
+  
+  <!-- SEO & 메타 정보 -->
+  <meta name="description" content="네이버 지도 감성의 공공 빅데이터 기반 로컬 산책거리 큐레이션 플랫폼" />
+  <meta name="theme-color" content="#00B862" />
+
+  <!-- Pretendard Variable 웹폰트 -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <!-- MapLibre GL JS v3.6.2 CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google tag (gtag.js) - GA4 실시간 측정 연동 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZYM7E3179"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-RZYM7E3179', {
+      send_page_view: true,
+      debug_mode: true
+    });
+  </script>
+
+  <!-- App Stylesheet (Apple Liquid Glass) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. 전체화면 풀블리드 지도 (#map) -->
+  <div id="map"></div>
+
+  <!-- 지도 우측 플로팅 GPS 버튼 (네이버 지도 표준 조작계 일원화) -->
+  <button class="floating-gps-btn" id="btn-gps" aria-label="내 위치 GPS 자동 감지" type="button">
+    <i data-lucide="locate-fixed" aria-hidden="true"></i>
+  </button>
+
+  <!-- 지도 로딩 스켈레톤 (Apple Liquid Glass 표면) -->
+  <div id="map-skeleton" class="map-skeleton-glass liquid-glass">
+    <div class="spinner-apple"></div>
+    <div class="skeleton-text-main">OpenFreeMap Positron 지도 로딩 중...</div>
+    <div class="skeleton-text-sub">좌측 295개소 전국 산책 권역 데이터를 즉시 탐색할 수 있습니다</div>
+  </div>
+
+  <!-- WebGL 미지원 또는 타일 로드 실패 시 Fallback 배너 -->
+  <div id="map-fallback" class="map-skeleton-glass liquid-glass" style="display: none; pointer-events: auto;">
+    <div class="skeleton-text-main">지도 렌더링 안내</div>
+    <p id="fallback-msg" class="skeleton-text-sub" style="text-align: center; max-width: 280px;">타일 서버 응답이 지연되고 있습니다.</p>
+    <button class="pill-chip active" id="btn-map-retry" style="margin-top: 8px;">
+      <i data-lucide="rotate-cw" aria-hidden="true"></i> 지도 다시 로드
+    </button>
+  </div>
+
+  <!-- 지도 우하단 등급 범례 알약 (기획서 v2 5단계 등급 체계와 일치) -->
+  <div class="map-legend-pill liquid-glass">
+    <div class="legend-dot-item"><span class="legend-color-dot s"></span> <strong>S</strong> 최상급 명소 (90+)</div>
+    <div class="legend-dot-item"><span class="legend-color-dot a"></span> <strong>A</strong> 권역 대표 코스 (80+)</div>
+    <div class="legend-dot-item"><span class="legend-color-dot b"></span> <strong>B</strong> 일상 추천 산책길 (70+)</div>
+    <div class="legend-dot-item"><span class="legend-color-dot c"></span> <strong>C·D</strong> 상권·특수목적 구간</div>
+  </div>
+
+  <!-- 2. 지도 상단 플로팅 알약 필터 바 (.floating-filter-bar) - Step 1 무드 전용화 -->
+  <nav class="floating-filter-bar" id="filter-bar" aria-label="보행 목적 무드 선택">
+    <span class="filter-step-label">오늘의 산책 무드</span>
+    <button class="pill-chip active" data-preset="balanced" aria-pressed="true">
+      <i data-lucide="compass" aria-hidden="true"></i>
+      <span>전체 추천</span>
+    </button>
+    <button class="pill-chip" data-preset="healing" aria-pressed="false">
+      <i data-lucide="trees" aria-hidden="true"></i>
+      <span>조용히 힐링하기</span>
+    </button>
+    <button class="pill-chip" data-preset="living" aria-pressed="false">
+      <i data-lucide="footprints" aria-hidden="true"></i>
+      <span>편하게 마실가기</span>
+    </button>
+    <button class="pill-chip" data-preset="culture" aria-pressed="false">
+      <i data-lucide="coffee" aria-hidden="true"></i>
+      <span>문화생활도 중요해</span>
+    </button>
+  </nav>
+
+  <!-- 원거리 지도 이동 시 나타나는 '이 지역 산책로 탐색' 플로팅 버튼 -->
+  <button id="btn-research-area" class="floating-research-btn" style="display: none;" type="button">
+    <i data-lucide="rotate-cw" aria-hidden="true"></i>
+    <span id="btn-research-text">이 지역 산책로 탐색</span>
+  </button>
+
+  <!-- 3. 좌측 플로팅 리퀴드 글라스 독 (.floating-dock) -->
+  <aside class="floating-dock liquid-glass" id="sidebar">
+    <!-- 독 헤더 -->
+    <header class="dock-header">
+      <div class="dock-title-row">
+        <div class="dock-brand">
+          <span class="dock-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00B862" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 4v16"></path>
+              <path d="M17 8l-4-4-4 4"></path>
+              <circle cx="12" cy="5" r="2"></circle>
+              <path d="M9 20l3-6 3 6"></path>
+              <path d="M6 12l6-3 6 3"></path>
+            </svg>
+            WalkList
+          </span>
+          <span class="badge-beta">BETA</span>
+        </div>
+        <div class="dock-actions">
+          <button class="btn-icon-glass" id="btn-info" title="산출식 & 가중치 모델 안내" type="button" aria-label="산출식 및 모델 안내 보기">
+            <i data-lucide="info" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- 활성 무드 가중치 실시간 브리핑 인디케이터 -->
+      <div class="preset-active-briefing" id="preset-active-desc" aria-live="polite">
+        국민 표준 밸런스 · 도보환경 33% · 쾌적밀도 31% · 대중교통 24% · 로컬콘텐츠 13%
+      </div>
+
+      <!-- 통합 검색 / 지역 선택 바 (시맨틱 search 태그) -->
+      <search class="unified-search-capsule">
+        <select id="region-select" class="capsule-region-select" aria-label="권역 선택">
+          <option value="seoul">서울특별시</option>
+          <option value="incheon">인천광역시</option>
+          <option value="gyeonggi">경기도</option>
+          <option value="gangwon">강원특별자치도</option>
+          <option value="daejeon">대전광역시</option>
+          <option value="chungcheong">충청·세종권</option>
+          <option value="daegu">대구광역시</option>
+          <option value="busan">부산광역시</option>
+          <option value="gyeongsang">경상·영남권</option>
+          <option value="gwangju">광주광역시</option>
+          <option value="jeolla">전라·호남권</option>
+          <option value="jeju">제주특별자치도</option>
+        </select>
+        <div class="capsule-divider"></div>
+        <div class="capsule-input-wrap">
+          <label for="street-search" class="visually-hidden">산책로, 동네, 키워드 검색</label>
+          <i data-lucide="search" class="capsule-search-icon" aria-hidden="true"></i>
+          <input type="text" id="street-search" class="capsule-input" placeholder="산책로, 동네, 키워드 검색..." />
+          <button id="search-clear" class="btn-clear-search" style="display:none;" title="검색어 지우기" type="button" aria-label="검색어 지우기">
+            <i data-lucide="x" style="width: 14px; height: 14px;" aria-hidden="true"></i>
+          </button>
+        </div>
+      </search>
+
+      <!-- 공간 카테고리 칩 바 -->
+      <div class="theme-chips-row" id="category-pills" role="group" aria-label="공간 카테고리 필터">
+        <button class="theme-chip active" data-cat="all" aria-pressed="true">전체 공간</button>
+        <button class="theme-chip" data-cat="nature" aria-pressed="false">수변·자연</button>
+        <button class="theme-chip" data-cat="culture" aria-pressed="false">문화·팝업</button>
+        <button class="theme-chip" data-cat="local" aria-pressed="false">로컬·골목</button>
+        <button class="theme-chip" data-cat="heritage" aria-pressed="false">역사·고궁</button>
+      </div>
+    </header>
+
+    <!-- 독 서브바 (Top 5 & 정렬) -->
+    <div class="dock-subbar">
+      <span class="dock-result-count" id="dock-status-label">지도 추천 산책거리 TOP 5</span>
+      <select id="sort-select" class="dock-sort-select" aria-label="거리 정렬 기준">
+        <option value="score_desc">종합 점수 높은순</option>
+        <option value="length_desc">산책 구간 긴 순</option>
+        <option value="env_desc">쾌적 산책 환경순</option>
+        <option value="pop_desc">골든존 여유순</option>
+      </select>
+    </div>
+
+    <!-- 거리 카드 스크롤 리스트 (지도 위치 연동 TOP 5) -->
+    <div class="dock-list-scroll" id="street-list">
+      <!-- JS 동적 렌더링: 지도 화면 중심 TOP 5 추천 카드 -->
+    </div>
+
+    <!-- 독 푸터 (AHP 모델 모달 버튼 연동) -->
+    <footer class="dock-footer">
+      <span>전국 12개 권역 · 295개 산책 거리</span>
+      <button type="button" class="btn-footer-guide" id="btn-open-formula" aria-haspopup="dialog">
+        <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+        <span>산출 기준 · AHP 모델</span>
+      </button>
+    </footer>
+  </aside>
+
+  <!-- 4. 산출식 안내 모달 (시맨틱 HTML5 <dialog> 태그) -->
+  <dialog class="formula-dialog liquid-glass" id="formula-modal" closedby="any" aria-labelledby="formula-modal-title">
+    <div class="modal-glass-container">
+      <div class="modal-glass-header">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <i data-lucide="sliders-horizontal" style="color: var(--accent-primary-dark); width: 18px; height: 18px;" aria-hidden="true"></i>
+          <h3 id="formula-modal-title" style="font-size: 1.05rem; font-weight: 800; margin: 0;">WalkList 산출식 및 100만 페르소나 Group AHP 가중치 모델</h3>
+        </div>
+        <button class="btn-icon-glass" id="btn-close-formula" style="width: 32px; height: 32px;" type="button" aria-label="닫기">
+          <i data-lucide="x" style="width: 16px; height: 16px;" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-glass-body">
+        <!-- 4대 지표 수식 -->
+        <div class="formula-block">
+          <div class="formula-block-title">
+            <span>① 안심 도보 환경 (NSDI 도로명 전자지도 · DEM)</span>
+            <span class="badge-beta">33.1% (기본)</span>
+          </div>
+          <div class="formula-code-box">Sub_env = 0.35 · S_width + 0.35 · S_car + 0.30 · S_slope</div>
+          <ul class="formula-desc-list">
+            <li>S_width: 유효보도폭 3.5m 이상 만점 (NSDI 도로명 전자지도)</li>
+            <li>S_car: 보행자우선도로 및 차도 분리 통제 등급 (1.0~0.40)</li>
+            <li>S_slope: 경사도 3% 이하 만점, 15% 이상 0점 (국토정보플랫폼 DEM)</li>
+          </ul>
+        </div>
+
+        <div class="formula-block">
+          <div class="formula-block-title">
+            <span>② 6~12m 골든존 쾌적밀도 (SGIS 100m 격자 유동인구)</span>
+            <span class="badge-beta">30.6% (기본)</span>
+          </div>
+          <div class="formula-code-box">6~12m: 1.0 만점 (Plateau) | d &lt; 6m: σ=1.8 감점 | d &gt; 12m: σ=6.0 감점 (하한 0.60)</div>
+          <ul class="formula-desc-list">
+            <li>사다리꼴 플래토 비대칭 가우시안 모델로 고요한 숲길·산책로의 쾌적성을 보존</li>
+            <li>인적 단절 시 완만 감점(하한 0.60)을 두어 치안 불안 도로 왜곡 방어</li>
+          </ul>
+        </div>
+
+        <div class="formula-block">
+          <div class="formula-block-title">
+            <span>③ 로컬 콘텐츠 & 이벤트 (문화포털 API & 인허가 DB)</span>
+            <span class="badge-beta">12.8% (기본)</span>
+          </div>
+          <div class="formula-code-box">Sub_eve = 0.50 · S_event_freq + 0.50 · S_linear_spot</div>
+          <ul class="formula-desc-list">
+            <li>상점 선밀도(N/L): 긴 거리 왜곡을 방지하기 위해 '100m당 상점 수'로 정규화 (8개소/100m 만점)</li>
+            <li>시즌 이벤트 빈도와 상설 로컬 스팟 선밀도 이원화 가중합</li>
+          </ul>
+        </div>
+
+        <div class="formula-block">
+          <div class="formula-block-title">
+            <span>④ 초역세권 대중교통 (국토부 TAGO & 철도공단)</span>
+            <span class="badge-beta">23.5% (기본)</span>
+          </div>
+          <div class="formula-code-box">Sub_tra = 0.60 · S_walk + 0.40 · S_diversity</div>
+          <ul class="formula-desc-list">
+            <li>도보 3분 이내 만점, 버스·지하철 다양성 지수(Entropy) 반영 가중합 모델</li>
+          </ul>
+        </div>
+
+        <!-- 머신러닝 K-Means 중심점 및 Group AHP 가중치 표 -->
+        <div class="formula-block">
+          <div class="formula-block-title">
+            <span>NVIDIA Nemotron 100만 페르소나 군집화 및 Saaty 기하평균 Group AHP 가중치</span>
+            <span class="badge-beta">K=3 최적</span>
+          </div>
+          <table class="cluster-stat-table tabular-nums">
+            <caption class="visually-hidden">100만 페르소나 군집별 가중치 및 일관성 통계</caption>
+            <thead>
+              <tr>
+                <th scope="col">클러스터</th>
+                <th scope="col">보행 목적 프리셋</th>
+                <th scope="col">인구 구성비</th>
+                <th scope="col">도보환경</th>
+                <th scope="col">쾌적밀도</th>
+                <th scope="col">로컬이벤트</th>
+                <th scope="col">대중교통</th>
+                <th scope="col">확정 가중치</th>
+                <th scope="col">일관성(CR)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cluster 0</strong></td>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 5px;">
+                    <i data-lucide="trees" style="width: 14px; height: 14px; color: #059669; vertical-align: middle;" aria-hidden="true"></i>
+                    <span>조용히 힐링하기</span>
+                  </span>
+                </td>
+                <td>34.1만 (34.1%)</td>
+                <td>25.0%</td>
+                <td><strong>52.5%</strong></td>
+                <td>6.5%</td>
+                <td>16.0%</td>
+                <td><strong>25.0 : 52.5 : 6.5 : 16.0</strong></td>
+                <td><span style="color: #059669; font-weight: 700;">0.0342 (적합)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Cluster 1</strong></td>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 5px;">
+                    <i data-lucide="footprints" style="width: 14px; height: 14px; color: #2563EB; vertical-align: middle;" aria-hidden="true"></i>
+                    <span>편하게 마실가기</span>
+                  </span>
+                </td>
+                <td>31.4만 (31.4%)</td>
+                <td><strong>56.7%</strong></td>
+                <td>26.3%</td>
+                <td>4.6%</td>
+                <td>12.4%</td>
+                <td><strong>56.7 : 26.3 : 4.6 : 12.4</strong></td>
+                <td><span style="color: #059669; font-weight: 700;">0.0802 (적합)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Cluster 2</strong></td>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 5px;">
+                    <i data-lucide="coffee" style="width: 14px; height: 14px; color: #7C3AED; vertical-align: middle;" aria-hidden="true"></i>
+                    <span>문화생활도 중요해</span>
+                  </span>
+                </td>
+                <td>34.6만 (34.6%)</td>
+                <td>19.7%</td>
+                <td>12.8%</td>
+                <td><strong>26.3%</strong></td>
+                <td><strong>41.2%</strong></td>
+                <td><strong>19.7 : 12.8 : 26.3 : 41.2</strong></td>
+                <td><span style="color: #059669; font-weight: 700;">0.0050 (적합)</span></td>
+              </tr>
+              <tr style="background: rgba(243, 244, 246, 0.7); font-weight: 700;">
+                <td><strong>전체 추천</strong></td>
+                <td>
+                  <span style="display: inline-flex; align-items: center; gap: 5px;">
+                    <i data-lucide="compass" style="width: 14px; height: 14px; color: #0284C7; vertical-align: middle;" aria-hidden="true"></i>
+                    <span>국민 표준 밸런스</span>
+                  </span>
+                </td>
+                <td>100.0만 (100%)</td>
+                <td>33.1%</td>
+                <td>30.6%</td>
+                <td>12.8%</td>
+                <td>23.5%</td>
+                <td><strong>33.1 : 30.6 : 12.8 : 23.5</strong></td>
+                <td><span>인구비 가중합</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="font-size: 0.74rem; color: var(--text-muted); margin-top: 8px; line-height: 1.4;">
+            * NVIDIA Nemotron 100만 건 페르소나 전수 K-Means(K=3) 군집화 후 층화 표본 120인의 효용 비율을 Saaty 1~9점 척도로 변환하여 기하평균(RGMM) Group AHP로 집계(CR &lt; 0.10)했습니다.<br>
+            * 전국 295개 거리 5단계 등급 분포: S(90~95점) 19개소(6.4%) · A(80~89점) 43개소(14.6%) · B(70~79점) 88개소(29.8%) · C(60~69점) 94개소(31.9%) · D(60점 미만) 51개소(17.3%), 평균 70.3점.
+          </p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MapLibre GL JS v3.6.2 -->
+  <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+
+  <!-- App Client Script -->
+  <script src="app.js"></script>
+</body>
+</html>

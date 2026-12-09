@@ -1,0 +1,79 @@
+{
+  "default": {
+    "id": "default",
+    "label": "전체 추천 (국민 표준)",
+    "icon": "🌟",
+    "weights": {
+      "env": 0.331,
+      "pop": 0.306,
+      "eve": 0.128,
+      "tra": 0.235
+    },
+    "weights_percent": {
+      "env": 33.1,
+      "pop": 30.6,
+      "eve": 12.8,
+      "tra": 23.5
+    },
+    "desc": "100만 건 인구비 반영 국민 밸런스 표준 (도보 33.1% · 밀도 30.6% · 교통 23.5% · 이벤트 12.8%)"
+  },
+  "clusters": {
+    "healing": {
+      "id": "healing",
+      "label": "조용히 힐링하기",
+      "icon": "🌲",
+      "cluster_index": 0,
+      "weights": {
+        "env": 0.250,
+        "pop": 0.525,
+        "eve": 0.065,
+        "tra": 0.160
+      },
+      "weights_percent": {
+        "env": 25.0,
+        "pop": 52.5,
+        "eve": 6.5,
+        "tra": 16.0
+      },
+      "desc": "쾌적밀도 52.5% · 도보환경 25.0% 중심의 고요한 숲·호수 산책"
+    },
+    "living": {
+      "id": "living",
+      "label": "편하게 마실가기",
+      "icon": "🚸",
+      "cluster_index": 1,
+      "weights": {
+        "env": 0.567,
+        "pop": 0.263,
+        "eve": 0.046,
+        "tra": 0.124
+      },
+      "weights_percent": {
+        "env": 56.7,
+        "pop": 26.3,
+        "eve": 4.6,
+        "tra": 12.4
+      },
+      "desc": "안심 도보환경 56.7% 중심의 안전 평지 유모차·가족 마실"
+    },
+    "culture": {
+      "id": "culture",
+      "label": "문화생활도 중요해",
+      "icon": "☕",
+      "cluster_index": 2,
+      "weights": {
+        "env": 0.197,
+        "pop": 0.128,
+        "eve": 0.263,
+        "tra": 0.412
+      },
+      "weights_percent": {
+        "env": 19.7,
+        "pop": 12.8,
+        "eve": 26.3,
+        "tra": 41.2
+      },
+      "desc": "초역세권 41.2% · 로컬문화 26.3% 중심의 감성 카페·골목 탐방"
+    }
+  }
+}

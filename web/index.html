@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>걷기 좋은 동네 | WalkList 로컬 산책 구역 탐색</title>
+  <meta name="description" content="공공 빅데이터 8종과 100만 페르소나 분석 기반의 로컬 산책 구역 탐색 프로토타입" />
+  <meta name="theme-color" content="#03C75A" />
+
+  <!-- Pretendard Variable -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+
+  <!-- MapLibre GL JS v3.6.2 -->
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZYM7E3179"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-RZYM7E3179', { send_page_view: true, debug_mode: true });
+  </script>
+
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body>
+  <div id="app-shell" data-snap="half" data-view="list">
+    <!-- 1. 전체화면 지도 캔버스 -->
+    <div id="map" role="region" aria-label="산책 구역 지도"></div>
+
+    <!-- 지도 초기 로딩 인디케이터 -->
+    <div id="map-skeleton" class="map-status-card" role="status" aria-live="polite">
+      <div class="spinner-clean" aria-hidden="true"></div>
+      <div class="map-status-title">산책 지도를 불러오는 중입니다</div>
+      <div class="map-status-sub">목록에서 전국 295개 산책 구역을 바로 탐색할 수 있습니다</div>
+    </div>
+
+    <!-- 지도 Fallback 안내 -->
+    <div id="map-fallback" class="map-status-card" style="display: none;" role="alert">
+      <div class="map-status-title">지도를 표시할 수 없습니다</div>
+      <p id="fallback-msg" class="map-status-sub">네트워크 응답이 지연되고 있습니다. 다시 시도하거나 목록을 이용해 주세요.</p>
+      <button type="button" class="btn-solid-green" id="btn-map-retry">
+        <i data-lucide="rotate-cw" aria-hidden="true"></i>
+        <span>지도 다시 불러오기</span>
+      </button>
+    </div>
+
+    <!-- 2. PC 전용 좌측 내비게이션 레일 (63px) -->
+    <nav class="pc-nav-rail" aria-label="주 메뉴">
+      <button type="button" class="pc-brand-btn" id="btn-pc-home" aria-label="걷기 좋은 동네 홈으로">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+          <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+        </svg>
+      </button>
+
+      <div class="pc-rail-items">
+        <button type="button" class="pc-rail-btn active" data-tab="list" aria-current="page">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span>산책 홈</span>
+        </button>
+        <button type="button" class="pc-rail-btn" data-tab="compare">
+          <i data-lucide="arrow-left-right" aria-hidden="true"></i>
+          <span>무드 비교</span>
+        </button>
+        <button type="button" class="pc-rail-btn" data-tab="saved">
+          <i data-lucide="star" aria-hidden="true"></i>
+          <span>저장</span>
+          <span class="rail-badge" id="pc-saved-badge" hidden>0</span>
+        </button>
+        <button type="button" class="pc-rail-btn" data-tab="formula" aria-haspopup="dialog">
+          <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+          <span>지표 안내</span>
+        </button>
+      </div>
+
+      <div class="pc-rail-bottom">
+        <button type="button" class="pc-rail-btn layer-toggle active" id="btn-pc-layer" aria-pressed="true" title="걷기 레이어 켜기/끄기">
+          <i data-lucide="layers" aria-hidden="true"></i>
+          <span>레이어</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- 3. 모바일 전용 상단 플로팅 헤더 (검색 캡슐 + 무드 칩 바) -->
+    <header class="mobile-top-header">
+      <search class="mobile-search-capsule">
+        <span class="brand-mark-inline" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#03C75A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+            <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+          </svg>
+        </span>
+        <select id="mobile-region-select" class="capsule-region-select" aria-label="시도 권역 선택">
+          <option value="seoul">서울</option>
+        </select>
+        <span class="capsule-divider" aria-hidden="true"></span>
+        <div class="capsule-input-wrap">
+          <label for="mobile-street-search" class="visually-hidden">산책 거리, 동네, 분위기 검색</label>
+          <input type="search" id="mobile-street-search" class="capsule-input" placeholder="산책 거리, 동네, 분위기 검색" autocomplete="off" />
+          <button type="button" id="mobile-search-clear" class="btn-clear-input" hidden aria-label="검색어 지우기">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </div>
+        <button type="button" class="btn-header-guide" id="btn-mobile-formula" aria-label="산책 지수 기준 안내" aria-haspopup="dialog">
+          <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+        </button>
+      </search>
+
+      <div class="mood-chips-scroll" role="group" aria-label="오늘의 산책 무드 및 레이어">
+        <button type="button" class="map-pill-chip layer-chip active" data-action="toggle-layer" aria-pressed="true">
+          <span class="layer-dot" aria-hidden="true"></span>
+          <span>걷기 레이어</span>
+        </button>
+        <button type="button" class="map-pill-chip active" data-preset="balanced" aria-pressed="true">
+          <i data-lucide="compass" aria-hidden="true"></i>
+          <span>전체 추천</span>
+        </button>
+        <button type="button" class="map-pill-chip" data-preset="healing" aria-pressed="false">
+          <i data-lucide="trees" aria-hidden="true"></i>
+          <span>조용히 힐링하기</span>
+        </button>
+        <button type="button" class="map-pill-chip" data-preset="living" aria-pressed="false">
+          <i data-lucide="footprints" aria-hidden="true"></i>
+          <span>편하게 마실가기</span>
+        </button>
+        <button type="button" class="map-pill-chip" data-preset="culture" aria-pressed="false">
+          <i data-lucide="coffee" aria-hidden="true"></i>
+          <span>문화생활도 중요해</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 4. PC 전용 상단 플로팅 무드 칩 바 -->
+    <div class="pc-floating-mood-bar" role="group" aria-label="산책 무드 및 레이어 전환">
+      <button type="button" class="map-pill-chip layer-chip active" data-action="toggle-layer" aria-pressed="true">
+        <span class="layer-dot" aria-hidden="true"></span>
+        <span>걷기 레이어</span>
+      </button>
+      <button type="button" class="map-pill-chip active" data-preset="balanced" aria-pressed="true">
+        <i data-lucide="compass" aria-hidden="true"></i>
+        <span>전체 추천</span>
+      </button>
+      <button type="button" class="map-pill-chip" data-preset="healing" aria-pressed="false">
+        <i data-lucide="trees" aria-hidden="true"></i>
+        <span>조용히 힐링하기</span>
+      </button>
+      <button type="button" class="map-pill-chip" data-preset="living" aria-pressed="false">
+        <i data-lucide="footprints" aria-hidden="true"></i>
+        <span>편하게 마실가기</span>
+      </button>
+      <button type="button" class="map-pill-chip" data-preset="culture" aria-pressed="false">
+        <i data-lucide="coffee" aria-hidden="true"></i>
+        <span>문화생활도 중요해</span>
+      </button>
+    </div>
+
+    <!-- 5. 타 권역 지도 이동 시 '이 지역 산책구역 탐색' 플로팅 버튼 -->
+    <button type="button" id="btn-research-area" class="floating-research-pill" hidden>
+      <i data-lucide="rotate-cw" aria-hidden="true"></i>
+      <span id="btn-research-text">이 지역 산책구역 탐색</span>
+    </button>
+
+    <!-- 6. PC 전용 우상단 지도 스타일 토글 & 우하단 컨트롤 -->
+    <div class="pc-map-type-group" role="group" aria-label="지도 스타일 선택">
+      <button type="button" class="map-type-btn active" data-mapstyle="standard" aria-pressed="true">일반지도</button>
+      <button type="button" class="map-type-btn" data-mapstyle="light" aria-pressed="false">심플지도</button>
+    </div>
+
+    <div class="pc-map-controls" aria-label="지도 확대 축소 및 내 위치">
+      <button type="button" class="map-ctrl-btn" id="btn-pc-gps" aria-label="내 위치로 이동" title="내 위치">
+        <i data-lucide="locate-fixed" aria-hidden="true"></i>
+      </button>
+      <div class="map-ctrl-divider" aria-hidden="true"></div>
+      <button type="button" class="map-ctrl-btn" id="btn-zoom-in" aria-label="지도 확대" title="확대">
+        <i data-lucide="plus" aria-hidden="true"></i>
+      </button>
+      <div class="map-ctrl-divider" aria-hidden="true"></div>
+      <button type="button" class="map-ctrl-btn" id="btn-zoom-out" aria-label="지도 축소" title="축소">
+        <i data-lucide="minus" aria-hidden="true"></i>
+      </button>
+      <div class="map-ctrl-divider" aria-hidden="true"></div>
+      <button type="button" class="map-ctrl-btn" id="btn-reset-north" aria-label="정북 방향 정렬" title="나침반 초기화">
+        <i data-lucide="compass" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- PC 등급 범례 -->
+    <div class="pc-legend-pill" aria-label="산책 등급 범례">
+      <span class="legend-item"><i class="dot s" aria-hidden="true"></i><strong>S</strong> 90+</span>
+      <span class="legend-item"><i class="dot a" aria-hidden="true"></i><strong>A</strong> 80+</span>
+      <span class="legend-item"><i class="dot b" aria-hidden="true"></i><strong>B</strong> 70+</span>
+      <span class="legend-item"><i class="dot cd" aria-hidden="true"></i><strong>C·D</strong> 70미만</span>
+    </div>
+
+    <!-- 7. 모바일 바텀시트 상단 연동 플로팅 컨트롤 행 (시트 바깥 배치) -->
+    <div class="mobile-sheet-controls">
+      <div class="mobile-legend-pill" aria-label="등급 색상 안내">
+        <span class="legend-item"><i class="dot s" aria-hidden="true"></i>S</span>
+        <span class="legend-item"><i class="dot a" aria-hidden="true"></i>A</span>
+        <span class="legend-item"><i class="dot b" aria-hidden="true"></i>B</span>
+        <span class="legend-item"><i class="dot cd" aria-hidden="true"></i>C·D</span>
+      </div>
+
+      <button type="button" class="mobile-sheet-toggle-pill" id="btn-sheet-toggle">
+        <i data-lucide="map" aria-hidden="true"></i>
+        <span id="sheet-toggle-label">지도보기</span>
+      </button>
+
+      <button type="button" class="mobile-gps-btn" id="btn-mobile-gps" aria-label="내 위치로 지도 이동">
+        <i data-lucide="locate-fixed" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- 8. 공용 메인 패널 (모바일: 3단계 드래그 바텀시트 / PC: 380px 접이식 사이드 패널) -->
+    <aside class="sheet-panel" id="main-panel" aria-label="산책 구역 목록 및 정보">
+      <!-- 모바일 드래그 핸들 -->
+      <div class="sheet-grab-bar" id="sheet-grab-bar" role="button" tabindex="0" aria-label="바텀시트 높이 조절">
+        <span class="sheet-grab-handle" aria-hidden="true"></span>
+      </div>
+
+      <!-- PC 전용 2px 그린 보더 검색 헤더 -->
+      <div class="pc-panel-header">
+        <div class="pc-brand-line">
+          <span class="pc-brand-title">걷기 좋은 동네</span>
+          <span class="pc-brand-sub">전국 295곳 산책 추천</span>
+        </div>
+        <search class="pc-green-search-box">
+          <select id="pc-region-select" class="capsule-region-select" aria-label="시도 권역 선택">
+            <option value="seoul">서울</option>
+          </select>
+          <span class="capsule-divider" aria-hidden="true"></span>
+          <label for="pc-street-search" class="visually-hidden">산책 거리, 동네, 분위기 검색</label>
+          <input type="search" id="pc-street-search" class="capsule-input" placeholder="산책 거리, 동네, 분위기 검색" autocomplete="off" />
+          <button type="button" id="pc-search-clear" class="btn-clear-input" hidden aria-label="검색어 지우기">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+          <span class="pc-search-icon" aria-hidden="true">
+            <i data-lucide="search"></i>
+          </span>
+        </search>
+      </div>
+
+      <!-- PC 전용 패널 접기/펼치기 손잡이 -->
+      <button type="button" class="pc-collapse-tab" id="btn-pc-collapse" aria-label="패널 접기" aria-expanded="true">
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <!-- 뷰 1: 목록 탐색 뷰 -->
+      <section class="panel-view active" id="panel-list-view" aria-label="추천 산책 거리 목록">
+        <!-- 걷기 레이어 OFF 상태 전용 미니 배너 (제안서 02-1 On/Off 레이어 실증) -->
+        <div class="layer-off-banner" id="layer-off-banner">
+          <div class="layer-off-copy">
+            <strong>걷기 좋은 동네 레이어가 꺼져 있어요</strong>
+            <span>평소에는 일반 지도를 방해하지 않고, 산책할 때만 가볍게 켤 수 있습니다.</span>
+          </div>
+          <button type="button" class="btn-solid-green" data-action="toggle-layer">레이어 켜기</button>
+        </div>
+
+        <!-- 모바일 Peek 전용 한 줄 요약 -->
+        <div class="peek-summary-strip" id="peek-summary-strip">
+          <span class="peek-title" id="peek-top-name">현재 화면 추천 산책로 불러오는 중...</span>
+          <span class="peek-meta" id="peek-top-meta">위로 올려 TOP 5 비교</span>
+        </div>
+
+        <!-- 5종 공간 테마 칩 바 -->
+        <div class="theme-chips-row" id="category-pills" role="group" aria-label="공간 테마 필터">
+          <button type="button" class="theme-chip active" data-cat="all" aria-pressed="true">전체</button>
+          <button type="button" class="theme-chip" data-cat="nature" aria-pressed="false">수변·자연</button>
+          <button type="button" class="theme-chip" data-cat="culture" aria-pressed="false">문화·팝업</button>
+          <button type="button" class="theme-chip" data-cat="local" aria-pressed="false">로컬·골목</button>
+          <button type="button" class="theme-chip" data-cat="heritage" aria-pressed="false">역사·고궁</button>
+        </div>
+
+        <!-- 결과 요약 및 정렬 -->
+        <div class="list-subbar">
+          <div class="list-subbar-left">
+            <span class="list-count-text" id="list-status-label">이 화면 추천 TOP 5</span>
+            <span class="mood-inline-pill" id="preset-active-desc" aria-live="polite">국민 표준</span>
+          </div>
+          <select id="sort-select" class="list-sort-select" aria-label="정렬 기준">
+            <option value="score_desc">추천점수순</option>
+            <option value="pop_desc">여유간격순</option>
+            <option value="env_desc">안심도보순</option>
+            <option value="length_desc">산책길이순</option>
+          </select>
+        </div>
+
+        <!-- 네이버 플레이스 스타일 리스트 컨테이너 -->
+        <div class="panel-scroll-body" id="street-list"></div>
+      </section>
+
+      <!-- 뷰 2: 모바일/태블릿 인라인 상세 뷰 -->
+      <section class="panel-view" id="panel-detail-view" aria-label="산책 구역 상세 리포트">
+        <div class="detail-top-bar">
+          <button type="button" class="btn-detail-back" id="btn-detail-back">
+            <i data-lucide="chevron-left" aria-hidden="true"></i>
+            <span>목록</span>
+          </button>
+          <span class="detail-top-title">산책 평가 리포트</span>
+          <button type="button" class="btn-detail-close" id="btn-detail-close" aria-label="상세 닫기">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="panel-scroll-body" id="detail-content-inline"></div>
+      </section>
+
+      <!-- 뷰 3: 저장한 산책길 -->
+      <section class="panel-view" id="panel-saved-view" aria-label="저장한 산책길">
+        <div class="subview-header">
+          <h2 class="subview-title">저장한 산책길</h2>
+          <p class="subview-desc">별표로 모아둔 산책길을 한곳에서 바로 꺼내보세요.</p>
+        </div>
+        <div class="panel-scroll-body" id="saved-list"></div>
+      </section>
+
+      <!-- 뷰 4: 무드별 비교 & 인기 검색지 실제 평가 -->
+      <section class="panel-view" id="panel-compare-view" aria-label="무드별 비교 및 인기 검색지 평가">
+        <div class="subview-header">
+          <h2 class="subview-title">무드별 비교</h2>
+          <p class="subview-desc">무드에 따라 평가가 크게 달라지는 곳과 인기 검색지의 실제 산책 점수입니다.</p>
+          <div class="compare-segment" role="tablist" aria-label="비교 보기 전환">
+            <button type="button" class="compare-seg-btn active" data-compare-mode="swing" role="tab" aria-selected="true">무드별 변화 큰 곳</button>
+            <button type="button" class="compare-seg-btn" data-compare-mode="datalab" role="tab" aria-selected="false">인기 검색지 실제 평가</button>
+          </div>
+        </div>
+        <div class="panel-scroll-body" id="compare-list"></div>
+      </section>
+    </aside>
+
+    <!-- 9. 데스크톱(>=1100px) 전용 독립 상세 블레이드 -->
+    <aside class="pc-detail-blade" id="pc-detail-blade" aria-label="선택된 산책길 평가 리포트" hidden>
+      <div class="detail-top-bar">
+        <span class="detail-top-title">산책 평가 리포트</span>
+        <button type="button" class="btn-detail-close" id="btn-blade-close" aria-label="상세 카드 닫기">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="panel-scroll-body" id="detail-content-blade"></div>
+    </aside>
+
+    <!-- 10. 모바일 전용 하단 4탭 내비게이션 바 -->
+    <nav class="mobile-bottom-nav" aria-label="하단 내비게이션">
+      <button type="button" class="bottom-tab-btn active" data-tab="list" aria-current="page">
+        <i data-lucide="map-pin" aria-hidden="true"></i>
+        <span>주변 산책</span>
+      </button>
+      <button type="button" class="bottom-tab-btn" data-tab="saved">
+        <span class="tab-icon-wrap">
+          <i data-lucide="star" aria-hidden="true"></i>
+          <span class="tab-badge" id="mobile-saved-badge" hidden>0</span>
+        </span>
+        <span>저장</span>
+      </button>
+      <button type="button" class="bottom-tab-btn" data-tab="compare">
+        <i data-lucide="arrow-left-right" aria-hidden="true"></i>
+        <span>무드 비교</span>
+      </button>
+      <button type="button" class="bottom-tab-btn" data-tab="formula" aria-haspopup="dialog">
+        <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+        <span>지표 안내</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- 11. 지표 알아보기 모달 (<dialog>) -->
+  <dialog class="formula-dialog" id="formula-modal" closedby="any" aria-labelledby="formula-modal-title">
+    <div class="formula-modal-inner">
+      <div class="formula-modal-header">
+        <h2 id="formula-modal-title">지표 알아보기</h2>
+        <button type="button" class="btn-detail-close" id="btn-close-formula" aria-label="모달 닫기">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="formula-modal-body">
+        <div class="formula-section">
+          <h3>4대 지표</h3>
+          <p class="formula-lead">산책길 점수는 걷기 편한 환경부터 동네 볼거리까지 4가지 기준으로 매겨요.</p>
+          <div class="formula-cards-grid">
+            <div class="formula-card">
+              <div class="fc-head">
+                <strong>① 도보 환경</strong>
+                <span class="fc-weight">기본 33.1%</span>
+              </div>
+              <p class="fc-summary">보도가 넓고 경사가 완만하며, 차 걱정 없이 걷기 좋을수록 점수가 높아요.</p>
+              <p class="fc-note">보도 폭 3.5m 이상·경사 3% 이하 만점 · 안전 비중 최소 10% 보장</p>
+            </div>
+            <div class="formula-card">
+              <div class="fc-head">
+                <strong>② 쾌적 밀도</strong>
+                <span class="fc-weight">기본 30.6%</span>
+              </div>
+              <p class="fc-summary">사람이 너무 붐비지도, 지나치게 한산하지도 않을 때 가장 높은 점수를 받아요.</p>
+              <p class="fc-note">보행자 간격 6~12m가 가장 쾌적한 만점 구간 · 5m 미만은 혼잡 감점</p>
+            </div>
+            <div class="formula-card">
+              <div class="fc-head">
+                <strong>③ 볼거리·콘텐츠</strong>
+                <span class="fc-weight">기본 12.8%</span>
+              </div>
+              <p class="fc-summary">걷는 동안 들를 만한 카페·가게와 행사가 적당히 이어질수록 가점을 받아요.</p>
+              <p class="fc-note">거리 길이에 따른 편차를 줄이기 위해 100m당 8곳 기준으로 공정 평가</p>
+            </div>
+            <div class="formula-card">
+              <div class="fc-head">
+                <strong>④ 대중교통</strong>
+                <span class="fc-weight">기본 23.5%</span>
+              </div>
+              <p class="fc-summary">지하철역이나 버스 정류장에서 가깝고 갈아탈 노선이 다양할수록 편해요.</p>
+              <p class="fc-note">가까운 역·정류장 도보 3분 이내 만점 · 주변 환승 노선 수 반영</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="formula-section">
+          <h3>거리 특성</h3>
+          <p class="formula-lead">숫자(보행자 간격)만으로는 체감이 어려워, 걸을 때 실제로 느끼는 거리 분위기를 4가지로 나눠 안내해요.</p>
+          <div class="vibe-guide-grid">
+            <div class="vibe-guide-card crowded">
+              <div class="vg-head"><strong>북적북적</strong><span class="tabular-nums">간격 5m 미만</span></div>
+              <p>어깨가 스칠 만큼 사람이 많은 활기찬 상권이에요. 혼잡 피로를 줄이기 위해 제휴 노출을 제한해요.</p>
+            </div>
+            <div class="vibe-guide-card vibrant">
+              <div class="vg-head"><strong>도란도란</strong><span class="tabular-nums">간격 5~6.5m</span></div>
+              <p>도심의 생동감과 걷는 여유가 함께 느껴지는 적당한 활력의 산책길이에요.</p>
+            </div>
+            <div class="vibe-guide-card optimal">
+              <div class="vg-head"><strong>오순도순</strong><span class="tabular-nums">간격 6.5~8.5m</span></div>
+              <p>앞사람을 피해 걸을 필요 없이 시야가 탁 트이는 가장 쾌적한 구간이에요.</p>
+            </div>
+            <div class="vibe-guide-card quiet">
+              <div class="vg-head"><strong>설렁설렁</strong><span class="tabular-nums">간격 8.5m 이상</span></div>
+              <p>숲길·수변길처럼 조용하게 생각을 정리하며 걷기 좋은 한적한 길이에요.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="formula-section">
+          <h3>산책 무드별 가점 분포</h3>
+          <p class="formula-lead">오늘 걷고 싶은 분위기에 따라 중요한 기준이 달라져요. 한국인 100만 명의 산책 취향 데이터를 바탕으로 무드마다 4대 지표의 반영 비중을 다르게 적용합니다.</p>
+          <div class="table-scroll-wrap" role="region" aria-label="산책 무드별 가점 분포 표" tabindex="0">
+            <table class="ahp-table tabular-nums">
+              <thead>
+                <tr>
+                  <th scope="col">산책 무드</th>
+                  <th scope="col">도보 환경</th>
+                  <th scope="col">쾌적 밀도</th>
+                  <th scope="col">볼거리</th>
+                  <th scope="col">대중교통</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>전체 추천</strong> <small class="table-sub">균형 기준</small></td>
+                  <td>33.1%</td>
+                  <td>30.6%</td>
+                  <td>12.8%</td>
+                  <td>23.5%</td>
+                </tr>
+                <tr>
+                  <td><strong>조용히 힐링하기</strong></td>
+                  <td>25.0%</td>
+                  <td><strong>52.5%</strong></td>
+                  <td>6.5%</td>
+                  <td>16.0%</td>
+                </tr>
+                <tr>
+                  <td><strong>편하게 마실가기</strong></td>
+                  <td><strong>56.7%</strong></td>
+                  <td>26.3%</td>
+                  <td>4.6%</td>
+                  <td>12.4%</td>
+                </tr>
+                <tr>
+                  <td><strong>문화생활도 중요해</strong></td>
+                  <td>19.7%</td>
+                  <td>12.8%</td>
+                  <td><strong>26.3%</strong></td>
+                  <td><strong>41.2%</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="formula-footnote">
+            * 전국 295개 산책길 평가 분포(전체 추천 기준): S(90점+) 19곳 · A(80점+) 43곳 · B(70점+) 88곳 · C(60점+) 94곳 · D(60점 미만) 51곳 (평균 70.3점)
+          </p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MapLibre GL JS v3.6.2 -->
+  <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/map-style.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

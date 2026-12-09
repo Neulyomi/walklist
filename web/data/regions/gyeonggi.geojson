@@ -1,0 +1,5829 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sido_code": "gyeonggi",
+    "name_ko": "경기도",
+    "short_name": "경기",
+    "count": 40,
+    "avg_score_100": 67.3,
+    "bbox": [
+      126.35,
+      36.85,
+      127.85,
+      38.3
+    ],
+    "center": [
+      127.1,
+      37.4
+    ],
+    "default_zoom": 10.5
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gyeonggi_suwon_haengridan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0189,
+              37.2855
+            ],
+            [
+              127.01844,
+              37.28684
+            ],
+            [
+              127.0172,
+              37.28783
+            ],
+            [
+              127.0155,
+              37.28819
+            ],
+            [
+              127.0138,
+              37.28783
+            ],
+            [
+              127.01256,
+              37.28684
+            ],
+            [
+              127.0121,
+              37.2855
+            ],
+            [
+              127.01256,
+              37.28415
+            ],
+            [
+              127.0138,
+              37.28317
+            ],
+            [
+              127.0155,
+              37.28281
+            ],
+            [
+              127.0172,
+              37.28317
+            ],
+            [
+              127.01844,
+              37.28415
+            ],
+            [
+              127.0189,
+              37.2855
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_suwon_haengridan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "수원시 팔달구",
+        "dong": "행궁동",
+        "dong_name": "경기 행궁동",
+        "street_name": "수원 화성행궁 행리단길",
+        "vibe_desc": "세계문화유산 수원화성 성곽과 한옥 카페, 감성 공방의 조화",
+        "theme": "🏛️ 성곽·한옥",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#행리단길 #수원화성 #화성행궁야간개장",
+        "events_list": [
+          "수원문화재 야행",
+          "행궁동 골목마켓"
+        ],
+        "center": [
+          127.0155,
+          37.2855
+        ],
+        "bbox": [
+          127.0135,
+          37.284,
+          127.0175,
+          37.287
+        ],
+        "total_length_m": 486.3,
+        "width_m": 4.0,
+        "car_control": 0.9,
+        "car_control_label": "보행자 안심거리",
+        "slope_pct": 0.4,
+        "density_dist_m": 4.9,
+        "event_freq": 0.94,
+        "local_spot": 0.95,
+        "spots_per_100m": 6.6,
+        "linear_spot_score": 0.8225,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.945,
+        "sub_score_tra": 0.951,
+        "score_100": 65,
+        "score_precise": 65.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.94,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.0135,
+            37.284
+          ],
+          [
+            127.0155,
+            37.2855
+          ],
+          [
+            127.0175,
+            37.287
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_seongnam_baekhyeon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1144,
+              37.389
+            ],
+            [
+              127.11388,
+              37.39035
+            ],
+            [
+              127.11245,
+              37.39133
+            ],
+            [
+              127.1105,
+              37.39169
+            ],
+            [
+              127.10855,
+              37.39133
+            ],
+            [
+              127.10712,
+              37.39035
+            ],
+            [
+              127.1066,
+              37.389
+            ],
+            [
+              127.10712,
+              37.38766
+            ],
+            [
+              127.10855,
+              37.38667
+            ],
+            [
+              127.1105,
+              37.38631
+            ],
+            [
+              127.11245,
+              37.38667
+            ],
+            [
+              127.11388,
+              37.38766
+            ],
+            [
+              127.1144,
+              37.389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_seongnam_baekhyeon",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "성남시 분당구",
+        "dong": "백현동",
+        "dong_name": "경기 백현동",
+        "street_name": "판교 백현동 카페거리",
+        "vibe_desc": "유럽풍 단독주택과 테라스 카페, 셀렉샵이 자아내는 여유로운 분위기",
+        "theme": "☕ 테라스·유럽풍",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#백현동카페거리 #판교테라스 #유럽풍거리",
+        "events_list": [
+          "백현 플리마켓"
+        ],
+        "center": [
+          127.1105,
+          37.389
+        ],
+        "bbox": [
+          127.108,
+          37.3875,
+          127.113,
+          37.3905
+        ],
+        "total_length_m": 553.5,
+        "width_m": 4.5,
+        "car_control": 0.85,
+        "car_control_label": "주택가 보행친화거리",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.1,
+        "event_freq": 0.88,
+        "local_spot": 0.93,
+        "spots_per_100m": 5.6,
+        "linear_spot_score": 0.7,
+        "cafe_interval_m": 18,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 0.9475,
+        "sub_score_pop": 0.8825,
+        "sub_score_eve": 0.905,
+        "sub_score_tra": 0.918,
+        "score_100": 62,
+        "score_precise": 62.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.85,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.1,
+          "sigma": 1.8,
+          "status": "도란도란 (5.1m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.93
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.92,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.108,
+            37.3875
+          ],
+          [
+            127.1105,
+            37.389
+          ],
+          [
+            127.113,
+            37.3905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_seongnam_yuldong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1554,
+              37.3795
+            ],
+            [
+              127.15481,
+              37.38085
+            ],
+            [
+              127.1532,
+              37.38183
+            ],
+            [
+              127.151,
+              37.38219
+            ],
+            [
+              127.1488,
+              37.38183
+            ],
+            [
+              127.14719,
+              37.38085
+            ],
+            [
+              127.1466,
+              37.3795
+            ],
+            [
+              127.14719,
+              37.37815
+            ],
+            [
+              127.1488,
+              37.37717
+            ],
+            [
+              127.151,
+              37.37681
+            ],
+            [
+              127.1532,
+              37.37717
+            ],
+            [
+              127.15481,
+              37.37815
+            ],
+            [
+              127.1554,
+              37.3795
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_seongnam_yuldong",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "성남시 분당구",
+        "dong": "율동",
+        "dong_name": "경기 율동",
+        "street_name": "분당 율동공원 호수산책로",
+        "vibe_desc": "번지점프대와 대형 호수, 갈대밭을 따라 걷는 분당 대표 힐링 코스",
+        "theme": "🌊 호수·공원",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#율동공원 #분당호수산책 #갈대밭둘레길",
+        "events_list": [
+          "율동 숲속 힐링음악회"
+        ],
+        "center": [
+          127.151,
+          37.3795
+        ],
+        "bbox": [
+          127.148,
+          37.378,
+          127.154,
+          37.381
+        ],
+        "total_length_m": 626.4,
+        "width_m": 5.6,
+        "car_control": 1.0,
+        "car_control_label": "완전 호수공원 보행전용길",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.2,
+        "event_freq": 0.85,
+        "local_spot": 0.84,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3592,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.906,
+        "sub_score_eve": 0.845,
+        "sub_score_tra": 0.852,
+        "score_100": 62,
+        "score_precise": 61.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.2,
+          "sigma": 1.8,
+          "status": "도란도란 (5.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.88,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            127.148,
+            37.378
+          ],
+          [
+            127.151,
+            37.3795
+          ],
+          [
+            127.154,
+            37.381
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_goyang_bamridan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7884,
+              37.6695
+            ],
+            [
+              126.78788,
+              37.67084
+            ],
+            [
+              126.78645,
+              37.67183
+            ],
+            [
+              126.7845,
+              37.67219
+            ],
+            [
+              126.78255,
+              37.67183
+            ],
+            [
+              126.78112,
+              37.67084
+            ],
+            [
+              126.7806,
+              37.6695
+            ],
+            [
+              126.78112,
+              37.66815
+            ],
+            [
+              126.78255,
+              37.66717
+            ],
+            [
+              126.7845,
+              37.66681
+            ],
+            [
+              126.78645,
+              37.66717
+            ],
+            [
+              126.78788,
+              37.66815
+            ],
+            [
+              126.7884,
+              37.6695
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_goyang_bamridan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "고양시 일산동구",
+        "dong": "정발산동",
+        "dong_name": "경기 정발산동",
+        "street_name": "일산 밤리단길",
+        "vibe_desc": "정발산 기슭 단독주택 골목에 숨겨진 프렌치 비스트로와 감성 앤틱샵",
+        "theme": "🍷 앤틱·골목",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#밤리단길 #정발산동맛집 #앤틱공방골목",
+        "events_list": [
+          "밤리단길 앤틱 마켓"
+        ],
+        "center": [
+          126.7845,
+          37.6695
+        ],
+        "bbox": [
+          126.782,
+          37.668,
+          126.787,
+          37.671
+        ],
+        "total_length_m": 552.2,
+        "width_m": 3.8,
+        "car_control": 0.85,
+        "car_control_label": "단독주택 보행우선로",
+        "slope_pct": 0.4,
+        "density_dist_m": 5.0,
+        "event_freq": 0.87,
+        "local_spot": 0.94,
+        "spots_per_100m": 6.3,
+        "linear_spot_score": 0.7923,
+        "cafe_interval_m": 16,
+        "transit_walk_min": 4.5,
+        "transit_diversity": 0.9,
+        "sub_score_env": 0.9475,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.905,
+        "sub_score_tra": 0.885,
+        "score_100": 57,
+        "score_precise": 57.4,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.85,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.87,
+          "s_local_spot": 0.94
+        },
+        "tra_detail": {
+          "s_walk": 0.875,
+          "s_diversity": 0.9,
+          "transit_walk_min": 4.5
+        },
+        "line_coords": [
+          [
+            126.782,
+            37.668
+          ],
+          [
+            126.7845,
+            37.6695
+          ],
+          [
+            126.787,
+            37.671
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_goyang_lake_park",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7724,
+              37.6575
+            ],
+            [
+              126.77174,
+              37.65934
+            ],
+            [
+              126.76995,
+              37.6607
+            ],
+            [
+              126.7675,
+              37.66119
+            ],
+            [
+              126.76505,
+              37.6607
+            ],
+            [
+              126.76326,
+              37.65934
+            ],
+            [
+              126.7626,
+              37.6575
+            ],
+            [
+              126.76326,
+              37.65566
+            ],
+            [
+              126.76505,
+              37.6543
+            ],
+            [
+              126.7675,
+              37.65381
+            ],
+            [
+              126.76995,
+              37.6543
+            ],
+            [
+              126.77174,
+              37.65566
+            ],
+            [
+              126.7724,
+              37.6575
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_goyang_lake_park",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "고양시 일산동구",
+        "dong": "장항동",
+        "dong_name": "경기 장항동",
+        "street_name": "일산 호수공원 메타세쿼이아길",
+        "vibe_desc": "동양 최대 인공호수 수변과 메타세쿼이아가 선사하는 광활한 도심 쉼터",
+        "theme": "🌊 호수·메타숲",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#일산호수공원 #고양국제꽃박람회 #메타세쿼이아",
+        "events_list": [
+          "고양국제꽃박람회",
+          "호수공원 야외 버스킹"
+        ],
+        "center": [
+          126.7675,
+          37.6575
+        ],
+        "bbox": [
+          126.764,
+          37.655,
+          126.771,
+          37.66
+        ],
+        "total_length_m": 830.0,
+        "width_m": 6.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 호수공원 보행전용로",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.0,
+        "event_freq": 0.95,
+        "local_spot": 0.86,
+        "spots_per_100m": 3.4,
+        "linear_spot_score": 0.4217,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.95,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.905,
+        "sub_score_tra": 0.955,
+        "score_100": 70,
+        "score_precise": 70.3,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.86
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.764,
+            37.655
+          ],
+          [
+            126.7675,
+            37.6575
+          ],
+          [
+            126.771,
+            37.66
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_paju_heyri",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7074,
+              37.79
+            ],
+            [
+              126.70688,
+              37.7916
+            ],
+            [
+              126.70545,
+              37.79276
+            ],
+            [
+              126.7035,
+              37.79319
+            ],
+            [
+              126.70155,
+              37.79276
+            ],
+            [
+              126.70012,
+              37.7916
+            ],
+            [
+              126.6996,
+              37.79
+            ],
+            [
+              126.70012,
+              37.7884
+            ],
+            [
+              126.70155,
+              37.78724
+            ],
+            [
+              126.7035,
+              37.78681
+            ],
+            [
+              126.70545,
+              37.78724
+            ],
+            [
+              126.70688,
+              37.7884
+            ],
+            [
+              126.7074,
+              37.79
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_paju_heyri",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "파주시",
+        "dong": "탄현면",
+        "dong_name": "경기 탄현면",
+        "street_name": "파주 헤이리예술마을 산책로",
+        "vibe_desc": "건축가들의 개성 넘치는 뮤지엄과 자연 지형을 살린 예술 산책길",
+        "theme": "🎨 건축·예술",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#헤이리예술마을 #건축투어 #파주갤러리",
+        "events_list": [
+          "헤이리 판 아트 페스티벌"
+        ],
+        "center": [
+          126.7035,
+          37.79
+        ],
+        "bbox": [
+          126.701,
+          37.788,
+          126.706,
+          37.792
+        ],
+        "total_length_m": 625.2,
+        "width_m": 4.5,
+        "car_control": 0.95,
+        "car_control_label": "예술마을 보행전용구간 다수",
+        "slope_pct": 1.2,
+        "density_dist_m": 5.4,
+        "event_freq": 0.92,
+        "local_spot": 0.92,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5598,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 6.5,
+        "transit_diversity": 0.8,
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 0.946,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.745,
+        "score_100": 61,
+        "score_precise": 60.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.4,
+          "sigma": 1.8,
+          "status": "도란도란 (5.4m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.7083,
+          "s_diversity": 0.8,
+          "transit_walk_min": 6.5
+        },
+        "line_coords": [
+          [
+            126.701,
+            37.788
+          ],
+          [
+            126.7035,
+            37.79
+          ],
+          [
+            126.706,
+            37.792
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_paju_book_city",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.6924,
+              37.7075
+            ],
+            [
+              126.69181,
+              37.70934
+            ],
+            [
+              126.6902,
+              37.7107
+            ],
+            [
+              126.688,
+              37.71119
+            ],
+            [
+              126.6858,
+              37.7107
+            ],
+            [
+              126.68419,
+              37.70934
+            ],
+            [
+              126.6836,
+              37.7075
+            ],
+            [
+              126.68419,
+              37.70565
+            ],
+            [
+              126.6858,
+              37.7043
+            ],
+            [
+              126.688,
+              37.70381
+            ],
+            [
+              126.6902,
+              37.7043
+            ],
+            [
+              126.69181,
+              37.70565
+            ],
+            [
+              126.6924,
+              37.7075
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_paju_book_city",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "파주시",
+        "dong": "문발동",
+        "dong_name": "경기 문발동",
+        "street_name": "파주출판도시 지혜의숲길",
+        "vibe_desc": "책 향기 가득한 지혜의숲과 갈대 샛강을 끼고 걷는 인문학적 산책",
+        "theme": "📚 책·갈대",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#파주출판도시 #지혜의숲 #인문학산책",
+        "events_list": [
+          "파주 북소리 축제"
+        ],
+        "center": [
+          126.688,
+          37.7075
+        ],
+        "bbox": [
+          126.685,
+          37.705,
+          126.691,
+          37.71
+        ],
+        "total_length_m": 766.6,
+        "width_m": 5.0,
+        "car_control": 0.9,
+        "car_control_label": "출판단지 보행친화길",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.3,
+        "event_freq": 0.9,
+        "local_spot": 0.88,
+        "spots_per_100m": 3.5,
+        "linear_spot_score": 0.4402,
+        "cafe_interval_m": 28,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.85,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.9272,
+        "sub_score_eve": 0.89,
+        "sub_score_tra": 0.84,
+        "score_100": 62,
+        "score_precise": 61.7,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.3,
+          "sigma": 1.8,
+          "status": "도란도란 (5.3m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.85,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            126.685,
+            37.705
+          ],
+          [
+            126.688,
+            37.7075
+          ],
+          [
+            126.691,
+            37.71
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_suwon_gwanggyo_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0704,
+              37.2835
+            ],
+            [
+              127.06974,
+              37.28484
+            ],
+            [
+              127.06795,
+              37.28583
+            ],
+            [
+              127.0655,
+              37.28619
+            ],
+            [
+              127.06305,
+              37.28583
+            ],
+            [
+              127.06126,
+              37.28484
+            ],
+            [
+              127.0606,
+              37.2835
+            ],
+            [
+              127.06126,
+              37.28215
+            ],
+            [
+              127.06305,
+              37.28117
+            ],
+            [
+              127.0655,
+              37.28081
+            ],
+            [
+              127.06795,
+              37.28117
+            ],
+            [
+              127.06974,
+              37.28215
+            ],
+            [
+              127.0704,
+              37.2835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_suwon_gwanggyo_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "수원시 영통구",
+        "dong": "하동",
+        "dong_name": "경기 하동",
+        "street_name": "광교호수공원 어반레비",
+        "vibe_desc": "원천호수 위를 걷는 도시적 감성의 수변 데크로드와 환상적인 야경",
+        "theme": "🌃 수변·야경",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#광교호수공원 #어반레비 #호수야경명소",
+        "events_list": [
+          "광교 호수 재즈 페스타"
+        ],
+        "center": [
+          127.0655,
+          37.2835
+        ],
+        "bbox": [
+          127.062,
+          37.282,
+          127.069,
+          37.285
+        ],
+        "total_length_m": 703.4,
+        "width_m": 6.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 수변 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.9,
+        "event_freq": 0.93,
+        "local_spot": 0.91,
+        "spots_per_100m": 5.0,
+        "linear_spot_score": 0.622,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.951,
+        "score_100": 68,
+        "score_precise": 68.3,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.93,
+          "s_local_spot": 0.91
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.94,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.062,
+            37.282
+          ],
+          [
+            127.0655,
+            37.2835
+          ],
+          [
+            127.069,
+            37.285
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_hwaseong_dongtan_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1054,
+              37.1695
+            ],
+            [
+              127.10481,
+              37.17084
+            ],
+            [
+              127.1032,
+              37.17183
+            ],
+            [
+              127.101,
+              37.17219
+            ],
+            [
+              127.0988,
+              37.17183
+            ],
+            [
+              127.09719,
+              37.17084
+            ],
+            [
+              127.0966,
+              37.1695
+            ],
+            [
+              127.09719,
+              37.16815
+            ],
+            [
+              127.0988,
+              37.16717
+            ],
+            [
+              127.101,
+              37.16681
+            ],
+            [
+              127.1032,
+              37.16717
+            ],
+            [
+              127.10481,
+              37.16815
+            ],
+            [
+              127.1054,
+              37.1695
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_hwaseong_dongtan_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "화성시",
+        "dong": "송동",
+        "dong_name": "경기 송동",
+        "street_name": "동탄호수공원 루나로드",
+        "vibe_desc": "루나분수쇼와 산척저수지 둘레를 잇는 친환경 수변 보행로",
+        "theme": "🌊 분수·호수",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#동탄호수공원 #루나쇼 #수변산책",
+        "events_list": [
+          "동탄 루나쇼 페스티벌"
+        ],
+        "center": [
+          127.101,
+          37.1695
+        ],
+        "bbox": [
+          127.098,
+          37.168,
+          127.104,
+          37.171
+        ],
+        "total_length_m": 627.6,
+        "width_m": 5.4,
+        "car_control": 1.0,
+        "car_control_label": "호수공원 보행전용길",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.0,
+        "event_freq": 0.91,
+        "local_spot": 0.89,
+        "spots_per_100m": 4.6,
+        "linear_spot_score": 0.5776,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.9,
+        "sub_score_tra": 0.918,
+        "score_100": 67,
+        "score_precise": 66.7,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.91,
+          "s_local_spot": 0.89
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.92,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.098,
+            37.168
+          ],
+          [
+            127.101,
+            37.1695
+          ],
+          [
+            127.104,
+            37.171
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_gwacheon_grand_park",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0264,
+              37.434
+            ],
+            [
+              127.02574,
+              37.43559
+            ],
+            [
+              127.02395,
+              37.43676
+            ],
+            [
+              127.0215,
+              37.43719
+            ],
+            [
+              127.01905,
+              37.43676
+            ],
+            [
+              127.01726,
+              37.43559
+            ],
+            [
+              127.0166,
+              37.434
+            ],
+            [
+              127.01726,
+              37.4324
+            ],
+            [
+              127.01905,
+              37.43124
+            ],
+            [
+              127.0215,
+              37.43081
+            ],
+            [
+              127.02395,
+              37.43124
+            ],
+            [
+              127.02574,
+              37.4324
+            ],
+            [
+              127.0264,
+              37.434
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_gwacheon_grand_park",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "과천시",
+        "dong": "막계동",
+        "dong_name": "경기 막계동",
+        "street_name": "과천 서울대공원 둘레길",
+        "vibe_desc": "청계산 기슭 숲과 저수지를 아우르는 수도권 최대 자연휴식로",
+        "theme": "🌲 숲·호수",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#서울대공원둘레길 #청계산자락 #숲길워킹",
+        "events_list": [
+          "서울대공원 벚꽃축제"
+        ],
+        "center": [
+          127.0215,
+          37.434
+        ],
+        "bbox": [
+          127.018,
+          37.432,
+          127.025,
+          37.436
+        ],
+        "total_length_m": 761.5,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 1.5,
+        "density_dist_m": 5.6,
+        "event_freq": 0.92,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.5,
+        "linear_spot_score": 0.3119,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9756,
+        "sub_score_eve": 0.86,
+        "sub_score_tra": 0.984,
+        "score_100": 83,
+        "score_precise": 83.0,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.6,
+          "sigma": 1.8,
+          "status": "도란도란 (5.6m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.018,
+            37.432
+          ],
+          [
+            127.0215,
+            37.434
+          ],
+          [
+            127.025,
+            37.436
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_yangpyeong_dumulmeori",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3214,
+              37.5335
+            ],
+            [
+              127.32081,
+              37.53484
+            ],
+            [
+              127.3192,
+              37.53583
+            ],
+            [
+              127.317,
+              37.53619
+            ],
+            [
+              127.3148,
+              37.53583
+            ],
+            [
+              127.31319,
+              37.53484
+            ],
+            [
+              127.3126,
+              37.5335
+            ],
+            [
+              127.31319,
+              37.53215
+            ],
+            [
+              127.3148,
+              37.53117
+            ],
+            [
+              127.317,
+              37.53081
+            ],
+            [
+              127.3192,
+              37.53117
+            ],
+            [
+              127.32081,
+              37.53215
+            ],
+            [
+              127.3214,
+              37.5335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_yangpyeong_dumulmeori",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "양평군",
+        "dong": "양서면",
+        "dong_name": "경기 양서면",
+        "street_name": "양평 두물머리 물래길",
+        "vibe_desc": "남한강과 북한강이 만나는 유려한 강물과 느티나무, 연꽃 정원의 정취",
+        "theme": "🌊 두물머리·강변",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#두물머리 #양평물래길 #느티나무일출",
+        "events_list": [
+          "세미원 연꽃문화제"
+        ],
+        "center": [
+          127.317,
+          37.5335
+        ],
+        "bbox": [
+          127.314,
+          37.532,
+          127.32,
+          37.535
+        ],
+        "total_length_m": 625.4,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "생태 강변 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.8,
+        "event_freq": 0.88,
+        "local_spot": 0.82,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3597,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 6.5,
+        "transit_diversity": 0.78,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.85,
+        "sub_score_tra": 0.737,
+        "score_100": 62,
+        "score_precise": 61.8,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.82
+        },
+        "tra_detail": {
+          "s_walk": 0.7083,
+          "s_diversity": 0.78,
+          "transit_walk_min": 6.5
+        },
+        "line_coords": [
+          [
+            127.314,
+            37.532
+          ],
+          [
+            127.317,
+            37.5335
+          ],
+          [
+            127.32,
+            37.535
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_gapyeong_jarasum",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.5284,
+              37.8215
+            ],
+            [
+              127.52781,
+              37.82285
+            ],
+            [
+              127.5262,
+              37.82383
+            ],
+            [
+              127.524,
+              37.82419
+            ],
+            [
+              127.5218,
+              37.82383
+            ],
+            [
+              127.52019,
+              37.82285
+            ],
+            [
+              127.5196,
+              37.8215
+            ],
+            [
+              127.52019,
+              37.82015
+            ],
+            [
+              127.5218,
+              37.81917
+            ],
+            [
+              127.524,
+              37.81881
+            ],
+            [
+              127.5262,
+              37.81917
+            ],
+            [
+              127.52781,
+              37.82015
+            ],
+            [
+              127.5284,
+              37.8215
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_gapyeong_jarasum",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "가평군",
+        "dong": "가평읍",
+        "dong_name": "경기 가평읍",
+        "street_name": "가평 자라섬 남도꽃길",
+        "vibe_desc": "북한강 위 섬을 수놓는 사계절 꽃 테마정원과 재즈 페스티벌의 성지",
+        "theme": "🌸 섬·꽃길",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#자라섬 #자라섬재즈페스티벌 #남도꽃정원",
+        "events_list": [
+          "자라섬 국제재즈페스티벌",
+          "자라섬 남도 꽃축제"
+        ],
+        "center": [
+          127.524,
+          37.8215
+        ],
+        "bbox": [
+          127.521,
+          37.82,
+          127.527,
+          37.823
+        ],
+        "total_length_m": 623.7,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 섬 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.7,
+        "event_freq": 0.9,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.6,
+        "linear_spot_score": 0.3207,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 5.5,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9862,
+        "sub_score_eve": 0.84,
+        "sub_score_tra": 0.803,
+        "score_100": 66,
+        "score_precise": 65.6,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.7,
+          "sigma": 1.8,
+          "status": "도란도란 (5.7m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.7917,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.5
+        },
+        "line_coords": [
+          [
+            127.521,
+            37.82
+          ],
+          [
+            127.524,
+            37.8215
+          ],
+          [
+            127.527,
+            37.823
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_anyang_pyeongchon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9624,
+              37.3905
+            ],
+            [
+              126.96181,
+              37.39185
+            ],
+            [
+              126.9602,
+              37.39283
+            ],
+            [
+              126.958,
+              37.39319
+            ],
+            [
+              126.9558,
+              37.39283
+            ],
+            [
+              126.95419,
+              37.39185
+            ],
+            [
+              126.9536,
+              37.3905
+            ],
+            [
+              126.95419,
+              37.38916
+            ],
+            [
+              126.9558,
+              37.38817
+            ],
+            [
+              126.958,
+              37.38781
+            ],
+            [
+              126.9602,
+              37.38817
+            ],
+            [
+              126.96181,
+              37.38916
+            ],
+            [
+              126.9624,
+              37.3905
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_anyang_pyeongchon",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "안양시 동안구",
+        "dong": "평촌동",
+        "dong_name": "경기 평촌동",
+        "street_name": "평촌 중앙공원길",
+        "vibe_desc": "도심 속 조각공원과 시원한 분수, 은행나무 터널이 펼쳐진 안양의 심장부",
+        "theme": "🌲 조각·공원",
+        "category": "culture",
+        "is_landmark": false,
+        "highlight_tag": "#평촌중앙공원 #안양조각공원 #도심보행광장",
+        "events_list": [
+          "안양 시민축제"
+        ],
+        "center": [
+          126.958,
+          37.3905
+        ],
+        "bbox": [
+          126.955,
+          37.389,
+          126.961,
+          37.392
+        ],
+        "total_length_m": 626.3,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.9,
+        "event_freq": 0.88,
+        "local_spot": 0.88,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5588,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.95,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.88,
+        "sub_score_tra": 0.98,
+        "score_100": 67,
+        "score_precise": 67.4,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            126.955,
+            37.389
+          ],
+          [
+            126.958,
+            37.3905
+          ],
+          [
+            126.961,
+            37.392
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_goyang_seoorung",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9024,
+              37.6275
+            ],
+            [
+              126.90188,
+              37.62935
+            ],
+            [
+              126.90045,
+              37.6307
+            ],
+            [
+              126.8985,
+              37.63119
+            ],
+            [
+              126.89655,
+              37.6307
+            ],
+            [
+              126.89512,
+              37.62935
+            ],
+            [
+              126.8946,
+              37.6275
+            ],
+            [
+              126.89512,
+              37.62565
+            ],
+            [
+              126.89655,
+              37.6243
+            ],
+            [
+              126.8985,
+              37.62381
+            ],
+            [
+              126.90045,
+              37.6243
+            ],
+            [
+              126.90188,
+              37.62565
+            ],
+            [
+              126.9024,
+              37.6275
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_goyang_seoorung",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "고양시 덕양구",
+        "dong": "용두동",
+        "dong_name": "경기 용두동",
+        "street_name": "고양 서오릉 숲길",
+        "vibe_desc": "유네스코 세계유산 왕릉과 소나무 숲길이 전하는 깊은 고요와 역사",
+        "theme": "🌲 왕릉·솔숲",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#서오릉 #세계문화유산 #조선왕릉솔숲",
+        "events_list": [
+          "서오릉 왕릉음악회"
+        ],
+        "center": [
+          126.8985,
+          37.6275
+        ],
+        "bbox": [
+          126.896,
+          37.625,
+          126.901,
+          37.63
+        ],
+        "total_length_m": 709.2,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "역사 유적 보행전용로",
+        "slope_pct": 1.8,
+        "density_dist_m": 6.8,
+        "event_freq": 0.78,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.3,
+        "linear_spot_score": 0.282,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 5.5,
+        "transit_diversity": 0.84,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.79,
+        "sub_score_tra": 0.811,
+        "score_100": 64,
+        "score_precise": 63.6,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.8,
+          "sigma": 0.0,
+          "status": "오순도순 (6.8m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.78,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.7917,
+          "s_diversity": 0.84,
+          "transit_walk_min": 5.5
+        },
+        "line_coords": [
+          [
+            126.896,
+            37.625
+          ],
+          [
+            126.8985,
+            37.6275
+          ],
+          [
+            126.901,
+            37.63
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_bucheon_sangdong_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7554,
+              37.5065
+            ],
+            [
+              126.75488,
+              37.50785
+            ],
+            [
+              126.75345,
+              37.50883
+            ],
+            [
+              126.7515,
+              37.50919
+            ],
+            [
+              126.74955,
+              37.50883
+            ],
+            [
+              126.74812,
+              37.50785
+            ],
+            [
+              126.7476,
+              37.5065
+            ],
+            [
+              126.74812,
+              37.50516
+            ],
+            [
+              126.74955,
+              37.50417
+            ],
+            [
+              126.7515,
+              37.50381
+            ],
+            [
+              126.75345,
+              37.50417
+            ],
+            [
+              126.75488,
+              37.50516
+            ],
+            [
+              126.7554,
+              37.5065
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_bucheon_sangdong_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "부천시 원미구",
+        "dong": "상동",
+        "dong_name": "경기 상동",
+        "street_name": "부천 상동호수공원길",
+        "vibe_desc": "호수 둘레길과 양귀비·메밀꽃밭, 수변 데크가 어우러진 부천의 오아시스",
+        "theme": "🌸 호수·꽃밭",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#상동호수공원 #부천호수산책 #계절꽃단지",
+        "events_list": [
+          "부천 판타스틱 영화제 야외상영"
+        ],
+        "center": [
+          126.7515,
+          37.5065
+        ],
+        "bbox": [
+          126.749,
+          37.505,
+          126.754,
+          37.508
+        ],
+        "total_length_m": 553.0,
+        "width_m": 5.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.9,
+        "event_freq": 0.89,
+        "local_spot": 0.89,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5651,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.95,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.89,
+        "sub_score_tra": 0.98,
+        "score_100": 68,
+        "score_precise": 68.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.89,
+          "s_local_spot": 0.89
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            126.749,
+            37.505
+          ],
+          [
+            126.7515,
+            37.5065
+          ],
+          [
+            126.754,
+            37.508
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_yongin_bojeong_cafe",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1174,
+              37.3225
+            ],
+            [
+              127.11694,
+              37.32384
+            ],
+            [
+              127.1157,
+              37.32483
+            ],
+            [
+              127.114,
+              37.32519
+            ],
+            [
+              127.1123,
+              37.32483
+            ],
+            [
+              127.11106,
+              37.32384
+            ],
+            [
+              127.1106,
+              37.3225
+            ],
+            [
+              127.11106,
+              37.32115
+            ],
+            [
+              127.1123,
+              37.32017
+            ],
+            [
+              127.114,
+              37.31981
+            ],
+            [
+              127.1157,
+              37.32017
+            ],
+            [
+              127.11694,
+              37.32115
+            ],
+            [
+              127.1174,
+              37.3225
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_yongin_bojeong_cafe",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "용인시 기흥구",
+        "dong": "보정동",
+        "dong_name": "경기 보정동",
+        "street_name": "용인 보정동 카페거리",
+        "vibe_desc": "단풍나무 가로수와 아치형 조명 아래 펼쳐지는 로맨틱한 보행자거리",
+        "theme": "☕ 단풍·카페",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#보정동카페거리 #죽전카페거리 #할로윈빛거리",
+        "events_list": [
+          "보정동 할로윈 축제",
+          "가을 플리마켓"
+        ],
+        "center": [
+          127.114,
+          37.3225
+        ],
+        "bbox": [
+          127.112,
+          37.321,
+          127.116,
+          37.324
+        ],
+        "total_length_m": 486.2,
+        "width_m": 4.2,
+        "car_control": 0.95,
+        "car_control_label": "보행자 전용 문화거리",
+        "slope_pct": 0.2,
+        "density_dist_m": 4.8,
+        "event_freq": 0.91,
+        "local_spot": 0.95,
+        "spots_per_100m": 8.4,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 12,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 0.8007,
+        "sub_score_eve": 0.93,
+        "sub_score_tra": 0.951,
+        "score_100": 64,
+        "score_precise": 63.6,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.8,
+          "sigma": 1.8,
+          "status": "북적북적 (4.8m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.91,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.94,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.112,
+            37.321
+          ],
+          [
+            127.114,
+            37.3225
+          ],
+          [
+            127.116,
+            37.324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_hanam_misa_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1954,
+              37.5635
+            ],
+            [
+              127.19488,
+              37.56484
+            ],
+            [
+              127.19345,
+              37.56583
+            ],
+            [
+              127.1915,
+              37.56619
+            ],
+            [
+              127.18955,
+              37.56583
+            ],
+            [
+              127.18812,
+              37.56484
+            ],
+            [
+              127.1876,
+              37.5635
+            ],
+            [
+              127.18812,
+              37.56215
+            ],
+            [
+              127.18955,
+              37.56117
+            ],
+            [
+              127.1915,
+              37.56081
+            ],
+            [
+              127.19345,
+              37.56117
+            ],
+            [
+              127.19488,
+              37.56215
+            ],
+            [
+              127.1954,
+              37.5635
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_hanam_misa_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "하남시",
+        "dong": "망월동",
+        "dong_name": "경기 망월동",
+        "street_name": "하남 미사호수공원길",
+        "vibe_desc": "도심 속 인공호수와 음악분수, 감성 펍이 둘러싼 신도시 대표 수변길",
+        "theme": "🌊 분수·수변",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#미사호수공원 #하남수변산책 #미사강변",
+        "events_list": [
+          "미사 호수 버스킹"
+        ],
+        "center": [
+          127.1915,
+          37.5635
+        ],
+        "bbox": [
+          127.189,
+          37.562,
+          127.194,
+          37.565
+        ],
+        "total_length_m": 552.7,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "수변공원 보행전용길",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.0,
+        "event_freq": 0.88,
+        "local_spot": 0.91,
+        "spots_per_100m": 5.1,
+        "linear_spot_score": 0.6332,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.93,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.895,
+        "sub_score_tra": 0.972,
+        "score_100": 71,
+        "score_precise": 70.9,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.91
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.93,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.189,
+            37.562
+          ],
+          [
+            127.1915,
+            37.5635
+          ],
+          [
+            127.194,
+            37.565
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_namyangju_dasan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2854,
+              37.5265
+            ],
+            [
+              127.28481,
+              37.52784
+            ],
+            [
+              127.2832,
+              37.52883
+            ],
+            [
+              127.281,
+              37.52919
+            ],
+            [
+              127.2788,
+              37.52883
+            ],
+            [
+              127.27719,
+              37.52784
+            ],
+            [
+              127.2766,
+              37.5265
+            ],
+            [
+              127.27719,
+              37.52515
+            ],
+            [
+              127.2788,
+              37.52417
+            ],
+            [
+              127.281,
+              37.52381
+            ],
+            [
+              127.2832,
+              37.52417
+            ],
+            [
+              127.28481,
+              37.52515
+            ],
+            [
+              127.2854,
+              37.5265
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_namyangju_dasan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "남양주시",
+        "dong": "조안면",
+        "dong_name": "경기 조안면",
+        "street_name": "남양주 다산생태공원길",
+        "vibe_desc": "정약용 유적지와 팔당호가 품은 연꽃습지, 고즈넉한 흙길 산책로",
+        "theme": "🏛️ 실학·팔당호",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#다산생태공원 #정약용유적지 #팔당호산책",
+        "events_list": [
+          "남양주 다산문화제"
+        ],
+        "center": [
+          127.281,
+          37.5265
+        ],
+        "bbox": [
+          127.278,
+          37.525,
+          127.284,
+          37.528
+        ],
+        "total_length_m": 625.5,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 생태공원 보행길",
+        "slope_pct": 0.2,
+        "density_dist_m": 6.2,
+        "event_freq": 0.84,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3597,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 7.0,
+        "transit_diversity": 0.78,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.82,
+        "sub_score_tra": 0.712,
+        "score_100": 58,
+        "score_precise": 58.3,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.84,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.6667,
+          "s_diversity": 0.78,
+          "transit_walk_min": 7.0
+        },
+        "line_coords": [
+          [
+            127.278,
+            37.525
+          ],
+          [
+            127.281,
+            37.5265
+          ],
+          [
+            127.284,
+            37.528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_siheung_gaetgol",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7794,
+              37.39
+            ],
+            [
+              126.77881,
+              37.3916
+            ],
+            [
+              126.7772,
+              37.39276
+            ],
+            [
+              126.775,
+              37.39319
+            ],
+            [
+              126.7728,
+              37.39276
+            ],
+            [
+              126.77119,
+              37.3916
+            ],
+            [
+              126.7706,
+              37.39
+            ],
+            [
+              126.77119,
+              37.3884
+            ],
+            [
+              126.7728,
+              37.38724
+            ],
+            [
+              126.775,
+              37.38681
+            ],
+            [
+              126.7772,
+              37.38724
+            ],
+            [
+              126.77881,
+              37.3884
+            ],
+            [
+              126.7794,
+              37.39
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_siheung_gaetgol",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "시흥시",
+        "dong": "장곡동",
+        "dong_name": "경기 장곡동",
+        "street_name": "시흥 갯골생태공원 벚꽃길",
+        "vibe_desc": "옛 염전 부지와 흔들전망대, 소금창고가 있는 내만갯골 생태탐방로",
+        "theme": "🌾 갯골·염전",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#시흥갯골생태공원 #흔들전망대 #소금창고둘레길",
+        "events_list": [
+          "시흥 갯골축제"
+        ],
+        "center": [
+          126.775,
+          37.39
+        ],
+        "bbox": [
+          126.772,
+          37.388,
+          126.778,
+          37.392
+        ],
+        "total_length_m": 692.0,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 생태공원 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.8,
+        "event_freq": 0.88,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.5,
+        "linear_spot_score": 0.3071,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.8,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.83,
+        "sub_score_tra": 0.77,
+        "score_100": 63,
+        "score_precise": 62.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.8,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            126.772,
+            37.388
+          ],
+          [
+            126.775,
+            37.39
+          ],
+          [
+            126.778,
+            37.392
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_uijeongbu_buyong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0724,
+              37.744
+            ],
+            [
+              127.07181,
+              37.7456
+            ],
+            [
+              127.0702,
+              37.74676
+            ],
+            [
+              127.068,
+              37.74719
+            ],
+            [
+              127.0658,
+              37.74676
+            ],
+            [
+              127.06419,
+              37.7456
+            ],
+            [
+              127.0636,
+              37.744
+            ],
+            [
+              127.06419,
+              37.7424
+            ],
+            [
+              127.0658,
+              37.74124
+            ],
+            [
+              127.068,
+              37.74081
+            ],
+            [
+              127.0702,
+              37.74124
+            ],
+            [
+              127.07181,
+              37.7424
+            ],
+            [
+              127.0724,
+              37.744
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_uijeongbu_buyong",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "의정부시",
+        "dong": "신곡동",
+        "dong_name": "경기 신곡동",
+        "street_name": "의정부 부용천 산책로",
+        "vibe_desc": "의정부 경전철을 따라 흐르는 맑은 수변과 조팝나무 꽃길",
+        "theme": "🌿 하천·경전철",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#부용천 #의정부경전철뷰 #수변산책로",
+        "events_list": [
+          "부용천 봄꽃 걷기대회"
+        ],
+        "center": [
+          127.068,
+          37.744
+        ],
+        "bbox": [
+          127.065,
+          37.742,
+          127.071,
+          37.746
+        ],
+        "total_length_m": 690.0,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "하천 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.1,
+        "event_freq": 0.8,
+        "local_spot": 0.84,
+        "spots_per_100m": 4.1,
+        "linear_spot_score": 0.5072,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8825,
+        "sub_score_eve": 0.82,
+        "sub_score_tra": 0.968,
+        "score_100": 67,
+        "score_precise": 66.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.1,
+          "sigma": 1.8,
+          "status": "도란도란 (5.1m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.8,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.92,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.065,
+            37.742
+          ],
+          [
+            127.068,
+            37.744
+          ],
+          [
+            127.071,
+            37.746
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_suwon_gwanggyosan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0324,
+              37.3075
+            ],
+            [
+              127.03181,
+              37.30935
+            ],
+            [
+              127.0302,
+              37.3107
+            ],
+            [
+              127.028,
+              37.31119
+            ],
+            [
+              127.0258,
+              37.3107
+            ],
+            [
+              127.02419,
+              37.30935
+            ],
+            [
+              127.0236,
+              37.3075
+            ],
+            [
+              127.02419,
+              37.30566
+            ],
+            [
+              127.0258,
+              37.3043
+            ],
+            [
+              127.028,
+              37.30381
+            ],
+            [
+              127.0302,
+              37.3043
+            ],
+            [
+              127.03181,
+              37.30566
+            ],
+            [
+              127.0324,
+              37.3075
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_suwon_gwanggyosan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "수원시 장안구",
+        "dong": "하광교동",
+        "dong_name": "경기 하광교동",
+        "street_name": "수원 광교저수지 수변숲길",
+        "vibe_desc": "광교산 자락 맑은 저수지와 벚꽃 가로수 목재 데크로드가 이어지는 코스",
+        "theme": "🌊 저수지·벚꽃",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#광교저수지 #광교산둘레길 #수변벚꽃데크",
+        "events_list": [
+          "광교산 벚꽃 걷기축제"
+        ],
+        "center": [
+          127.028,
+          37.3075
+        ],
+        "bbox": [
+          127.025,
+          37.305,
+          127.031,
+          37.31
+        ],
+        "total_length_m": 768.6,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "수변 보행전용데크",
+        "slope_pct": 0.4,
+        "density_dist_m": 5.2,
+        "event_freq": 0.89,
+        "local_spot": 0.86,
+        "spots_per_100m": 3.4,
+        "linear_spot_score": 0.4229,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.906,
+        "sub_score_eve": 0.875,
+        "sub_score_tra": 0.943,
+        "score_100": 72,
+        "score_precise": 72.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.2,
+          "sigma": 1.8,
+          "status": "도란도란 (5.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.89,
+          "s_local_spot": 0.86
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.025,
+            37.305
+          ],
+          [
+            127.028,
+            37.3075
+          ],
+          [
+            127.031,
+            37.31
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_suwon_manseok",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0084,
+              37.3025
+            ],
+            [
+              127.00781,
+              37.30385
+            ],
+            [
+              127.0062,
+              37.30483
+            ],
+            [
+              127.004,
+              37.30519
+            ],
+            [
+              127.0018,
+              37.30483
+            ],
+            [
+              127.00019,
+              37.30385
+            ],
+            [
+              126.9996,
+              37.3025
+            ],
+            [
+              127.00019,
+              37.30116
+            ],
+            [
+              127.0018,
+              37.30017
+            ],
+            [
+              127.004,
+              37.29981
+            ],
+            [
+              127.0062,
+              37.30017
+            ],
+            [
+              127.00781,
+              37.30116
+            ],
+            [
+              127.0084,
+              37.3025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_suwon_manseok",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "수원시 장안구",
+        "dong": "송죽동",
+        "dong_name": "경기 송죽동",
+        "street_name": "수원 만석공원 만석거 둘레길",
+        "vibe_desc": "조선 정조대왕이 축조한 만석거 저수지와 연꽃, 분수광장이 있는 역사공원",
+        "theme": "🏛️ 정조·호수",
+        "category": "heritage",
+        "is_landmark": false,
+        "highlight_tag": "#만석공원 #만석거 #정조역사산책",
+        "events_list": [
+          "만석골 가을 축제"
+        ],
+        "center": [
+          127.004,
+          37.3025
+        ],
+        "bbox": [
+          127.001,
+          37.301,
+          127.007,
+          37.304
+        ],
+        "total_length_m": 626.8,
+        "width_m": 5.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.9,
+        "event_freq": 0.89,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.9,
+        "linear_spot_score": 0.6182,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.95,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.895,
+        "sub_score_tra": 0.98,
+        "score_100": 69,
+        "score_precise": 68.6,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.89,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.001,
+            37.301
+          ],
+          [
+            127.004,
+            37.3025
+          ],
+          [
+            127.007,
+            37.304
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_seongnam_tancheon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1144,
+              37.365
+            ],
+            [
+              127.11388,
+              37.36709
+            ],
+            [
+              127.11245,
+              37.36863
+            ],
+            [
+              127.1105,
+              37.36919
+            ],
+            [
+              127.10855,
+              37.36863
+            ],
+            [
+              127.10712,
+              37.36709
+            ],
+            [
+              127.1066,
+              37.365
+            ],
+            [
+              127.10712,
+              37.36291
+            ],
+            [
+              127.10855,
+              37.36137
+            ],
+            [
+              127.1105,
+              37.36081
+            ],
+            [
+              127.11245,
+              37.36137
+            ],
+            [
+              127.11388,
+              37.36291
+            ],
+            [
+              127.1144,
+              37.365
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_seongnam_tancheon",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "성남시 분당구",
+        "dong": "정자동",
+        "dong_name": "경기 정자동",
+        "street_name": "정자동 탄천 수변보행로",
+        "vibe_desc": "정자동 카페골목과 나란히 흐르는 탄천의 버드나무 징검다리 산책로",
+        "theme": "🌿 하천·도심",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#분당탄천 #정자카페거리 #징검다리산책",
+        "events_list": [
+          "탄천 환경문화 페스티벌"
+        ],
+        "center": [
+          127.1105,
+          37.365
+        ],
+        "bbox": [
+          127.108,
+          37.362,
+          127.113,
+          37.368
+        ],
+        "total_length_m": 800.2,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "하천 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.9,
+        "event_freq": 0.91,
+        "local_spot": 0.95,
+        "spots_per_100m": 6.2,
+        "linear_spot_score": 0.781,
+        "cafe_interval_m": 16,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8297,
+        "sub_score_eve": 0.93,
+        "sub_score_tra": 0.984,
+        "score_100": 72,
+        "score_precise": 72.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.9,
+          "sigma": 1.8,
+          "status": "북적북적 (4.9m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.91,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.108,
+            37.362
+          ],
+          [
+            127.1105,
+            37.365
+          ],
+          [
+            127.113,
+            37.368
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_seongnam_jungang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1284,
+              37.377
+            ],
+            [
+              127.12781,
+              37.37859
+            ],
+            [
+              127.1262,
+              37.37976
+            ],
+            [
+              127.124,
+              37.38019
+            ],
+            [
+              127.1218,
+              37.37976
+            ],
+            [
+              127.12019,
+              37.37859
+            ],
+            [
+              127.1196,
+              37.377
+            ],
+            [
+              127.12019,
+              37.3754
+            ],
+            [
+              127.1218,
+              37.37424
+            ],
+            [
+              127.124,
+              37.37381
+            ],
+            [
+              127.1262,
+              37.37424
+            ],
+            [
+              127.12781,
+              37.3754
+            ],
+            [
+              127.1284,
+              37.377
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_seongnam_jungang",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "성남시 분당구",
+        "dong": "수내동",
+        "dong_name": "경기 수내동",
+        "street_name": "분당 중앙공원 잔디광장길",
+        "vibe_desc": "경주 안압지를 본뜬 분당호와 수내동 전통 한옥 가옥이 있는 도심 속 오아시스",
+        "theme": "🌳 한옥·호수",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#분당중앙공원 #분당호 #수내동한옥",
+        "events_list": [
+          "파크콘서트",
+          "중앙공원 가을 숲 산책"
+        ],
+        "center": [
+          127.124,
+          37.377
+        ],
+        "bbox": [
+          127.121,
+          37.375,
+          127.127,
+          37.379
+        ],
+        "total_length_m": 692.0,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.0,
+        "event_freq": 0.93,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5599,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.915,
+        "sub_score_tra": 0.984,
+        "score_100": 74,
+        "score_precise": 73.9,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.93,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.121,
+            37.375
+          ],
+          [
+            127.124,
+            37.377
+          ],
+          [
+            127.127,
+            37.379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_anyang_art_park",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9334,
+              37.4215
+            ],
+            [
+              126.93274,
+              37.42285
+            ],
+            [
+              126.93095,
+              37.42383
+            ],
+            [
+              126.9285,
+              37.42419
+            ],
+            [
+              126.92605,
+              37.42383
+            ],
+            [
+              126.92426,
+              37.42285
+            ],
+            [
+              126.9236,
+              37.4215
+            ],
+            [
+              126.92426,
+              37.42016
+            ],
+            [
+              126.92605,
+              37.41917
+            ],
+            [
+              126.9285,
+              37.41881
+            ],
+            [
+              126.93095,
+              37.41917
+            ],
+            [
+              126.93274,
+              37.42016
+            ],
+            [
+              126.9334,
+              37.4215
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_anyang_art_park",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "안양시 만안구",
+        "dong": "석수동",
+        "dong_name": "경기 석수동",
+        "street_name": "안양예술공원 조각예술로",
+        "vibe_desc": "삼성산 계곡을 따라 세계적 건축가들의 공공예술작품 50여 점이 숨은 예술숲",
+        "theme": "🎨 야외조각·계곡",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#안양예술공원 #APAP공공예술 #삼성산계곡숲",
+        "events_list": [
+          "안양공공예술프로젝트(APAP) 투어"
+        ],
+        "center": [
+          126.9285,
+          37.4215
+        ],
+        "bbox": [
+          126.925,
+          37.42,
+          126.932,
+          37.423
+        ],
+        "total_length_m": 702.4,
+        "width_m": 4.5,
+        "car_control": 0.9,
+        "car_control_label": "보행친화 예술거리",
+        "slope_pct": 1.5,
+        "density_dist_m": 5.3,
+        "event_freq": 0.92,
+        "local_spot": 0.92,
+        "spots_per_100m": 4.6,
+        "linear_spot_score": 0.5695,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.9,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.9272,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.91,
+        "score_100": 70,
+        "score_precise": 70.0,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.3,
+          "sigma": 1.8,
+          "status": "도란도란 (5.3m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.9,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            126.925,
+            37.42
+          ],
+          [
+            126.9285,
+            37.4215
+          ],
+          [
+            126.932,
+            37.423
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_bucheon_wonmisan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.8024,
+              37.504
+            ],
+            [
+              126.80181,
+              37.5056
+            ],
+            [
+              126.8002,
+              37.50676
+            ],
+            [
+              126.798,
+              37.50719
+            ],
+            [
+              126.7958,
+              37.50676
+            ],
+            [
+              126.79419,
+              37.5056
+            ],
+            [
+              126.7936,
+              37.504
+            ],
+            [
+              126.79419,
+              37.50241
+            ],
+            [
+              126.7958,
+              37.50124
+            ],
+            [
+              126.798,
+              37.50081
+            ],
+            [
+              126.8002,
+              37.50124
+            ],
+            [
+              126.80181,
+              37.50241
+            ],
+            [
+              126.8024,
+              37.504
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_bucheon_wonmisan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "부천시 원미구",
+        "dong": "춘의동",
+        "dong_name": "경기 춘의동",
+        "street_name": "부천 원미산 진달래동산길",
+        "vibe_desc": "봄이면 분홍빛 진달래 4만 그루가 만개하는 수도권 최고의 봄꽃 능선길",
+        "theme": "🌸 진달래·숲길",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#원미산진달래축제 #부천봄꽃명소 #분홍빛능선",
+        "events_list": [
+          "부천 원미산 진달래축제"
+        ],
+        "center": [
+          126.798,
+          37.504
+        ],
+        "bbox": [
+          126.795,
+          37.502,
+          126.801,
+          37.506
+        ],
+        "total_length_m": 691.3,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "숲길 보행전용로",
+        "slope_pct": 3.0,
+        "density_dist_m": 5.4,
+        "event_freq": 0.94,
+        "local_spot": 0.85,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3616,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.95,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.946,
+        "sub_score_eve": 0.895,
+        "sub_score_tra": 0.98,
+        "score_100": 82,
+        "score_precise": 82.4,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.4,
+          "sigma": 1.8,
+          "status": "도란도란 (5.4m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.85
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            126.795,
+            37.502
+          ],
+          [
+            126.798,
+            37.504
+          ],
+          [
+            126.801,
+            37.506
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_goyang_haengju",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.8254,
+              37.5975
+            ],
+            [
+              126.82481,
+              37.59934
+            ],
+            [
+              126.8232,
+              37.6007
+            ],
+            [
+              126.821,
+              37.60119
+            ],
+            [
+              126.8188,
+              37.6007
+            ],
+            [
+              126.81719,
+              37.59934
+            ],
+            [
+              126.8166,
+              37.5975
+            ],
+            [
+              126.81719,
+              37.59565
+            ],
+            [
+              126.8188,
+              37.5943
+            ],
+            [
+              126.821,
+              37.59381
+            ],
+            [
+              126.8232,
+              37.5943
+            ],
+            [
+              126.82481,
+              37.59565
+            ],
+            [
+              126.8254,
+              37.5975
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_goyang_haengju",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "고양시 덕양구",
+        "dong": "행주내동",
+        "dong_name": "경기 행주내동",
+        "street_name": "고양 행주산성 역사누리길",
+        "vibe_desc": "한강 하류와 방화대교의 붉은 아치를 조망하는 임진왜란 대첩의 역사숲길",
+        "theme": "🏛️ 산성·한강전망",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#행주산성 #행주대첩비 #방화대교노을뷰",
+        "events_list": [
+          "행주가 예술이야 야경축제"
+        ],
+        "center": [
+          126.821,
+          37.5975
+        ],
+        "bbox": [
+          126.818,
+          37.595,
+          126.824,
+          37.6
+        ],
+        "total_length_m": 767.2,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "역사공원 보행전용길",
+        "slope_pct": 2.6,
+        "density_dist_m": 5.8,
+        "event_freq": 0.88,
+        "local_spot": 0.84,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3585,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.86,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.86,
+        "sub_score_tra": 0.844,
+        "score_100": 72,
+        "score_precise": 71.7,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.86,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            126.818,
+            37.595
+          ],
+          [
+            126.821,
+            37.5975
+          ],
+          [
+            126.824,
+            37.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_goyang_jeongbalsan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7794,
+              37.6645
+            ],
+            [
+              126.77881,
+              37.66635
+            ],
+            [
+              126.7772,
+              37.6677
+            ],
+            [
+              126.775,
+              37.66819
+            ],
+            [
+              126.7728,
+              37.6677
+            ],
+            [
+              126.77119,
+              37.66635
+            ],
+            [
+              126.7706,
+              37.6645
+            ],
+            [
+              126.77119,
+              37.66266
+            ],
+            [
+              126.7728,
+              37.6613
+            ],
+            [
+              126.775,
+              37.66081
+            ],
+            [
+              126.7772,
+              37.6613
+            ],
+            [
+              126.77881,
+              37.66266
+            ],
+            [
+              126.7794,
+              37.6645
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_goyang_jeongbalsan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "고양시 일산동구",
+        "dong": "마두동",
+        "dong_name": "경기 마두동",
+        "street_name": "일산 정발산 공원둘레길",
+        "vibe_desc": "일산 도심 중심부에 우뚝 솟은 정발산의 울창한 솔잎 흙길과 평심루",
+        "theme": "🌲 도심숲·흙길",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#정발산공원 #평심루전망 #일산피톤치드",
+        "events_list": [
+          "정발산 숲속 힐링 걷기"
+        ],
+        "center": [
+          126.775,
+          37.6645
+        ],
+        "bbox": [
+          126.772,
+          37.662,
+          126.778,
+          37.667
+        ],
+        "total_length_m": 766.8,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 1.8,
+        "density_dist_m": 5.3,
+        "event_freq": 0.85,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.6,
+        "linear_spot_score": 0.5705,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9272,
+        "sub_score_eve": 0.875,
+        "sub_score_tra": 0.984,
+        "score_100": 78,
+        "score_precise": 78.4,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.3,
+          "sigma": 1.8,
+          "status": "도란도란 (5.3m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            126.772,
+            37.662
+          ],
+          [
+            126.775,
+            37.6645
+          ],
+          [
+            126.778,
+            37.667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_yongin_folk_village",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.1254,
+              37.258
+            ],
+            [
+              127.12481,
+              37.25959
+            ],
+            [
+              127.1232,
+              37.26076
+            ],
+            [
+              127.121,
+              37.26119
+            ],
+            [
+              127.1188,
+              37.26076
+            ],
+            [
+              127.11719,
+              37.25959
+            ],
+            [
+              127.1166,
+              37.258
+            ],
+            [
+              127.11719,
+              37.2564
+            ],
+            [
+              127.1188,
+              37.25524
+            ],
+            [
+              127.121,
+              37.25481
+            ],
+            [
+              127.1232,
+              37.25524
+            ],
+            [
+              127.12481,
+              37.2564
+            ],
+            [
+              127.1254,
+              37.258
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_yongin_folk_village",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "용인시 기흥구",
+        "dong": "보라동",
+        "dong_name": "경기 보라동",
+        "street_name": "용인 한국민속촌 옛마을길",
+        "vibe_desc": "초가지붕과 기와집 사이 지전과 나룻배가 떠 있는 조선시대 타임슬립 보행로",
+        "theme": "🏛️ 조선·민속촌",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#한국민속촌 #조선살롱 #전통마을체험",
+        "events_list": [
+          "웰컴투조선 페스티벌",
+          "민속촌 달빛 야행"
+        ],
+        "center": [
+          127.121,
+          37.258
+        ],
+        "bbox": [
+          127.118,
+          37.256,
+          127.124,
+          37.26
+        ],
+        "total_length_m": 692.7,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 흙길",
+        "slope_pct": 0.3,
+        "density_dist_m": 5.1,
+        "event_freq": 0.95,
+        "local_spot": 0.89,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.5053,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.9,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8825,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.91,
+        "score_100": 70,
+        "score_precise": 70.5,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.1,
+          "sigma": 1.8,
+          "status": "도란도란 (5.1m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.89
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.9,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.118,
+            37.256
+          ],
+          [
+            127.121,
+            37.258
+          ],
+          [
+            127.124,
+            37.26
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_yongin_ever_forest",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2084,
+              37.2975
+            ],
+            [
+              127.20774,
+              37.29934
+            ],
+            [
+              127.20595,
+              37.3007
+            ],
+            [
+              127.2035,
+              37.30119
+            ],
+            [
+              127.20105,
+              37.3007
+            ],
+            [
+              127.19926,
+              37.29934
+            ],
+            [
+              127.1986,
+              37.2975
+            ],
+            [
+              127.19926,
+              37.29566
+            ],
+            [
+              127.20105,
+              37.2943
+            ],
+            [
+              127.2035,
+              37.29381
+            ],
+            [
+              127.20595,
+              37.2943
+            ],
+            [
+              127.20774,
+              37.29566
+            ],
+            [
+              127.2084,
+              37.2975
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_yongin_ever_forest",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "용인시 처인구",
+        "dong": "포곡읍",
+        "dong_name": "경기 포곡읍",
+        "street_name": "용인 에버랜드 포레스트캠프길",
+        "vibe_desc": "에버랜드 뒤편 비밀의 은행나무 숲과 잔디밭이 선사하는 프라이빗 힐링로",
+        "theme": "🌲 비밀의숲·피크닉",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#포레스트캠프 #은행나무숲길 #용인자연휴양",
+        "events_list": [
+          "포레스트 힐링 요가 클래스"
+        ],
+        "center": [
+          127.2035,
+          37.2975
+        ],
+        "bbox": [
+          127.2,
+          37.295,
+          127.207,
+          37.3
+        ],
+        "total_length_m": 832.2,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "자연휴양림 보행전용길",
+        "slope_pct": 1.2,
+        "density_dist_m": 6.2,
+        "event_freq": 0.88,
+        "local_spot": 0.82,
+        "spots_per_100m": 2.5,
+        "linear_spot_score": 0.3154,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 5.5,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.85,
+        "sub_score_tra": 0.803,
+        "score_100": 68,
+        "score_precise": 67.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.82
+        },
+        "tra_detail": {
+          "s_walk": 0.7917,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.5
+        },
+        "line_coords": [
+          [
+            127.2,
+            37.295
+          ],
+          [
+            127.2035,
+            37.2975
+          ],
+          [
+            127.207,
+            37.3
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_paju_majang_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9224,
+              37.8195
+            ],
+            [
+              126.92181,
+              37.82084
+            ],
+            [
+              126.9202,
+              37.82183
+            ],
+            [
+              126.918,
+              37.82219
+            ],
+            [
+              126.9158,
+              37.82183
+            ],
+            [
+              126.91419,
+              37.82084
+            ],
+            [
+              126.9136,
+              37.8195
+            ],
+            [
+              126.91419,
+              37.81815
+            ],
+            [
+              126.9158,
+              37.81717
+            ],
+            [
+              126.918,
+              37.81681
+            ],
+            [
+              126.9202,
+              37.81717
+            ],
+            [
+              126.92181,
+              37.81815
+            ],
+            [
+              126.9224,
+              37.8195
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_paju_majang_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "파주시",
+        "dong": "광탄면",
+        "dong_name": "경기 광탄면",
+        "street_name": "파주 마장호수 출렁다리 수변길",
+        "vibe_desc": "아찔한 220m 흔들다리와 호수 둘레 3.3km를 감싸는 목재 수변 데크로드",
+        "theme": "🌉 출렁다리·호수",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#마장호수 #마장호수출렁다리 #호수데크로드",
+        "events_list": [
+          "마장호수 달빛 걷기"
+        ],
+        "center": [
+          126.918,
+          37.8195
+        ],
+        "bbox": [
+          126.915,
+          37.818,
+          126.921,
+          37.821
+        ],
+        "total_length_m": 623.7,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 수변 보행데크",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.1,
+        "event_freq": 0.94,
+        "local_spot": 0.89,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.501,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8825,
+        "sub_score_eve": 0.915,
+        "sub_score_tra": 0.828,
+        "score_100": 63,
+        "score_precise": 63.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.1,
+          "sigma": 1.8,
+          "status": "도란도란 (5.1m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.89
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            126.915,
+            37.818
+          ],
+          [
+            126.918,
+            37.8195
+          ],
+          [
+            126.921,
+            37.821
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_paju_gamaksan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.9824,
+              37.957
+            ],
+            [
+              126.98181,
+              37.9586
+            ],
+            [
+              126.9802,
+              37.95976
+            ],
+            [
+              126.978,
+              37.96019
+            ],
+            [
+              126.9758,
+              37.95976
+            ],
+            [
+              126.97419,
+              37.9586
+            ],
+            [
+              126.9736,
+              37.957
+            ],
+            [
+              126.97419,
+              37.9554
+            ],
+            [
+              126.9758,
+              37.95424
+            ],
+            [
+              126.978,
+              37.95381
+            ],
+            [
+              126.9802,
+              37.95424
+            ],
+            [
+              126.98181,
+              37.9554
+            ],
+            [
+              126.9824,
+              37.957
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_paju_gamaksan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "파주시",
+        "dong": "적성면",
+        "dong_name": "경기 적성면",
+        "street_name": "파주 감악산 출렁다리길",
+        "vibe_desc": "설마리 골짜기를 가로지르는 산악 현수교와 운계폭포의 웅장한 물줄기",
+        "theme": "🌉 산악현수교·폭포",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#감악산출렁다리 #운계폭포 #파주자연경관",
+        "events_list": [
+          "감악산 단풍축제"
+        ],
+        "center": [
+          126.978,
+          37.957
+        ],
+        "bbox": [
+          126.975,
+          37.955,
+          126.981,
+          37.959
+        ],
+        "total_length_m": 688.9,
+        "width_m": 3.8,
+        "car_control": 1.0,
+        "car_control_label": "산악 보행전용로",
+        "slope_pct": 4.2,
+        "density_dist_m": 6.5,
+        "event_freq": 0.84,
+        "local_spot": 0.76,
+        "spots_per_100m": 2.2,
+        "linear_spot_score": 0.2722,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.78,
+        "sub_score_env": 0.97,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.8,
+        "sub_score_tra": 0.762,
+        "score_100": 57,
+        "score_precise": 56.7,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 0.9
+        },
+        "pop_detail": {
+          "density_dist_m": 6.5,
+          "sigma": 0.0,
+          "status": "오순도순 (6.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.84,
+          "s_local_spot": 0.76
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.78,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            126.975,
+            37.955
+          ],
+          [
+            126.978,
+            37.957
+          ],
+          [
+            126.981,
+            37.959
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_gimpo_laveniche",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.6794,
+              37.6465
+            ],
+            [
+              126.67881,
+              37.64785
+            ],
+            [
+              126.6772,
+              37.64883
+            ],
+            [
+              126.675,
+              37.64919
+            ],
+            [
+              126.6728,
+              37.64883
+            ],
+            [
+              126.67119,
+              37.64785
+            ],
+            [
+              126.6706,
+              37.6465
+            ],
+            [
+              126.67119,
+              37.64516
+            ],
+            [
+              126.6728,
+              37.64417
+            ],
+            [
+              126.675,
+              37.64381
+            ],
+            [
+              126.6772,
+              37.64417
+            ],
+            [
+              126.67881,
+              37.64516
+            ],
+            [
+              126.6794,
+              37.6465
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_gimpo_laveniche",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "김포시",
+        "dong": "장기동",
+        "dong_name": "경기 장기동",
+        "street_name": "김포 라베니체 금빛수로 수변길",
+        "vibe_desc": "문보트가 떠다니는 인공 수로 양옆으로 이국적 상가와 야경이 빛나는 길",
+        "theme": "🌃 수로·야경",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#라베니체 #금빛수로 #문보트야경",
+        "events_list": [
+          "김포 도심축제 & 수상불꽃쇼"
+        ],
+        "center": [
+          126.675,
+          37.6465
+        ],
+        "bbox": [
+          126.672,
+          37.645,
+          126.678,
+          37.648
+        ],
+        "total_length_m": 624.8,
+        "width_m": 5.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 수변 보행광장",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.8,
+        "event_freq": 0.95,
+        "local_spot": 0.95,
+        "spots_per_100m": 7.2,
+        "linear_spot_score": 0.9003,
+        "cafe_interval_m": 14,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.94,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8007,
+        "sub_score_eve": 0.95,
+        "sub_score_tra": 0.976,
+        "score_100": 70,
+        "score_precise": 69.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.8,
+          "sigma": 1.8,
+          "status": "북적북적 (4.8m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.94,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            126.672,
+            37.645
+          ],
+          [
+            126.675,
+            37.6465
+          ],
+          [
+            126.678,
+            37.648
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_siheung_baegot",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.7354,
+              37.37
+            ],
+            [
+              126.73481,
+              37.3716
+            ],
+            [
+              126.7332,
+              37.37276
+            ],
+            [
+              126.731,
+              37.37319
+            ],
+            [
+              126.7288,
+              37.37276
+            ],
+            [
+              126.72719,
+              37.3716
+            ],
+            [
+              126.7266,
+              37.37
+            ],
+            [
+              126.72719,
+              37.36841
+            ],
+            [
+              126.7288,
+              37.36724
+            ],
+            [
+              126.731,
+              37.36681
+            ],
+            [
+              126.7332,
+              37.36724
+            ],
+            [
+              126.73481,
+              37.36841
+            ],
+            [
+              126.7354,
+              37.37
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_siheung_baegot",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "시흥시",
+        "dong": "정왕동",
+        "dong_name": "경기 정왕동",
+        "street_name": "시흥 배곧생명공원 배곧마루길",
+        "vibe_desc": "서해 바다 갯벌과 송도국제도시의 스카이라인을 마주하는 드넓은 언덕길",
+        "theme": "🌅 서해바다·일몰",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#배곧생명공원 #배곧마루 #서해노을명소",
+        "events_list": [
+          "배곧 노을 음악회"
+        ],
+        "center": [
+          126.731,
+          37.37
+        ],
+        "bbox": [
+          126.728,
+          37.368,
+          126.734,
+          37.372
+        ],
+        "total_length_m": 692.1,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행로",
+        "slope_pct": 0.8,
+        "density_dist_m": 5.1,
+        "event_freq": 0.91,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5599,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.8825,
+        "sub_score_eve": 0.905,
+        "sub_score_tra": 0.943,
+        "score_100": 72,
+        "score_precise": 72.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.1,
+          "sigma": 1.8,
+          "status": "도란도란 (5.1m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.91,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            126.728,
+            37.368
+          ],
+          [
+            126.731,
+            37.37
+          ],
+          [
+            126.734,
+            37.372
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_ansan_reed_marsh",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.8434,
+              37.277
+            ],
+            [
+              126.84274,
+              37.2786
+            ],
+            [
+              126.84095,
+              37.27976
+            ],
+            [
+              126.8385,
+              37.28019
+            ],
+            [
+              126.83605,
+              37.27976
+            ],
+            [
+              126.83426,
+              37.2786
+            ],
+            [
+              126.8336,
+              37.277
+            ],
+            [
+              126.83426,
+              37.2754
+            ],
+            [
+              126.83605,
+              37.27424
+            ],
+            [
+              126.8385,
+              37.27381
+            ],
+            [
+              126.84095,
+              37.27424
+            ],
+            [
+              126.84274,
+              37.2754
+            ],
+            [
+              126.8434,
+              37.277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_ansan_reed_marsh",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "안산시 상록구",
+        "dong": "사동",
+        "dong_name": "경기 사동",
+        "street_name": "안산 갈대습지공원 탐방로",
+        "vibe_desc": "시화호 수질 개선을 위해 조성된 국내 최초 대규모 인공습지와 갈대밭",
+        "theme": "🌾 습지·철새",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#안산갈대습지 #시화호자연생태 #갈대숲탐방",
+        "events_list": [
+          "안산 생태관광 페스티벌"
+        ],
+        "center": [
+          126.8385,
+          37.277
+        ],
+        "bbox": [
+          126.835,
+          37.275,
+          126.842,
+          37.279
+        ],
+        "total_length_m": 762.5,
+        "width_m": 4.6,
+        "car_control": 1.0,
+        "car_control_label": "완전 생태탐방로",
+        "slope_pct": 0.1,
+        "density_dist_m": 6.2,
+        "event_freq": 0.84,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.2,
+        "linear_spot_score": 0.2787,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 5.5,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.81,
+        "sub_score_tra": 0.803,
+        "score_100": 64,
+        "score_precise": 64.5,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.84,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.7917,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.5
+        },
+        "line_coords": [
+          [
+            126.835,
+            37.275
+          ],
+          [
+            126.8385,
+            37.277
+          ],
+          [
+            126.842,
+            37.279
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_hwaseong_jebudo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              126.6254,
+              37.1645
+            ],
+            [
+              126.62481,
+              37.16635
+            ],
+            [
+              126.6232,
+              37.1677
+            ],
+            [
+              126.621,
+              37.16819
+            ],
+            [
+              126.6188,
+              37.1677
+            ],
+            [
+              126.61719,
+              37.16635
+            ],
+            [
+              126.6166,
+              37.1645
+            ],
+            [
+              126.61719,
+              37.16266
+            ],
+            [
+              126.6188,
+              37.1613
+            ],
+            [
+              126.621,
+              37.16081
+            ],
+            [
+              126.6232,
+              37.1613
+            ],
+            [
+              126.62481,
+              37.16266
+            ],
+            [
+              126.6254,
+              37.1645
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_hwaseong_jebudo",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "화성시",
+        "dong": "서신면",
+        "dong_name": "경기 서신면",
+        "street_name": "화성 제부도 바닷길 해안데크",
+        "vibe_desc": "하루 두 번 바닷길이 열리는 모세의 기적과 매바위 절벽 해안 데크",
+        "theme": "🏖️ 바닷길·매바위",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#제부도 #모세의기적 #제부도워터워크",
+        "events_list": [
+          "제부도 바다 축제"
+        ],
+        "center": [
+          126.621,
+          37.1645
+        ],
+        "bbox": [
+          126.618,
+          37.162,
+          126.624,
+          37.167
+        ],
+        "total_length_m": 769.3,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "해안 보행전용데크",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.4,
+        "event_freq": 0.89,
+        "local_spot": 0.86,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.5037,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.78,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.946,
+        "sub_score_eve": 0.875,
+        "sub_score_tra": 0.762,
+        "score_100": 61,
+        "score_precise": 61.1,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.4,
+          "sigma": 1.8,
+          "status": "도란도란 (5.4m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.89,
+          "s_local_spot": 0.86
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.78,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            126.618,
+            37.162
+          ],
+          [
+            126.621,
+            37.1645
+          ],
+          [
+            126.624,
+            37.167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_uiwang_baegun_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.0164,
+              37.384
+            ],
+            [
+              127.01574,
+              37.3856
+            ],
+            [
+              127.01395,
+              37.38676
+            ],
+            [
+              127.0115,
+              37.38719
+            ],
+            [
+              127.00905,
+              37.38676
+            ],
+            [
+              127.00726,
+              37.3856
+            ],
+            [
+              127.0066,
+              37.384
+            ],
+            [
+              127.00726,
+              37.3824
+            ],
+            [
+              127.00905,
+              37.38124
+            ],
+            [
+              127.0115,
+              37.38081
+            ],
+            [
+              127.01395,
+              37.38124
+            ],
+            [
+              127.01574,
+              37.3824
+            ],
+            [
+              127.0164,
+              37.384
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_uiwang_baegun_lake",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "의왕시",
+        "dong": "학의동",
+        "dong_name": "경기 학의동",
+        "street_name": "의왕 백운호수 생태순환데크",
+        "vibe_desc": "바라산과 청계산이 감싸 안은 호수 둘레 3km를 온전히 걷는 수변 명소",
+        "theme": "🌊 호수·순환데크",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#백운호수 #생태순환길 #의왕수변맛집",
+        "events_list": [
+          "백운호수 물빛 음악회"
+        ],
+        "center": [
+          127.0115,
+          37.384
+        ],
+        "bbox": [
+          127.008,
+          37.382,
+          127.015,
+          37.386
+        ],
+        "total_length_m": 761.8,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "수상 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.0,
+        "event_freq": 0.9,
+        "local_spot": 0.92,
+        "spots_per_100m": 4.6,
+        "linear_spot_score": 0.5743,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.857,
+        "sub_score_eve": 0.91,
+        "sub_score_tra": 0.902,
+        "score_100": 66,
+        "score_precise": 66.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.0,
+          "sigma": 1.8,
+          "status": "도란도란 (5.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.88,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.008,
+            37.382
+          ],
+          [
+            127.0115,
+            37.384
+          ],
+          [
+            127.015,
+            37.386
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_namyangju_water_garden",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3184,
+              37.56
+            ],
+            [
+              127.31774,
+              37.5616
+            ],
+            [
+              127.31595,
+              37.56276
+            ],
+            [
+              127.3135,
+              37.56319
+            ],
+            [
+              127.31105,
+              37.56276
+            ],
+            [
+              127.30926,
+              37.5616
+            ],
+            [
+              127.3086,
+              37.56
+            ],
+            [
+              127.30926,
+              37.55841
+            ],
+            [
+              127.31105,
+              37.55724
+            ],
+            [
+              127.3135,
+              37.55681
+            ],
+            [
+              127.31595,
+              37.55724
+            ],
+            [
+              127.31774,
+              37.55841
+            ],
+            [
+              127.3184,
+              37.56
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_namyangju_water_garden",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "남양주시",
+        "dong": "조안면",
+        "dong_name": "경기 조안면",
+        "street_name": "남양주 물의정원 북한강변길",
+        "vibe_desc": "북한강변 뱃나들이교와 물마음길, 계절마다 피어나는 노랑코스모스의 천국",
+        "theme": "🌸 북한강·꽃정원",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#물의정원 #북한강물마음길 #양귀비꽃단지",
+        "events_list": [
+          "물의정원 봄꽃 페스티벌"
+        ],
+        "center": [
+          127.3135,
+          37.56
+        ],
+        "bbox": [
+          127.31,
+          37.558,
+          127.317,
+          37.562
+        ],
+        "total_length_m": 760.6,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 강변 보행로",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.5,
+        "event_freq": 0.92,
+        "local_spot": 0.85,
+        "spots_per_100m": 3.3,
+        "linear_spot_score": 0.4108,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.9622,
+        "sub_score_eve": 0.885,
+        "sub_score_tra": 0.952,
+        "score_100": 81,
+        "score_precise": 80.6,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.5,
+          "sigma": 1.8,
+          "status": "도란도란 (5.5m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.85
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.88,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.31,
+            37.558
+          ],
+          [
+            127.3135,
+            37.56
+          ],
+          [
+            127.317,
+            37.562
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_pocheon_bidulginang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.2124,
+              38.0845
+            ],
+            [
+              127.21181,
+              38.08635
+            ],
+            [
+              127.2102,
+              38.0877
+            ],
+            [
+              127.208,
+              38.08819
+            ],
+            [
+              127.2058,
+              38.0877
+            ],
+            [
+              127.20419,
+              38.08635
+            ],
+            [
+              127.2036,
+              38.0845
+            ],
+            [
+              127.20419,
+              38.08266
+            ],
+            [
+              127.2058,
+              38.0813
+            ],
+            [
+              127.208,
+              38.08081
+            ],
+            [
+              127.2102,
+              38.0813
+            ],
+            [
+              127.21181,
+              38.08266
+            ],
+            [
+              127.2124,
+              38.0845
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_pocheon_bidulginang",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "포천시",
+        "dong": "영북면",
+        "dong_name": "경기 영북면",
+        "street_name": "포천 비둘기낭 한탄강 주상절리길",
+        "vibe_desc": "에메랄드빛 폭포와 현무암 협곡, 한탄강 유네스코 세계지질공원의 웅장함",
+        "theme": "🏞️ 주상절리·폭포",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#비둘기낭폭포 #한탄강주상절리 #유네스코지질공원",
+        "events_list": [
+          "한탄강 지질트레킹 대행진"
+        ],
+        "center": [
+          127.208,
+          38.0845
+        ],
+        "bbox": [
+          127.205,
+          38.082,
+          127.211,
+          38.087
+        ],
+        "total_length_m": 764.8,
+        "width_m": 4.0,
+        "car_control": 1.0,
+        "car_control_label": "지질공원 보행데크",
+        "slope_pct": 1.6,
+        "density_dist_m": 6.8,
+        "event_freq": 0.82,
+        "local_spot": 0.76,
+        "spots_per_100m": 2.2,
+        "linear_spot_score": 0.2779,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 6.5,
+        "transit_diversity": 0.76,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.79,
+        "sub_score_tra": 0.729,
+        "score_100": 57,
+        "score_precise": 57.4,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.8,
+          "sigma": 0.0,
+          "status": "오순도순 (6.8m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.82,
+          "s_local_spot": 0.76
+        },
+        "tra_detail": {
+          "s_walk": 0.7083,
+          "s_diversity": 0.76,
+          "transit_walk_min": 6.5
+        },
+        "line_coords": [
+          [
+            127.205,
+            38.082
+          ],
+          [
+            127.208,
+            38.0845
+          ],
+          [
+            127.211,
+            38.087
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gyeonggi_yangpyeong_yongmunsan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.5824,
+              37.5345
+            ],
+            [
+              127.58181,
+              37.53634
+            ],
+            [
+              127.5802,
+              37.5377
+            ],
+            [
+              127.578,
+              37.53819
+            ],
+            [
+              127.5758,
+              37.5377
+            ],
+            [
+              127.57419,
+              37.53634
+            ],
+            [
+              127.5736,
+              37.5345
+            ],
+            [
+              127.57419,
+              37.53265
+            ],
+            [
+              127.5758,
+              37.5313
+            ],
+            [
+              127.578,
+              37.53081
+            ],
+            [
+              127.5802,
+              37.5313
+            ],
+            [
+              127.58181,
+              37.53265
+            ],
+            [
+              127.5824,
+              37.5345
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gyeonggi_yangpyeong_yongmunsan",
+        "province": "경기",
+        "sido_code": "gyeonggi",
+        "sgg": "양평군",
+        "dong": "용문면",
+        "dong_name": "경기 용문면",
+        "street_name": "양평 용문산 천년은행나무길",
+        "vibe_desc": "1100년 된 동양 최대 은행나무와 시원한 계곡을 따라 걷는 힐링 흙길",
+        "theme": "🍂 은행나무·계곡",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#용문산은행나무 #천년고찰용문사 #양평계곡숲",
+        "events_list": [
+          "양평 용문산 산나물축제"
+        ],
+        "center": [
+          127.578,
+          37.5345
+        ],
+        "bbox": [
+          127.575,
+          37.532,
+          127.581,
+          37.537
+        ],
+        "total_length_m": 767.5,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "사찰림 보행전용길",
+        "slope_pct": 1.5,
+        "density_dist_m": 6.2,
+        "event_freq": 0.88,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3583,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.84,
+        "sub_score_tra": 0.828,
+        "score_100": 69,
+        "score_precise": 69.2,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            127.575,
+            37.532
+          ],
+          [
+            127.578,
+            37.5345
+          ],
+          [
+            127.581,
+            37.537
+          ]
+        ]
+      }
+    }
+  ]
+}

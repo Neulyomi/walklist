@@ -1,13 +1,18 @@
-# Byte-compiled / optimized / DLL files
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 
-# OS generated files
+# OS & Office temp files
 .DS_Store
 Thumbs.db
+~$*.docx
 
-# Virtual environments
+# Virtual environments & secrets
 .venv/
 venv/
 env/
+.env
+
+# Large raw datasets (>25MB / >100MB GitHub limit — kept locally)
+제안서/research/proposal_portfolio/nemotron_*.csv
