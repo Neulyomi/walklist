@@ -316,6 +316,76 @@ def run_checks():
         wheel_zoom(300, steps=2)
         audit_pin_lock("Daegu desktop wheel zoom-out")
 
+        # Check H: '거리 알아보기' rename + dynamic weighted sub-score bars across presets (Seongsu)
+        cdp.eval_js("""
+        (async () => {
+          const dbg = window.__walklistDebug;
+          dbg.STATE.currentRegion = 'seoul';
+          dbg.STATE.searchQuery = '';
+          const sel = document.getElementById('pc-region-select');
+          if (sel) sel.value = 'seoul';
+          await dbg.loadRegionData('seoul', { autoFitMap: false });
+          dbg.selectStreet('seoul_seongsu_yeonmu', false);
+          dbg.applyPreferencePreset('healing', 'e2e');
+        })()
+        """)
+        time.sleep(0.5)
+        healing_info = cdp.eval_js("""
+        (() => {
+          const bladeTitle = document.querySelector('#pc-detail-blade .detail-top-title')?.textContent?.trim();
+          const inlineTitle = document.querySelector('#panel-detail-view .detail-top-title')?.textContent?.trim();
+          const hasOldReportText = document.body.textContent.includes('산책 평가 리포트');
+          const rows = Array.from(document.querySelectorAll('#detail-content-blade .metric-bar-row')).map(row => {
+            const sc = row.querySelector('.metric-bar-score');
+            return {
+              key: row.dataset.metricKey,
+              contrib: Number(sc.dataset.contrib),
+              budget: Number(sc.dataset.budget),
+              hasKeyPill: Boolean(row.querySelector('.metric-key-pill'))
+            };
+          });
+          // Scroll detail blade down slightly so metric bars & sum row are clearly centered in screenshot
+          const body = document.getElementById('detail-content-blade');
+          if (body) body.scrollTop = 260;
+          return { bladeTitle, inlineTitle, hasOldReportText, rows, total: window.__walklistDebug.STATE.activePreset, sum: Number(rows.reduce((a, r) => a + r.contrib, 0).toFixed(1)) };
+        })()
+        """)
+        assert healing_info["bladeTitle"] == "거리 알아보기" and healing_info["inlineTitle"] == "거리 알아보기", f"Rename mismatch: {healing_info}"
+        assert not healing_info["hasOldReportText"], "Legacy '산책 평가 리포트' still present in DOM"
+        assert healing_info["sum"] == 49.0, f"Seongsu healing sum != 49.0: {healing_info}"
+        assert all(r["contrib"] <= r["budget"] for r in healing_info["rows"]), f"Healing contrib > budget: {healing_info}"
+        time.sleep(0.3)
+        save_shot("qa_detail_healing.png")
+
+        cdp.eval_js("window.__walklistDebug.applyPreferencePreset('culture', 'e2e');")
+        time.sleep(0.5)
+        culture_info = cdp.eval_js("""
+        (() => {
+          const rows = Array.from(document.querySelectorAll('#detail-content-blade .metric-bar-row')).map(row => {
+            const sc = row.querySelector('.metric-bar-score');
+            return {
+              key: row.dataset.metricKey,
+              contrib: Number(sc.dataset.contrib),
+              budget: Number(sc.dataset.budget),
+              hasKeyPill: Boolean(row.querySelector('.metric-key-pill'))
+            };
+          });
+          const body = document.getElementById('detail-content-blade');
+          if (body) body.scrollTop = 260;
+          return { rows, sum: Number(rows.reduce((a, r) => a + r.contrib, 0).toFixed(1)) };
+        })()
+        """)
+        assert culture_info["sum"] == 76.0, f"Seongsu culture sum != 76.0: {culture_info}"
+        assert all(r["contrib"] <= r["budget"] for r in culture_info["rows"]), f"Culture contrib > budget: {culture_info}"
+        h_map = {r["key"]: r["contrib"] for r in healing_info["rows"]}
+        c_map = {r["key"]: r["contrib"] for r in culture_info["rows"]}
+        changed_keys = [k for k in h_map if h_map[k] != c_map[k]]
+        assert len(changed_keys) == 4, f"Expected all 4 metric contributions to change, got {h_map} vs {c_map}"
+        assert c_map["tra"] > h_map["tra"] and h_map["pop"] > c_map["pop"], f"Direction mismatch: {h_map} vs {c_map}"
+        time.sleep(0.3)
+        save_shot("qa_detail_culture.png")
+        print(f"[PASS] '거리 알아보기' rename + dynamic weighted bars verified (healing 49={h_map} -> culture 76={c_map})")
+
         # 2. Mobile checks (390x844): pin-lock + Layer-OFF toast vs banner zero overlap & zero clipping
         set_viewport(cdp, 390, 844, mobile=True, dpr=2.0)
         cdp.call("Page.navigate", {"url": BASE_URL})
