@@ -384,7 +384,24 @@ def run_checks():
         assert c_map["tra"] > h_map["tra"] and h_map["pop"] > c_map["pop"], f"Direction mismatch: {h_map} vs {c_map}"
         time.sleep(0.3)
         save_shot("qa_detail_culture.png")
+        route_check = cdp.eval_js("""
+        (() => {
+          const map = window.__walklistDebug.STATE.map;
+          const entry = document.querySelector('.walk-entry-marker');
+          const host = entry?.closest('.maplibregl-marker');
+          return {
+            hasRouteSource: Boolean(map.getSource('walklist-route-source')),
+            hasRouteLayer: Boolean(map.getLayer('walklist-selected-route')),
+            hasHaloLayer: Boolean(map.getLayer('walklist-selected-route-halo')),
+            entryText: entry?.textContent?.trim() || null,
+            entryHostPos: host ? getComputedStyle(host).position : null
+          };
+        })()
+        """)
+        assert not route_check["hasRouteSource"] and not route_check["hasRouteLayer"] and not route_check["hasHaloLayer"], f"Dashed route still exists: {route_check}"
+        assert route_check["entryText"] == "출발" and route_check["entryHostPos"] == "absolute", f"Entry marker broken: {route_check}"
         print(f"[PASS] '거리 알아보기' rename + dynamic weighted bars verified (healing 49={h_map} -> culture 76={c_map})")
+        print("[PASS] Dashed route line removed cleanly; '출발' entry marker remains locked")
 
         # 2. Mobile checks (390x844): pin-lock + Layer-OFF toast vs banner zero overlap & zero clipping
         set_viewport(cdp, 390, 844, mobile=True, dpr=2.0)

@@ -919,8 +919,6 @@
     const layerIds = [
       'walklist-polygons-fill',
       'walklist-polygons-stroke',
-      'walklist-selected-route-halo',
-      'walklist-selected-route',
       'walklist-minor-circles',
       'walklist-minor-labels'
     ];
@@ -1058,7 +1056,7 @@
       setupWalkLayers();
       pushMapData();
       if (!STATE.walkLayerVisible) {
-        ['walklist-polygons-fill', 'walklist-polygons-stroke', 'walklist-selected-route-halo', 'walklist-selected-route', 'walklist-minor-circles', 'walklist-minor-labels']
+        ['walklist-polygons-fill', 'walklist-polygons-stroke', 'walklist-minor-circles', 'walklist-minor-labels']
           .forEach((id) => STATE.map.getLayer(id) && STATE.map.setLayoutProperty(id, 'visibility', 'none'));
       }
       if (STATE.selectedId) updateSelectedMapVisuals(STATE.selectedId);
@@ -1073,13 +1071,6 @@
       STATE.map.addSource('walklist-source', {
         type: 'geojson',
         promoteId: 'id',
-        data: { type: 'FeatureCollection', features: [] }
-      });
-    }
-
-    if (!STATE.map.getSource('walklist-route-source')) {
-      STATE.map.addSource('walklist-route-source', {
-        type: 'geojson',
         data: { type: 'FeatureCollection', features: [] }
       });
     }
@@ -1154,30 +1145,6 @@
             IS_TOP5, 0.85,
             ['match', ['get', 'grade'], 'S', 0.72, 'A', 0.68, 'B', 0.62, 0.45]
           ]
-        }
-      });
-    }
-
-    if (!STATE.map.getLayer('walklist-selected-route-halo')) {
-      STATE.map.addLayer({
-        id: 'walklist-selected-route-halo',
-        type: 'line',
-        source: 'walklist-route-source',
-        layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': '#FFFFFF', 'line-width': 6.5, 'line-opacity': 0.96 }
-      });
-    }
-
-    if (!STATE.map.getLayer('walklist-selected-route')) {
-      STATE.map.addLayer({
-        id: 'walklist-selected-route',
-        type: 'line',
-        source: 'walklist-route-source',
-        layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: {
-          'line-color': ['coalesce', ['get', 'route_color'], '#03C75A'],
-          'line-width': 3.4,
-          'line-dasharray': [2, 1.4]
         }
       });
     }
@@ -1463,28 +1430,12 @@
       }
     });
 
-    const routeSrc = STATE.map.getSource('walklist-route-source');
-    if (!routeSrc) return;
-
     const feat = targetId ? STATE.currentGeojson.features.find((f) => f.properties.id === targetId) : null;
-    if (!feat || !STATE.walkLayerVisible) {
-      routeSrc.setData({ type: 'FeatureCollection', features: [] });
-      return;
-    }
+    if (!feat || !STATE.walkLayerVisible) return;
 
     const p = feat.properties;
-    if (Array.isArray(p.line_coords) && p.line_coords.length >= 2) {
-      const gColor = (GRADE_META[p.grade] || GRADE_META.A).mapStroke;
-      routeSrc.setData({
-        type: 'FeatureCollection',
-        features: [{
-          type: 'Feature',
-          properties: { route_color: gColor },
-          geometry: { type: 'LineString', coordinates: p.line_coords }
-        }]
-      });
-
-      // 최단 진입 지점(출발) 마커 표시
+    if (Array.isArray(p.line_coords) && p.line_coords.length >= 1) {
+      // 최단 진입 지점(출발) 마커 표시 (3점 직선 근사 점선은 실제 보행로와 오차가 있어 제거)
       const entryEl = document.createElement('div');
       entryEl.className = 'walk-entry-marker';
       entryEl.textContent = '출발';
@@ -1494,8 +1445,6 @@
           .setLngLat(p.line_coords[0])
           .addTo(STATE.map)
       );
-    } else {
-      routeSrc.setData({ type: 'FeatureCollection', features: [] });
     }
   }
 
