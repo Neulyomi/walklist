@@ -1024,6 +1024,7 @@
       STATE.map.on('moveend', () => {
         if (STATE.isSelectingFocus) {
           STATE.isSelectingFocus = false;
+          renderTopMarkers(getFilteredFeatures().slice(0, 5));
         } else {
           renderStreetList();
         }
@@ -1201,7 +1202,7 @@
         id: 'walklist-minor-labels',
         type: 'symbol',
         source: 'walklist-minor-source',
-        minzoom: 13.0,
+        minzoom: 12.0,
         layout: {
           'text-field': ['get', 'street_name'],
           'text-font': STATE.mapFontStack,
@@ -1263,6 +1264,14 @@
     });
   }
 
+  function createMarkerHost(childEl, { zIndex = null, selected = false, hovered = false } = {}) {
+    const host = document.createElement('div');
+    host.className = `walk-marker-host${selected ? ' is-selected' : ''}${hovered ? ' is-hovered' : ''}`;
+    if (zIndex !== null) host.style.zIndex = String(zIndex);
+    host.appendChild(childEl);
+    return host;
+  }
+
   function clearTopMarkers() {
     STATE.topMarkers.forEach((m) => m.remove());
     STATE.topMarkers = [];
@@ -1301,7 +1310,9 @@
     }
 
     document.querySelectorAll('.walk-pin-marker').forEach((pin) => {
-      pin.classList.toggle('is-hovered', Boolean(targetId) && pin.dataset.streetId === targetId);
+      const active = Boolean(targetId) && pin.dataset.streetId === targetId;
+      pin.classList.toggle('is-hovered', active);
+      pin.closest('.walk-marker-host')?.classList.toggle('is-hovered', active);
     });
 
     document.querySelectorAll('.street-row').forEach((row) => {
@@ -1319,7 +1330,8 @@
           const tip = document.createElement('div');
           tip.className = 'map-hover-tooltip tabular-nums';
           tip.innerHTML = `<span class="mht-grade">${p.grade} ${p.score_100}</span><span>${shortenPinName(p.street_name, false)}</span>`;
-          STATE.hoverMarker = new maplibregl.Marker({ element: tip, anchor: 'bottom', offset: [0, -6] })
+          const host = createMarkerHost(tip, { zIndex: 34 });
+          STATE.hoverMarker = new maplibregl.Marker({ element: host, anchor: 'bottom', offset: [0, -6] })
             .setLngLat(p.center)
             .addTo(STATE.map);
         }
@@ -1351,12 +1363,14 @@
       if (selFeat) pinFeatures.push(selFeat);
     }
 
-    const pinIds = new Set(pinFeatures.map((f) => f.properties.id));
-    updateMinorSource(pinIds);
-
     const visRect = getVisibleCanvasRect();
     const mobile = !isDesktop();
-    const placedPoints = [];
+    const placedBoxes = [];
+    const renderedPinIds = new Set();
+
+    const boxesOverlap = (a, b) => !(
+      a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom
+    );
 
     // 선택된 핀을 최우선으로 배치해 충돌 시 비선택 핀이 양보하도록 정렬
     pinFeatures.sort((a, b) => (b.properties.id === STATE.selectedId ? 1 : 0) - (a.properties.id === STATE.selectedId ? 1 : 0));
@@ -1367,44 +1381,74 @@
 
       const isSelected = p.id === STATE.selectedId;
       const pt = STATE.map.project(p.center);
+      const labelText = shortenPinName(p.street_name, mobile);
+      const halfW = Math.max(54, Math.round((46 + labelText.length * 10.5) / 2));
+      const pinH = 30;
+      const pad = 4;
 
+      const makeBox = (anchor) => (anchor === 'bottom'
+        ? { left: pt.x - halfW - pad, right: pt.x + halfW + pad, top: pt.y - pinH - 6 - pad, bottom: pt.y + pad }
+        : { left: pt.x - halfW - pad, right: pt.x + halfW + pad, top: pt.y - pad, bottom: pt.y + pinH + 6 + pad });
+
+      let chosenAnchor = 'bottom';
       if (!isSelected) {
         if (mobile) {
           const insideSafe = (
-            pt.x >= visRect.left + 44 &&
-            pt.x <= visRect.right - 44 &&
+            pt.x >= visRect.left + 36 &&
+            pt.x <= visRect.right - 36 &&
             pt.y >= visRect.top + 16 &&
-            pt.y <= visRect.bottom - 42
+            pt.y <= visRect.bottom - 36
           );
           if (!insideSafe) return;
         }
-        // 밀집 도심(광화문·덕수궁·청계천 등)에서 말풍선 핀끼리 겹치지 않도록 2D 충돌 회피
-        const collides = placedPoints.some((other) => Math.abs(pt.x - other.x) < 104 && Math.abs(pt.y - other.y) < 32);
-        if (collides) return;
+        // 같은 중심점(p.center) 위에서 bottom 충돌 시 top 방향(꼬리 반전)으로 우선 회피
+        const bottomBox = makeBox('bottom');
+        if (placedBoxes.some((other) => boxesOverlap(bottomBox, other))) {
+          const topBox = makeBox('top');
+          if (!placedBoxes.some((other) => boxesOverlap(topBox, other))) {
+            chosenAnchor = 'top';
+          } else {
+            return;
+          }
+        }
       }
 
-      placedPoints.push({ x: pt.x, y: pt.y });
+      placedBoxes.push(makeBox(chosenAnchor));
+      renderedPinIds.add(p.id);
 
       const gradeLower = (p.grade || 'b').toLowerCase();
+      const isHovered = p.id === STATE.hoveredId;
       const el = document.createElement('button');
       el.type = 'button';
       el.dataset.streetId = p.id;
-      el.className = `walk-pin-marker grade-${gradeLower}${isSelected ? ' selected' : ''}${p.id === STATE.hoveredId ? ' is-hovered' : ''}`;
-      el.style.zIndex = isSelected ? '30' : String(20 - idx);
+      el.dataset.anchor = chosenAnchor;
+      el.className = `walk-pin-marker grade-${gradeLower}${chosenAnchor === 'top' ? ' tail-top' : ''}${isSelected ? ' selected' : ''}${isHovered ? ' is-hovered' : ''}`;
       el.setAttribute('aria-label', `${p.street_name} ${p.grade}등급 ${p.score_100}점`);
-
-      el.innerHTML = `<span class="walk-pin-badge tabular-nums">${p.grade} ${p.score_100}</span><span>${shortenPinName(p.street_name, mobile)}</span>`;
+      el.innerHTML = `<span class="walk-pin-badge tabular-nums">${p.grade} ${p.score_100}</span><span>${labelText}</span>`;
 
       el.addEventListener('click', (ev) => {
         ev.stopPropagation();
         selectStreet(p.id, true);
       });
+      if (!mobile) {
+        el.addEventListener('mouseenter', () => setHoveredStreet(p.id, { fromMap: true }));
+        el.addEventListener('mouseleave', () => setHoveredStreet(null, { fromMap: true }));
+      }
 
-      const marker = new maplibregl.Marker({ element: el, anchor: 'bottom', offset: [0, -4] })
+      const host = createMarkerHost(el, {
+        zIndex: isSelected ? 40 : 20 - idx,
+        selected: isSelected,
+        hovered: isHovered
+      });
+      const offsetY = chosenAnchor === 'bottom' ? -6 : 6;
+      const marker = new maplibregl.Marker({ element: host, anchor: chosenAnchor, offset: [0, offsetY] })
         .setLngLat(p.center)
         .addTo(STATE.map);
       STATE.topMarkers.push(marker);
     });
+
+    // 실제로 DOM 핀이 올라간 구역만 minor-labels에서 제외 -> 이름 없는 고아 초록 구역 원천 방지
+    updateMinorSource(renderedPinIds);
   }
 
   function updateSelectedMapVisuals(targetId) {
@@ -1444,8 +1488,9 @@
       const entryEl = document.createElement('div');
       entryEl.className = 'walk-entry-marker';
       entryEl.textContent = '출발';
+      const entryHost = createMarkerHost(entryEl, { zIndex: 25 });
       STATE.contextMarkers.push(
-        new maplibregl.Marker({ element: entryEl, anchor: 'center' })
+        new maplibregl.Marker({ element: entryHost, anchor: 'center' })
           .setLngLat(p.line_coords[0])
           .addTo(STATE.map)
       );
@@ -2321,6 +2366,7 @@
     applyPreferencePreset,
     toggleWalkLayer,
     setSheetSnap,
-    getVisibleMapBounds
+    getVisibleMapBounds,
+    loadRegionData
   };
 })();

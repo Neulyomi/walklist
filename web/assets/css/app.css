@@ -2106,7 +2106,25 @@ a:focus-visible {
 
 /* ============================================================================
    Map Markers (Naver Place Speech-Bubble Pill Pins for TOP 5 + Selected)
+   MapLibre controls inline `transform` + `position: absolute` on .walk-marker-host.
+   NEVER put `position: relative` or `transition: transform` on the marker host!
    ============================================================================ */
+.walk-marker-host {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transition: none;
+}
+
+.walk-marker-host.is-hovered {
+  z-index: 35 !important;
+}
+
+.walk-marker-host.is-selected {
+  z-index: 40 !important;
+}
+
 .walk-pin-marker {
   display: inline-flex;
   align-items: center;
@@ -2122,8 +2140,15 @@ a:focus-visible {
   color: #191F28;
   white-space: nowrap;
   cursor: pointer;
+  pointer-events: auto;
   position: relative;
-  transition: transform 0.16s var(--ease-out);
+  translate: 0 0;
+  scale: 1;
+  transition: box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: translate 0.16s var(--ease-out), scale 0.16s var(--ease-out), box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+  }
 }
 
 .walk-pin-marker::after {
@@ -2131,7 +2156,7 @@ a:focus-visible {
   position: absolute;
   left: 50%;
   bottom: -6px;
-  transform: translateX(-50%);
+  translate: -50% 0;
   width: 0;
   height: 0;
   border-left: 5px solid transparent;
@@ -2139,12 +2164,28 @@ a:focus-visible {
   border-top: 6px solid #03C75A;
 }
 
+.walk-pin-marker.tail-top::after {
+  top: -6px;
+  bottom: auto;
+  border-top: none;
+  border-bottom: 6px solid #03C75A;
+}
+
 .walk-pin-marker:hover,
 .walk-pin-marker.is-hovered {
   box-shadow: 0 4px 14px rgba(3, 199, 90, 0.3);
 
   @media (prefers-reduced-motion: no-preference) {
-    transform: translateY(-2px) scale(1.04);
+    translate: 0 -2px;
+    scale: 1.04;
+  }
+}
+
+.walk-pin-marker.tail-top:hover,
+.walk-pin-marker.tail-top.is-hovered {
+  @media (prefers-reduced-motion: no-preference) {
+    translate: 0 2px;
+    scale: 1.04;
   }
 }
 
@@ -2162,20 +2203,25 @@ a:focus-visible {
 
 .walk-pin-marker.grade-s { border-color: #0475F4; }
 .walk-pin-marker.grade-s::after { border-top-color: #0475F4; }
+.walk-pin-marker.grade-s.tail-top::after { border-top-color: transparent; border-bottom-color: #0475F4; }
 .walk-pin-marker.grade-s .walk-pin-badge { background: #0475F4; }
 
 .walk-pin-marker.grade-a { border-color: #03C75A; }
 .walk-pin-marker.grade-a::after { border-top-color: #03C75A; }
+.walk-pin-marker.grade-a.tail-top::after { border-top-color: transparent; border-bottom-color: #03C75A; }
 .walk-pin-marker.grade-a .walk-pin-badge { background: #03C75A; }
 
 .walk-pin-marker.grade-b { border-color: #10B981; }
 .walk-pin-marker.grade-b::after { border-top-color: #10B981; }
+.walk-pin-marker.grade-b.tail-top::after { border-top-color: transparent; border-bottom-color: #10B981; }
 .walk-pin-marker.grade-b .walk-pin-badge { background: #10B981; }
 
 .walk-pin-marker.grade-c,
 .walk-pin-marker.grade-d { border-color: #64748B; }
 .walk-pin-marker.grade-c::after,
 .walk-pin-marker.grade-d::after { border-top-color: #64748B; }
+.walk-pin-marker.grade-c.tail-top::after,
+.walk-pin-marker.grade-d.tail-top::after { border-top-color: transparent; border-bottom-color: #64748B; }
 .walk-pin-marker.grade-c .walk-pin-badge,
 .walk-pin-marker.grade-d .walk-pin-badge { background: #64748B; }
 
@@ -2185,7 +2231,15 @@ a:focus-visible {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
 
   @media (prefers-reduced-motion: no-preference) {
-    transform: translateY(-3px) scale(1.08);
+    translate: 0 -3px;
+    scale: 1.08;
+  }
+}
+
+.walk-pin-marker.selected.tail-top {
+  @media (prefers-reduced-motion: no-preference) {
+    translate: 0 3px;
+    scale: 1.08;
   }
 }
 
