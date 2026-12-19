@@ -1,0 +1,2638 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sido_code": "gangwon",
+    "name_ko": "강원특별자치도",
+    "short_name": "강원",
+    "count": 18,
+    "avg_score_100": 69.7,
+    "bbox": [
+      127.0,
+      37.0,
+      129.4,
+      38.6
+    ],
+    "center": [
+      128.3,
+      37.75
+    ],
+    "default_zoom": 9.2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gangwon_gangeung_anmok",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.9514,
+              37.7725
+            ],
+            [
+              128.95088,
+              37.7741
+            ],
+            [
+              128.94945,
+              37.77526
+            ],
+            [
+              128.9475,
+              37.77569
+            ],
+            [
+              128.94555,
+              37.77526
+            ],
+            [
+              128.94412,
+              37.7741
+            ],
+            [
+              128.9436,
+              37.7725
+            ],
+            [
+              128.94412,
+              37.7709
+            ],
+            [
+              128.94555,
+              37.76974
+            ],
+            [
+              128.9475,
+              37.76931
+            ],
+            [
+              128.94945,
+              37.76974
+            ],
+            [
+              128.95088,
+              37.7709
+            ],
+            [
+              128.9514,
+              37.7725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_gangeung_anmok",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "강릉시",
+        "dong": "견소동",
+        "dong_name": "강원 견소동",
+        "street_name": "강릉 안목해변 커피거리",
+        "vibe_desc": "파도 소리를 들으며 대한민국 커피 1번지의 향긋한 원두 향을 만끽하는 해변길",
+        "theme": "☕ 바다·커피거리",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#안목해변 #강릉커피거리 #오션뷰카페",
+        "events_list": [
+          "강릉 커피축제",
+          "안목 해변 버스킹 페스티벌"
+        ],
+        "center": [
+          128.9475,
+          37.7725
+        ],
+        "bbox": [
+          128.945,
+          37.7705,
+          128.95,
+          37.7745
+        ],
+        "total_length_m": 625.3,
+        "width_m": 5.5,
+        "car_control": 0.9,
+        "car_control_label": "보행자우선 해변거리",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.2,
+        "event_freq": 0.98,
+        "local_spot": 0.98,
+        "spots_per_100m": 12.5,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 8,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.88,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.906,
+        "sub_score_eve": 0.98,
+        "sub_score_tra": 0.902,
+        "score_100": 72,
+        "score_precise": 72.3,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.2,
+          "sigma": 1.8,
+          "status": "도란도란 (5.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.98,
+          "s_local_spot": 0.98
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.88,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            128.945,
+            37.7705
+          ],
+          [
+            128.9475,
+            37.7725
+          ],
+          [
+            128.95,
+            37.7745
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_gangneung_chodang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.9224,
+              37.7915
+            ],
+            [
+              128.92188,
+              37.7931
+            ],
+            [
+              128.92045,
+              37.79426
+            ],
+            [
+              128.9185,
+              37.79469
+            ],
+            [
+              128.91655,
+              37.79426
+            ],
+            [
+              128.91512,
+              37.7931
+            ],
+            [
+              128.9146,
+              37.7915
+            ],
+            [
+              128.91512,
+              37.7899
+            ],
+            [
+              128.91655,
+              37.78874
+            ],
+            [
+              128.9185,
+              37.78831
+            ],
+            [
+              128.92045,
+              37.78874
+            ],
+            [
+              128.92188,
+              37.7899
+            ],
+            [
+              128.9224,
+              37.7915
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_gangneung_chodang",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "강릉시",
+        "dong": "초당동",
+        "dong_name": "강원 초당동",
+        "street_name": "초당 순두부마을 해송숲길",
+        "vibe_desc": "백년 수령 해송 군락지 피톤치드와 순두부 젤라또를 즐기는 고즈넉한 솔밭길",
+        "theme": "🌲 해송숲·순두부",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#초당순두부마을 #강릉해송숲 #순두부젤라또",
+        "events_list": [
+          "허균·허난설헌 문화제"
+        ],
+        "center": [
+          128.9185,
+          37.7915
+        ],
+        "bbox": [
+          128.916,
+          37.7895,
+          128.921,
+          37.7935
+        ],
+        "total_length_m": 625.2,
+        "width_m": 4.5,
+        "car_control": 0.95,
+        "car_control_label": "솔숲 보행전용길",
+        "slope_pct": 0.2,
+        "density_dist_m": 7.5,
+        "event_freq": 0.92,
+        "local_spot": 0.95,
+        "spots_per_100m": 6.7,
+        "linear_spot_score": 0.8397,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 4.5,
+        "transit_diversity": 0.85,
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.935,
+        "sub_score_tra": 0.865,
+        "score_100": 79,
+        "score_precise": 78.6,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.5,
+          "sigma": 0.0,
+          "status": "오순도순 (7.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.95
+        },
+        "tra_detail": {
+          "s_walk": 0.875,
+          "s_diversity": 0.85,
+          "transit_walk_min": 4.5
+        },
+        "line_coords": [
+          [
+            128.916,
+            37.7895
+          ],
+          [
+            128.9185,
+            37.7915
+          ],
+          [
+            128.921,
+            37.7935
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_gangneung_gyeongpo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.9099,
+              37.7985
+            ],
+            [
+              128.90934,
+              37.8001
+            ],
+            [
+              128.90783,
+              37.80126
+            ],
+            [
+              128.90575,
+              37.80169
+            ],
+            [
+              128.90368,
+              37.80126
+            ],
+            [
+              128.90216,
+              37.8001
+            ],
+            [
+              128.9016,
+              37.7985
+            ],
+            [
+              128.90216,
+              37.79691
+            ],
+            [
+              128.90368,
+              37.79574
+            ],
+            [
+              128.90575,
+              37.79531
+            ],
+            [
+              128.90783,
+              37.79574
+            ],
+            [
+              128.90934,
+              37.79691
+            ],
+            [
+              128.9099,
+              37.7985
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_gangneung_gyeongpo",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "강릉시",
+        "dong": "저동",
+        "dong_name": "강원 저동",
+        "street_name": "경포호수 벚꽃·가시연습지 둘레길",
+        "vibe_desc": "호수 둘레 4.3km를 따라 봄 벚꽃과 연꽃, 자전거와 조각상이 어우러진 낭만길",
+        "theme": "🌸 경포호·수변둘레길",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#경포호수 #경포벚꽃 #가시연습지",
+        "events_list": [
+          "경포 벚꽃축제",
+          "호수 달빛 걷기"
+        ],
+        "center": [
+          128.905667,
+          37.7985
+        ],
+        "bbox": [
+          128.903,
+          37.7965,
+          128.9085,
+          37.8005
+        ],
+        "total_length_m": 657.5,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 호수둘레길",
+        "slope_pct": 0.1,
+        "density_dist_m": 8.0,
+        "event_freq": 0.95,
+        "local_spot": 0.88,
+        "spots_per_100m": 3.3,
+        "linear_spot_score": 0.4183,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.86,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.915,
+        "sub_score_tra": 0.894,
+        "score_100": 82,
+        "score_precise": 82.5,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.0,
+          "sigma": 0.0,
+          "status": "오순도순 (8.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.86,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            128.903,
+            37.7965
+          ],
+          [
+            128.9055,
+            37.7985
+          ],
+          [
+            128.9085,
+            37.8005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_gangneung_myeongju",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.8964,
+              37.75125
+            ],
+            [
+              128.89588,
+              37.75272
+            ],
+            [
+              128.89445,
+              37.7538
+            ],
+            [
+              128.8925,
+              37.75419
+            ],
+            [
+              128.89055,
+              37.7538
+            ],
+            [
+              128.88912,
+              37.75272
+            ],
+            [
+              128.8886,
+              37.75125
+            ],
+            [
+              128.88912,
+              37.74978
+            ],
+            [
+              128.89055,
+              37.7487
+            ],
+            [
+              128.8925,
+              37.74831
+            ],
+            [
+              128.89445,
+              37.7487
+            ],
+            [
+              128.89588,
+              37.74978
+            ],
+            [
+              128.8964,
+              37.75125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_gangneung_myeongju",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "강릉시",
+        "dong": "명주동",
+        "dong_name": "강원 명주동",
+        "street_name": "명주동 레트로 감성골목",
+        "vibe_desc": "적산가옥과 옛 방앗간을 고친 독립서점, 햇살 드리운 골목정원이 예쁜 동네",
+        "theme": "📚 레트로·정원",
+        "category": "local",
+        "is_landmark": false,
+        "highlight_tag": "#명주동골목 #독립서점투어 #레트로정원",
+        "events_list": [
+          "명주 프리마켓"
+        ],
+        "center": [
+          128.8925,
+          37.751233
+        ],
+        "bbox": [
+          128.89,
+          37.7495,
+          128.895,
+          37.753
+        ],
+        "total_length_m": 587.2,
+        "width_m": 3.4,
+        "car_control": 0.9,
+        "car_control_label": "골목 보행우선길",
+        "slope_pct": 0.3,
+        "density_dist_m": 6.0,
+        "event_freq": 0.88,
+        "local_spot": 0.94,
+        "spots_per_100m": 6.3,
+        "linear_spot_score": 0.7877,
+        "cafe_interval_m": 16,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 0.955,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.91,
+        "sub_score_tra": 0.968,
+        "score_100": 82,
+        "score_precise": 81.5,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 0.9714,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.0,
+          "sigma": 0.0,
+          "status": "도란도란 (6.0m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.94
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.92,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            128.89,
+            37.7495
+          ],
+          [
+            128.8925,
+            37.7512
+          ],
+          [
+            128.895,
+            37.753
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_chuncheon_uiam",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.7054,
+              37.8685
+            ],
+            [
+              127.70488,
+              37.87009
+            ],
+            [
+              127.70345,
+              37.87126
+            ],
+            [
+              127.7015,
+              37.87169
+            ],
+            [
+              127.69955,
+              37.87126
+            ],
+            [
+              127.69812,
+              37.87009
+            ],
+            [
+              127.6976,
+              37.8685
+            ],
+            [
+              127.69812,
+              37.8669
+            ],
+            [
+              127.69955,
+              37.86574
+            ],
+            [
+              127.7015,
+              37.86531
+            ],
+            [
+              127.70345,
+              37.86574
+            ],
+            [
+              127.70488,
+              37.8669
+            ],
+            [
+              127.7054,
+              37.8685
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_chuncheon_uiam",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "춘천시",
+        "dong": "칠전동",
+        "dong_name": "강원 칠전동",
+        "street_name": "춘천 의암호 물레길 스카이워크",
+        "vibe_desc": "호수 위 투명 유리 바닥을 걷는 아찔함과 삼악산 케이블카 뷰가 펼쳐지는 데크길",
+        "theme": "💧 호수·스카이워크",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#의암호스카이워크 #물레길데크 #삼악산호수뷰",
+        "events_list": [
+          "의암호 물빛 페스티벌"
+        ],
+        "center": [
+          127.7015,
+          37.8685
+        ],
+        "bbox": [
+          127.699,
+          37.8665,
+          127.704,
+          37.8705
+        ],
+        "total_length_m": 624.9,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 수변 보행데크",
+        "slope_pct": 0.1,
+        "density_dist_m": 8.5,
+        "event_freq": 0.92,
+        "local_spot": 0.84,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3601,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.88,
+        "sub_score_tra": 0.828,
+        "score_100": 73,
+        "score_precise": 72.7,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.5,
+          "sigma": 0.0,
+          "status": "설렁설렁 (8.5m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            127.699,
+            37.8665
+          ],
+          [
+            127.7015,
+            37.8685
+          ],
+          [
+            127.704,
+            37.8705
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_chuncheon_gongjicheon",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.7164,
+              37.8725
+            ],
+            [
+              127.71588,
+              37.8741
+            ],
+            [
+              127.71445,
+              37.87526
+            ],
+            [
+              127.7125,
+              37.87569
+            ],
+            [
+              127.71055,
+              37.87526
+            ],
+            [
+              127.70912,
+              37.8741
+            ],
+            [
+              127.7086,
+              37.8725
+            ],
+            [
+              127.70912,
+              37.87091
+            ],
+            [
+              127.71055,
+              37.86974
+            ],
+            [
+              127.7125,
+              37.86931
+            ],
+            [
+              127.71445,
+              37.86974
+            ],
+            [
+              127.71588,
+              37.87091
+            ],
+            [
+              127.7164,
+              37.8725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_chuncheon_gongjicheon",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "춘천시",
+        "dong": "근화동",
+        "dong_name": "강원 근화동",
+        "street_name": "공지천 유원지 조각공원길",
+        "vibe_desc": "수양버들이 드리운 공지천과 잔디밭 조각 작품, 에티오피아 한국전 참전기념관길",
+        "theme": "🎨 조각공원·수변",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#공지천조각공원 #이디오피아벳 #춘천산책",
+        "events_list": [
+          "춘천 마임축제",
+          "호수 버스킹"
+        ],
+        "center": [
+          127.7125,
+          37.8725
+        ],
+        "bbox": [
+          127.71,
+          37.8705,
+          127.715,
+          37.8745
+        ],
+        "total_length_m": 624.9,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 공원 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.2,
+        "event_freq": 0.9,
+        "local_spot": 0.88,
+        "spots_per_100m": 4.5,
+        "linear_spot_score": 0.5601,
+        "cafe_interval_m": 22,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.9,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.89,
+        "sub_score_tra": 0.935,
+        "score_100": 84,
+        "score_precise": 84.2,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.2,
+          "sigma": 0.0,
+          "status": "오순도순 (7.2m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.71,
+            37.8705
+          ],
+          [
+            127.7125,
+            37.8725
+          ],
+          [
+            127.715,
+            37.8745
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_chuncheon_myeongdong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.7324,
+              37.88125
+            ],
+            [
+              127.73188,
+              37.88272
+            ],
+            [
+              127.73045,
+              37.8838
+            ],
+            [
+              127.7285,
+              37.88419
+            ],
+            [
+              127.72655,
+              37.8838
+            ],
+            [
+              127.72512,
+              37.88272
+            ],
+            [
+              127.7246,
+              37.88125
+            ],
+            [
+              127.72512,
+              37.87978
+            ],
+            [
+              127.72655,
+              37.8787
+            ],
+            [
+              127.7285,
+              37.87831
+            ],
+            [
+              127.73045,
+              37.8787
+            ],
+            [
+              127.73188,
+              37.87978
+            ],
+            [
+              127.7324,
+              37.88125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_chuncheon_myeongdong",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "춘천시",
+        "dong": "조양동",
+        "dong_name": "강원 조양동",
+        "street_name": "춘천 명동 닭갈비골목 & 브라운5번가",
+        "vibe_desc": "겨울연가 촬영지 가로수길과 고소한 닭갈비 냄새가 진동하는 춘천 대표 번화가",
+        "theme": "🍗 닭갈비·번화가",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#춘천명동 #닭갈비골목 #브라운5번가",
+        "events_list": [
+          "춘천 막국수·닭갈비 축제"
+        ],
+        "center": [
+          127.7285,
+          37.881233
+        ],
+        "bbox": [
+          127.726,
+          37.8795,
+          127.731,
+          37.883
+        ],
+        "total_length_m": 586.6,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 차없는거리",
+        "slope_pct": 0.2,
+        "density_dist_m": 4.6,
+        "event_freq": 0.95,
+        "local_spot": 0.96,
+        "spots_per_100m": 10.1,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 10,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.96,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 0.739,
+        "sub_score_eve": 0.955,
+        "sub_score_tra": 0.984,
+        "score_100": 64,
+        "score_precise": 64.5,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.6,
+          "sigma": 1.8,
+          "status": "북적북적 (4.6m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.726,
+            37.8795
+          ],
+          [
+            127.7285,
+            37.8812
+          ],
+          [
+            127.731,
+            37.883
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_sokcho_yeongrang",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.5879,
+              38.21725
+            ],
+            [
+              128.58734,
+              38.21872
+            ],
+            [
+              128.58582,
+              38.2198
+            ],
+            [
+              128.58375,
+              38.22019
+            ],
+            [
+              128.58168,
+              38.2198
+            ],
+            [
+              128.58016,
+              38.21872
+            ],
+            [
+              128.5796,
+              38.21725
+            ],
+            [
+              128.58016,
+              38.21578
+            ],
+            [
+              128.58168,
+              38.2147
+            ],
+            [
+              128.58375,
+              38.21431
+            ],
+            [
+              128.58582,
+              38.2147
+            ],
+            [
+              128.58734,
+              38.21578
+            ],
+            [
+              128.5879,
+              38.21725
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_sokcho_yeongrang",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "속초시",
+        "dong": "영랑동",
+        "dong_name": "강원 영랑동",
+        "street_name": "속초 영랑호수 벚꽃 수변길 & 영랑호수길",
+        "vibe_desc": "설악산 울산바위를 수면에 담아내는 영랑호 부교를 건너며 걷는 환상적인 수변길",
+        "theme": "⛰️ 설악산뷰·호수",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#영랑호수윗길 #설악산울산바위뷰 #속초호수산책",
+        "events_list": [
+          "영랑호 벚꽃 축제",
+          "호숫길 걷기대회"
+        ],
+        "center": [
+          128.583667,
+          38.217233
+        ],
+        "bbox": [
+          128.581,
+          38.2155,
+          128.5865,
+          38.219
+        ],
+        "total_length_m": 618.6,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 수변둘레길",
+        "slope_pct": 0.1,
+        "density_dist_m": 8.0,
+        "event_freq": 0.92,
+        "local_spot": 0.85,
+        "spots_per_100m": 3.4,
+        "linear_spot_score": 0.4243,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 4.5,
+        "transit_diversity": 0.85,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.885,
+        "sub_score_tra": 0.865,
+        "score_100": 77,
+        "score_precise": 76.7,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.0,
+          "sigma": 0.0,
+          "status": "오순도순 (8.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.85
+        },
+        "tra_detail": {
+          "s_walk": 0.875,
+          "s_diversity": 0.85,
+          "transit_walk_min": 4.5
+        },
+        "line_coords": [
+          [
+            128.581,
+            38.2155
+          ],
+          [
+            128.5835,
+            38.2172
+          ],
+          [
+            128.5865,
+            38.219
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_sokcho_abai",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.5964,
+              38.2045
+            ],
+            [
+              128.59588,
+              38.20609
+            ],
+            [
+              128.59445,
+              38.20726
+            ],
+            [
+              128.5925,
+              38.20769
+            ],
+            [
+              128.59055,
+              38.20726
+            ],
+            [
+              128.58912,
+              38.20609
+            ],
+            [
+              128.5886,
+              38.2045
+            ],
+            [
+              128.58912,
+              38.2029
+            ],
+            [
+              128.59055,
+              38.20174
+            ],
+            [
+              128.5925,
+              38.20131
+            ],
+            [
+              128.59445,
+              38.20174
+            ],
+            [
+              128.59588,
+              38.2029
+            ],
+            [
+              128.5964,
+              38.2045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_sokcho_abai",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "속초시",
+        "dong": "청호동",
+        "dong_name": "강원 청호동",
+        "street_name": "속초 아바이마을 갯배선착장 & 바다방파제",
+        "vibe_desc": "손으로 끄는 갯배를 타고 건너 실향민의 애환과 오징어순대를 맛보는 정겨운 포구길",
+        "theme": "🚢 갯배·포구골목",
+        "category": "local",
+        "is_landmark": true,
+        "highlight_tag": "#아바이마을 #갯배체험 #오징어순대",
+        "events_list": [
+          "실향민 문화축제"
+        ],
+        "center": [
+          128.5925,
+          38.2045
+        ],
+        "bbox": [
+          128.59,
+          38.2025,
+          128.595,
+          38.2065
+        ],
+        "total_length_m": 623.5,
+        "width_m": 3.8,
+        "car_control": 0.9,
+        "car_control_label": "보행자우선 포구마을",
+        "slope_pct": 0.1,
+        "density_dist_m": 5.2,
+        "event_freq": 0.92,
+        "local_spot": 0.92,
+        "spots_per_100m": 6.7,
+        "linear_spot_score": 0.8421,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.9,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.906,
+        "sub_score_eve": 0.92,
+        "sub_score_tra": 0.96,
+        "score_100": 72,
+        "score_precise": 72.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.2,
+          "sigma": 1.8,
+          "status": "도란도란 (5.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.9,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            128.59,
+            38.2025
+          ],
+          [
+            128.5925,
+            38.2045
+          ],
+          [
+            128.595,
+            38.2065
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_sokcho_yeonggeum",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.6024,
+              38.2125
+            ],
+            [
+              128.60188,
+              38.2141
+            ],
+            [
+              128.60045,
+              38.21526
+            ],
+            [
+              128.5985,
+              38.21569
+            ],
+            [
+              128.59655,
+              38.21526
+            ],
+            [
+              128.59512,
+              38.2141
+            ],
+            [
+              128.5946,
+              38.2125
+            ],
+            [
+              128.59512,
+              38.21091
+            ],
+            [
+              128.59655,
+              38.20974
+            ],
+            [
+              128.5985,
+              38.20931
+            ],
+            [
+              128.60045,
+              38.20974
+            ],
+            [
+              128.60188,
+              38.21091
+            ],
+            [
+              128.6024,
+              38.2125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_sokcho_yeonggeum",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "속초시",
+        "dong": "동명동",
+        "dong_name": "강원 동명동",
+        "street_name": "속초 영금정 해상정자 바위길",
+        "vibe_desc": "거문고 소리 같은 파도를 발아래 두고 해돋이 정자로 뻗은 구름다리 산책로",
+        "theme": "🌅 일출·해상정자",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#영금정 #동명항일출 #해상정자",
+        "events_list": [
+          "속초 해맞이 축제"
+        ],
+        "center": [
+          128.5985,
+          38.2125
+        ],
+        "bbox": [
+          128.596,
+          38.2105,
+          128.601,
+          38.2145
+        ],
+        "total_length_m": 623.4,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 해상데크",
+        "slope_pct": 1.2,
+        "density_dist_m": 6.8,
+        "event_freq": 0.94,
+        "local_spot": 0.88,
+        "spots_per_100m": 5.0,
+        "linear_spot_score": 0.6216,
+        "cafe_interval_m": 20,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.88,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.91,
+        "sub_score_tra": 0.927,
+        "score_100": 85,
+        "score_precise": 85.4,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.8,
+          "sigma": 0.0,
+          "status": "오순도순 (6.8m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.88,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            128.596,
+            38.2105
+          ],
+          [
+            128.5985,
+            38.2125
+          ],
+          [
+            128.601,
+            38.2145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_yangyang_yangridan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.7654,
+              37.9715
+            ],
+            [
+              128.76488,
+              37.9731
+            ],
+            [
+              128.76345,
+              37.97426
+            ],
+            [
+              128.7615,
+              37.97469
+            ],
+            [
+              128.75955,
+              37.97426
+            ],
+            [
+              128.75812,
+              37.9731
+            ],
+            [
+              128.7576,
+              37.9715
+            ],
+            [
+              128.75812,
+              37.9699
+            ],
+            [
+              128.75955,
+              37.96874
+            ],
+            [
+              128.7615,
+              37.96831
+            ],
+            [
+              128.76345,
+              37.96874
+            ],
+            [
+              128.76488,
+              37.9699
+            ],
+            [
+              128.7654,
+              37.9715
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_yangyang_yangridan",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "양양군",
+        "dong": "현남면",
+        "dong_name": "강원 현남면",
+        "street_name": "양양 양리단길 (인구해변 서핑스트리트)",
+        "vibe_desc": "전국 서퍼들이 모여드는 힙한 펍과 타코집, 야자수 감성의 이국적 비치로드",
+        "theme": "🏄 서핑·비치로드",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#양양양리단길 #인구해변 #서핑성지",
+        "events_list": [
+          "양양 서핑 페스티벌",
+          "비치 클럽 파티"
+        ],
+        "center": [
+          128.7615,
+          37.9715
+        ],
+        "bbox": [
+          128.759,
+          37.9695,
+          128.764,
+          37.9735
+        ],
+        "total_length_m": 624.4,
+        "width_m": 4.5,
+        "car_control": 0.85,
+        "car_control_label": "해변 보행우선로",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.4,
+        "event_freq": 0.96,
+        "local_spot": 0.96,
+        "spots_per_100m": 8.3,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 12,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.78,
+        "sub_score_env": 0.9475,
+        "sub_score_pop": 0.946,
+        "sub_score_eve": 0.96,
+        "sub_score_tra": 0.812,
+        "score_100": 64,
+        "score_precise": 64.5,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.85,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.4,
+          "sigma": 1.8,
+          "status": "도란도란 (5.4m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.96,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.78,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            128.759,
+            37.9695
+          ],
+          [
+            128.7615,
+            37.9715
+          ],
+          [
+            128.764,
+            37.9735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_yangyang_surfy",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.7229,
+              38.0285
+            ],
+            [
+              128.72234,
+              38.0301
+            ],
+            [
+              128.72082,
+              38.03126
+            ],
+            [
+              128.71875,
+              38.03169
+            ],
+            [
+              128.71668,
+              38.03126
+            ],
+            [
+              128.71516,
+              38.0301
+            ],
+            [
+              128.7146,
+              38.0285
+            ],
+            [
+              128.71516,
+              38.0269
+            ],
+            [
+              128.71668,
+              38.02574
+            ],
+            [
+              128.71875,
+              38.02531
+            ],
+            [
+              128.72082,
+              38.02574
+            ],
+            [
+              128.72234,
+              38.0269
+            ],
+            [
+              128.7229,
+              38.0285
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_yangyang_surfy",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "양양군",
+        "dong": "현북면",
+        "dong_name": "강원 현북면",
+        "street_name": "양양 서피비치 해변 데크로드",
+        "vibe_desc": "이국적인 짚 파라솔과 빈백, 동해 백사장을 맨발로 거니는 낭만 서핑 비치",
+        "theme": "🏖️ 이국비치·선셋",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#서피비치 #양양하조대 #이국적해변",
+        "events_list": [
+          "선셋 서핑 파티"
+        ],
+        "center": [
+          128.718667,
+          38.0285
+        ],
+        "bbox": [
+          128.716,
+          38.0265,
+          128.7215,
+          38.0305
+        ],
+        "total_length_m": 656.3,
+        "width_m": 6.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 백사장 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.0,
+        "event_freq": 0.95,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.4952,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.75,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.925,
+        "sub_score_tra": 0.75,
+        "score_100": 70,
+        "score_precise": 69.8,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.0,
+          "sigma": 0.0,
+          "status": "오순도순 (7.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.75,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            128.716,
+            38.0265
+          ],
+          [
+            128.7185,
+            38.0285
+          ],
+          [
+            128.7215,
+            38.0305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_pyeongchang_woljeong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.5964,
+              37.7315
+            ],
+            [
+              128.59588,
+              37.73309
+            ],
+            [
+              128.59445,
+              37.73426
+            ],
+            [
+              128.5925,
+              37.73469
+            ],
+            [
+              128.59055,
+              37.73426
+            ],
+            [
+              128.58912,
+              37.73309
+            ],
+            [
+              128.5886,
+              37.7315
+            ],
+            [
+              128.58912,
+              37.7299
+            ],
+            [
+              128.59055,
+              37.72874
+            ],
+            [
+              128.5925,
+              37.72831
+            ],
+            [
+              128.59445,
+              37.72874
+            ],
+            [
+              128.59588,
+              37.7299
+            ],
+            [
+              128.5964,
+              37.7315
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_pyeongchang_woljeong",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "평창군",
+        "dong": "진부면",
+        "dong_name": "강원 진부면",
+        "street_name": "평창 월정사 천년 전나무숲길",
+        "vibe_desc": "오대산 자락 800m 흙길을 따라 수령 500년 전나무 1,800그루가 뿜는 청정 숲길",
+        "theme": "🌲 전나무숲·치유",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#월정사전나무숲길 #오대산치유 #맨발걷기",
+        "events_list": [
+          "오대산 문화축전"
+        ],
+        "center": [
+          128.5925,
+          37.7315
+        ],
+        "bbox": [
+          128.59,
+          37.7295,
+          128.595,
+          37.7335
+        ],
+        "total_length_m": 625.4,
+        "width_m": 4.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 자연 흙길 보행로",
+        "slope_pct": 0.5,
+        "density_dist_m": 9.0,
+        "event_freq": 0.85,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.6,
+        "linear_spot_score": 0.3198,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.825,
+        "sub_score_tra": 0.828,
+        "score_100": 68,
+        "score_precise": 67.9,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.0,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.0m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.82,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            128.59,
+            37.7295
+          ],
+          [
+            128.5925,
+            37.7315
+          ],
+          [
+            128.595,
+            37.7335
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_wonju_museumsan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.8264,
+              37.4045
+            ],
+            [
+              127.82588,
+              37.4061
+            ],
+            [
+              127.82445,
+              37.40726
+            ],
+            [
+              127.8225,
+              37.40769
+            ],
+            [
+              127.82055,
+              37.40726
+            ],
+            [
+              127.81912,
+              37.4061
+            ],
+            [
+              127.8186,
+              37.4045
+            ],
+            [
+              127.81912,
+              37.4029
+            ],
+            [
+              127.82055,
+              37.40174
+            ],
+            [
+              127.8225,
+              37.40131
+            ],
+            [
+              127.82445,
+              37.40174
+            ],
+            [
+              127.82588,
+              37.4029
+            ],
+            [
+              127.8264,
+              37.4045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_wonju_museumsan",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "원주시",
+        "dong": "지정면",
+        "dong_name": "강원 지정면",
+        "street_name": "원주 뮤지엄산 자작나무 예술숲길",
+        "vibe_desc": "안도 타다오의 노출 콘크리트 건축과 자작나무 숲, 워터가든이 조화를 이루는 곳",
+        "theme": "🏛️ 건축·자작나무",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#뮤지엄산 #안도타다오 #자작나무숲길",
+        "events_list": [
+          "뮤지엄산 야외 전시"
+        ],
+        "center": [
+          127.8225,
+          37.4045
+        ],
+        "bbox": [
+          127.82,
+          37.4025,
+          127.825,
+          37.4065
+        ],
+        "total_length_m": 626.8,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 미술관 보행로",
+        "slope_pct": 0.8,
+        "density_dist_m": 8.5,
+        "event_freq": 0.94,
+        "local_spot": 0.88,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.359,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.78,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.91,
+        "sub_score_tra": 0.762,
+        "score_100": 70,
+        "score_precise": 69.5,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.5,
+          "sigma": 0.0,
+          "status": "설렁설렁 (8.5m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.88
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.78,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            127.82,
+            37.4025
+          ],
+          [
+            127.8225,
+            37.4045
+          ],
+          [
+            127.825,
+            37.4065
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_jeongseon_auraji",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.7194,
+              37.5485
+            ],
+            [
+              128.71888,
+              37.5501
+            ],
+            [
+              128.71745,
+              37.55126
+            ],
+            [
+              128.7155,
+              37.55169
+            ],
+            [
+              128.71355,
+              37.55126
+            ],
+            [
+              128.71212,
+              37.5501
+            ],
+            [
+              128.7116,
+              37.5485
+            ],
+            [
+              128.71212,
+              37.54691
+            ],
+            [
+              128.71355,
+              37.54574
+            ],
+            [
+              128.7155,
+              37.54531
+            ],
+            [
+              128.71745,
+              37.54574
+            ],
+            [
+              128.71888,
+              37.54691
+            ],
+            [
+              128.7194,
+              37.5485
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_jeongseon_auraji",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "정선군",
+        "dong": "여량면",
+        "dong_name": "강원 여량면",
+        "street_name": "정선 아우라지 돌다리 강변길",
+        "vibe_desc": "두 갈래 물길이 어우러지는 아리랑의 발원지, 징검다리와 초승달 다리가 있는 정취",
+        "theme": "🌾 아리랑·돌다리",
+        "category": "heritage",
+        "is_landmark": false,
+        "highlight_tag": "#정선아우라지 #초승달다리 #아리랑발원지",
+        "events_list": [
+          "정선 아리랑제"
+        ],
+        "center": [
+          128.7155,
+          37.5485
+        ],
+        "bbox": [
+          128.713,
+          37.5465,
+          128.718,
+          37.5505
+        ],
+        "total_length_m": 626.2,
+        "width_m": 4.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 강변 보행길",
+        "slope_pct": 0.2,
+        "density_dist_m": 9.5,
+        "event_freq": 0.82,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.2,
+        "linear_spot_score": 0.2795,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 6.5,
+        "transit_diversity": 0.75,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.81,
+        "sub_score_tra": 0.725,
+        "score_100": 58,
+        "score_precise": 58.5,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.5,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.5m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.82,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.7083,
+          "s_diversity": 0.75,
+          "transit_walk_min": 6.5
+        },
+        "line_coords": [
+          [
+            128.713,
+            37.5465
+          ],
+          [
+            128.7155,
+            37.5485
+          ],
+          [
+            128.718,
+            37.5505
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_samcheok_deokbong",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              129.2199,
+              37.3915
+            ],
+            [
+              129.21934,
+              37.3931
+            ],
+            [
+              129.21783,
+              37.39426
+            ],
+            [
+              129.21575,
+              37.39469
+            ],
+            [
+              129.21368,
+              37.39426
+            ],
+            [
+              129.21216,
+              37.3931
+            ],
+            [
+              129.2116,
+              37.3915
+            ],
+            [
+              129.21216,
+              37.3899
+            ],
+            [
+              129.21368,
+              37.38874
+            ],
+            [
+              129.21575,
+              37.38831
+            ],
+            [
+              129.21783,
+              37.38874
+            ],
+            [
+              129.21934,
+              37.3899
+            ],
+            [
+              129.2199,
+              37.3915
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_samcheok_deokbong",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "삼척시",
+        "dong": "근덕면",
+        "dong_name": "강원 근덕면",
+        "street_name": "삼척 덕봉산 해안생태탐방로",
+        "vibe_desc": "맹방해변 외나무다리를 건너 대나무 숲길과 기암괴석 둘레를 도는 비경 산책로",
+        "theme": "🌊 외나무다리·해안길",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#덕봉산탐방로 #맹방외나무다리 #대나무해안길",
+        "events_list": [
+          "맹방 유채꽃 축제"
+        ],
+        "center": [
+          129.215667,
+          37.3915
+        ],
+        "bbox": [
+          129.213,
+          37.3895,
+          129.2185,
+          37.3935
+        ],
+        "total_length_m": 659.4,
+        "width_m": 3.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 해안 생태데크",
+        "slope_pct": 1.5,
+        "density_dist_m": 9.2,
+        "event_freq": 0.8,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.4,
+        "linear_spot_score": 0.3033,
+        "cafe_interval_m": 40,
+        "transit_walk_min": 7.0,
+        "transit_diversity": 0.76,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.79,
+        "sub_score_tra": 0.704,
+        "score_100": 56,
+        "score_precise": 55.7,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.2,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.2m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.8,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.6667,
+          "s_diversity": 0.76,
+          "transit_walk_min": 7.0
+        },
+        "line_coords": [
+          [
+            129.213,
+            37.3895
+          ],
+          [
+            129.2155,
+            37.3915
+          ],
+          [
+            129.2185,
+            37.3935
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_goseong_hwajinpo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.4394,
+              38.4715
+            ],
+            [
+              128.43888,
+              38.4731
+            ],
+            [
+              128.43745,
+              38.47426
+            ],
+            [
+              128.4355,
+              38.47469
+            ],
+            [
+              128.43355,
+              38.47426
+            ],
+            [
+              128.43212,
+              38.4731
+            ],
+            [
+              128.4316,
+              38.4715
+            ],
+            [
+              128.43212,
+              38.4699
+            ],
+            [
+              128.43355,
+              38.46874
+            ],
+            [
+              128.4355,
+              38.46831
+            ],
+            [
+              128.43745,
+              38.46874
+            ],
+            [
+              128.43888,
+              38.4699
+            ],
+            [
+              128.4394,
+              38.4715
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_goseong_hwajinpo",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "고성군",
+        "dong": "거진읍",
+        "dong_name": "강원 거진읍",
+        "street_name": "고성 화진포 호수 소나무숲길",
+        "vibe_desc": "동해 최대 자연호수와 김일성·이승만 별장이 숨어있는 울창한 해송 힐링로드",
+        "theme": "🌲 화진포·역사별장",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#화진포호수 #김일성별장 #해송숲둘레길",
+        "events_list": [
+          "화진포 해맞이 축제"
+        ],
+        "center": [
+          128.4355,
+          38.4715
+        ],
+        "bbox": [
+          128.433,
+          38.4695,
+          128.438,
+          38.4735
+        ],
+        "total_length_m": 622.3,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 호수 산책로",
+        "slope_pct": 0.8,
+        "density_dist_m": 9.6,
+        "event_freq": 0.78,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.2,
+        "linear_spot_score": 0.2812,
+        "cafe_interval_m": 45,
+        "transit_walk_min": 8.0,
+        "transit_diversity": 0.72,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.78,
+        "sub_score_tra": 0.638,
+        "score_100": 51,
+        "score_precise": 50.9,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.6,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.6m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.78,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.5833,
+          "s_diversity": 0.72,
+          "transit_walk_min": 8.0
+        },
+        "line_coords": [
+          [
+            128.433,
+            38.4695
+          ],
+          [
+            128.4355,
+            38.4715
+          ],
+          [
+            128.438,
+            38.4735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gangwon_taebaek_geomryongso",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.9324,
+              37.2285
+            ],
+            [
+              128.93188,
+              37.23009
+            ],
+            [
+              128.93045,
+              37.23126
+            ],
+            [
+              128.9285,
+              37.23169
+            ],
+            [
+              128.92655,
+              37.23126
+            ],
+            [
+              128.92512,
+              37.23009
+            ],
+            [
+              128.9246,
+              37.2285
+            ],
+            [
+              128.92512,
+              37.2269
+            ],
+            [
+              128.92655,
+              37.22574
+            ],
+            [
+              128.9285,
+              37.22531
+            ],
+            [
+              128.93045,
+              37.22574
+            ],
+            [
+              128.93188,
+              37.2269
+            ],
+            [
+              128.9324,
+              37.2285
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gangwon_taebaek_geomryongso",
+        "province": "강원",
+        "sido_code": "gangwon",
+        "sgg": "태백시",
+        "dong": "창죽동",
+        "dong_name": "강원 창죽동",
+        "street_name": "태백 검룡소 한강발원지 원시숲길",
+        "vibe_desc": "514km 한강이 시작되는 서늘한 이끼 계곡과 원시림 사이를 걷는 청정 숲길",
+        "theme": "💧 한강발원·원시림",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#검룡소 #한강발원지 #원시이끼숲",
+        "events_list": [
+          "태백 한강·낙동강 발원지 축제"
+        ],
+        "center": [
+          128.9285,
+          37.2285
+        ],
+        "bbox": [
+          128.926,
+          37.2265,
+          128.931,
+          37.2305
+        ],
+        "total_length_m": 627.5,
+        "width_m": 4.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 숲속 흙길",
+        "slope_pct": 1.2,
+        "density_dist_m": 9.8,
+        "event_freq": 0.75,
+        "local_spot": 0.75,
+        "spots_per_100m": 2.1,
+        "linear_spot_score": 0.259,
+        "cafe_interval_m": 50,
+        "transit_walk_min": 8.5,
+        "transit_diversity": 0.7,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.75,
+        "sub_score_tra": 0.605,
+        "score_100": 48,
+        "score_precise": 47.5,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.8,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.8m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.75,
+          "s_local_spot": 0.75
+        },
+        "tra_detail": {
+          "s_walk": 0.5417,
+          "s_diversity": 0.7,
+          "transit_walk_min": 8.5
+        },
+        "line_coords": [
+          [
+            128.926,
+            37.2265
+          ],
+          [
+            128.9285,
+            37.2285
+          ],
+          [
+            128.931,
+            37.2305
+          ]
+        ]
+      }
+    }
+  ]
+}
