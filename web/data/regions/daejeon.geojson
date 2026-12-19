@@ -1,0 +1,1768 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sido_code": "daejeon",
+    "name_ko": "대전광역시",
+    "short_name": "대전",
+    "count": 12,
+    "avg_score_100": 71.8,
+    "bbox": [
+      127.25,
+      36.2,
+      127.55,
+      36.48
+    ],
+    "center": [
+      127.3845,
+      36.3504
+    ],
+    "default_zoom": 12.0
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "daejeon_soje_railway",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.4404,
+              36.33275
+            ],
+            [
+              127.43988,
+              36.33397
+            ],
+            [
+              127.43845,
+              36.33486
+            ],
+            [
+              127.4365,
+              36.33519
+            ],
+            [
+              127.43455,
+              36.33486
+            ],
+            [
+              127.43312,
+              36.33397
+            ],
+            [
+              127.4326,
+              36.33275
+            ],
+            [
+              127.43312,
+              36.33153
+            ],
+            [
+              127.43455,
+              36.33064
+            ],
+            [
+              127.4365,
+              36.33031
+            ],
+            [
+              127.43845,
+              36.33064
+            ],
+            [
+              127.43988,
+              36.33153
+            ],
+            [
+              127.4404,
+              36.33275
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_soje_railway",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "동구",
+        "dong": "소제동",
+        "dong_name": "대전 소제동",
+        "street_name": "소제동 철도관사촌 카페거리",
+        "vibe_desc": "1920년대 철도 관사들을 리모델링한 대전 최고의 뉴트로 감성 골목길",
+        "theme": "☕ 관사촌·뉴트로",
+        "category": "heritage",
+        "is_landmark": true,
+        "highlight_tag": "#소제동철도관사 #대전핫플 #뉴트로카페",
+        "events_list": [
+          "소제 골목 페스티벌",
+          "철도 문화전"
+        ],
+        "center": [
+          127.4365,
+          36.332667
+        ],
+        "bbox": [
+          127.434,
+          36.3315,
+          127.439,
+          36.334
+        ],
+        "total_length_m": 529.3,
+        "width_m": 3.6,
+        "car_control": 0.9,
+        "car_control_label": "보행우선 감성골목",
+        "slope_pct": 0.2,
+        "density_dist_m": 5.8,
+        "event_freq": 0.92,
+        "local_spot": 0.96,
+        "spots_per_100m": 7.2,
+        "linear_spot_score": 0.8975,
+        "cafe_interval_m": 14,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.96,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.94,
+        "sub_score_tra": 0.984,
+        "score_100": 87,
+        "score_precise": 87.3,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.434,
+            36.3315
+          ],
+          [
+            127.4365,
+            36.3325
+          ],
+          [
+            127.439,
+            36.334
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_expo_river",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3929,
+              36.37515
+            ],
+            [
+              127.39234,
+              36.37657
+            ],
+            [
+              127.39082,
+              36.37761
+            ],
+            [
+              127.38875,
+              36.37799
+            ],
+            [
+              127.38667,
+              36.37761
+            ],
+            [
+              127.38516,
+              36.37657
+            ],
+            [
+              127.3846,
+              36.37515
+            ],
+            [
+              127.38516,
+              36.37373
+            ],
+            [
+              127.38667,
+              36.37269
+            ],
+            [
+              127.38875,
+              36.37231
+            ],
+            [
+              127.39082,
+              36.37269
+            ],
+            [
+              127.39234,
+              36.37373
+            ],
+            [
+              127.3929,
+              36.37515
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_expo_river",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "유성구",
+        "dong": "도룡동",
+        "dong_name": "대전 도룡동",
+        "street_name": "엑스포 수변공원 & 엑스포다리",
+        "vibe_desc": "갑천과 엑스포 과학공원을 잇는 붉은색 아치교와 잔디광장 산책로",
+        "theme": "🌉 갑천·엑스포",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#엑스포다리 #갑천야경 #신세계대전",
+        "events_list": [
+          "대전 사이언스 페스티벌",
+          "갑천 노을 음악회"
+        ],
+        "center": [
+          127.388667,
+          36.3751
+        ],
+        "bbox": [
+          127.386,
+          36.3735,
+          127.3915,
+          36.3768
+        ],
+        "total_length_m": 614.1,
+        "width_m": 6.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 인도교",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.0,
+        "event_freq": 0.95,
+        "local_spot": 0.9,
+        "spots_per_100m": 4.1,
+        "linear_spot_score": 0.5089,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.92,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.925,
+        "sub_score_tra": 0.918,
+        "score_100": 86,
+        "score_precise": 86.0,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.0,
+          "sigma": 0.0,
+          "status": "오순도순 (7.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.9
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.92,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.386,
+            36.3735
+          ],
+          [
+            127.3885,
+            36.375
+          ],
+          [
+            127.3915,
+            36.3768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_hanbat_arboretum",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3924,
+              36.3685
+            ],
+            [
+              127.39191,
+              36.37009
+            ],
+            [
+              127.39057,
+              36.37126
+            ],
+            [
+              127.38875,
+              36.37169
+            ],
+            [
+              127.38693,
+              36.37126
+            ],
+            [
+              127.38559,
+              36.37009
+            ],
+            [
+              127.3851,
+              36.3685
+            ],
+            [
+              127.38559,
+              36.3669
+            ],
+            [
+              127.38693,
+              36.36574
+            ],
+            [
+              127.38875,
+              36.36531
+            ],
+            [
+              127.39057,
+              36.36574
+            ],
+            [
+              127.39191,
+              36.3669
+            ],
+            [
+              127.3924,
+              36.3685
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_hanbat_arboretum",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "서구",
+        "dong": "만년동",
+        "dong_name": "대전 만년동",
+        "street_name": "한밭수목원 도심 숲길",
+        "vibe_desc": "도심 속 전국 최대 인공수목원, 동원과 서원을 가로지르는 울창한 녹음길",
+        "theme": "🌲 숲길·수목원",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#한밭수목원 #도심숲길 #열대식물원",
+        "events_list": [
+          "수목원 장미축제",
+          "주말 숲해설 산책"
+        ],
+        "center": [
+          127.388667,
+          36.3685
+        ],
+        "bbox": [
+          127.3865,
+          36.3665,
+          127.391,
+          36.3705
+        ],
+        "total_length_m": 601.1,
+        "width_m": 5.0,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 수목원길",
+        "slope_pct": 0.2,
+        "density_dist_m": 8.0,
+        "event_freq": 0.9,
+        "local_spot": 0.84,
+        "spots_per_100m": 2.8,
+        "linear_spot_score": 0.3535,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.94,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.87,
+        "sub_score_tra": 0.926,
+        "score_100": 81,
+        "score_precise": 81.2,
+        "grade": "A",
+        "grade_label": "우수 감성 산책거리",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 8.0,
+          "sigma": 0.0,
+          "status": "오순도순 (8.0m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.9,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.94,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.3865,
+            36.3665
+          ],
+          [
+            127.3885,
+            36.3685
+          ],
+          [
+            127.391,
+            36.3705
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_yuseong_hotspring",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3494,
+              36.356
+            ],
+            [
+              127.34888,
+              36.35735
+            ],
+            [
+              127.34745,
+              36.35833
+            ],
+            [
+              127.3455,
+              36.35869
+            ],
+            [
+              127.34355,
+              36.35833
+            ],
+            [
+              127.34212,
+              36.35735
+            ],
+            [
+              127.3416,
+              36.356
+            ],
+            [
+              127.34212,
+              36.35466
+            ],
+            [
+              127.34355,
+              36.35367
+            ],
+            [
+              127.3455,
+              36.35331
+            ],
+            [
+              127.34745,
+              36.35367
+            ],
+            [
+              127.34888,
+              36.35466
+            ],
+            [
+              127.3494,
+              36.356
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_yuseong_hotspring",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "유성구",
+        "dong": "봉명동",
+        "dong_name": "대전 봉명동",
+        "street_name": "유성온천 테마산책로 & 족욕공원",
+        "vibe_desc": "이팝나무 가로수 아래 천연 온천수로 족욕을 즐기며 걷는 웰빙 테마길",
+        "theme": "♨️ 온천·웰빙",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#유성온천 #무료족욕공원 #이팝나무길",
+        "events_list": [
+          "유성온천 문화축제",
+          "봄꽃 버스킹"
+        ],
+        "center": [
+          127.3455,
+          36.356
+        ],
+        "bbox": [
+          127.343,
+          36.3545,
+          127.348,
+          36.3575
+        ],
+        "total_length_m": 558.4,
+        "width_m": 4.8,
+        "car_control": 0.95,
+        "car_control_label": "보행자우선 웰빙거리",
+        "slope_pct": 0.1,
+        "density_dist_m": 6.2,
+        "event_freq": 0.94,
+        "local_spot": 0.92,
+        "spots_per_100m": 6.6,
+        "linear_spot_score": 0.8283,
+        "cafe_interval_m": 15,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.96,
+        "sub_score_env": 0.9825,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.93,
+        "sub_score_tra": 0.984,
+        "score_100": 90,
+        "score_precise": 90.4,
+        "grade": "S",
+        "grade_label": "최상급 웰빙 산책로",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.95,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 6.2,
+          "sigma": 0.0,
+          "status": "도란도란 (6.2m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.94,
+          "s_local_spot": 0.92
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.96,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.343,
+            36.3545
+          ],
+          [
+            127.3455,
+            36.356
+          ],
+          [
+            127.348,
+            36.3575
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_daeheung_culture",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.4314,
+              36.32775
+            ],
+            [
+              127.43091,
+              36.32897
+            ],
+            [
+              127.42957,
+              36.32986
+            ],
+            [
+              127.42775,
+              36.33019
+            ],
+            [
+              127.42593,
+              36.32986
+            ],
+            [
+              127.42459,
+              36.32897
+            ],
+            [
+              127.4241,
+              36.32775
+            ],
+            [
+              127.42459,
+              36.32653
+            ],
+            [
+              127.42593,
+              36.32564
+            ],
+            [
+              127.42775,
+              36.32531
+            ],
+            [
+              127.42957,
+              36.32564
+            ],
+            [
+              127.43091,
+              36.32653
+            ],
+            [
+              127.4314,
+              36.32775
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_daeheung_culture",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "중구",
+        "dong": "대흥동",
+        "dong_name": "대전 대흥동",
+        "street_name": "대흥동 문화예술거리 & 성심당 본점골목",
+        "vibe_desc": "소극장과 화랑, 빵지순례의 성지 성심당이 만드는 활력 넘치는 문화골목",
+        "theme": "🥐 성심당·예술",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#성심당본점 #대흥동예술거리 #빵지순례",
+        "events_list": [
+          "대전 빵축제",
+          "대흥동 소극장 페스티벌"
+        ],
+        "center": [
+          127.427667,
+          36.327767
+        ],
+        "bbox": [
+          127.4255,
+          36.3265,
+          127.43,
+          36.329
+        ],
+        "total_length_m": 490.9,
+        "width_m": 4.0,
+        "car_control": 0.9,
+        "car_control_label": "보행자우선 상업거리",
+        "slope_pct": 0.2,
+        "density_dist_m": 4.5,
+        "event_freq": 0.98,
+        "local_spot": 0.98,
+        "spots_per_100m": 10.0,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 10,
+        "transit_walk_min": 2.0,
+        "transit_diversity": 0.98,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.7066,
+        "sub_score_eve": 0.98,
+        "sub_score_tra": 0.992,
+        "score_100": 59,
+        "score_precise": 59.2,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.5,
+          "sigma": 1.8,
+          "status": "북적북적 (4.5m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.98,
+          "s_local_spot": 0.98
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.98,
+          "transit_walk_min": 2.0
+        },
+        "line_coords": [
+          [
+            127.4255,
+            36.3265
+          ],
+          [
+            127.4275,
+            36.3278
+          ],
+          [
+            127.43,
+            36.329
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_seonhwa_dan",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.4244,
+              36.33125
+            ],
+            [
+              127.42388,
+              36.33247
+            ],
+            [
+              127.42245,
+              36.33336
+            ],
+            [
+              127.4205,
+              36.33369
+            ],
+            [
+              127.41855,
+              36.33336
+            ],
+            [
+              127.41712,
+              36.33247
+            ],
+            [
+              127.4166,
+              36.33125
+            ],
+            [
+              127.41712,
+              36.33003
+            ],
+            [
+              127.41855,
+              36.32914
+            ],
+            [
+              127.4205,
+              36.32881
+            ],
+            [
+              127.42245,
+              36.32914
+            ],
+            [
+              127.42388,
+              36.33003
+            ],
+            [
+              127.4244,
+              36.33125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_seonhwa_dan",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "중구",
+        "dong": "선화동",
+        "dong_name": "대전 선화동",
+        "street_name": "선화동 선리단길 감성골목",
+        "vibe_desc": "옛 충남도청사 뒤편 오래된 주택들이 감성 와인바와 디저트 카페로 변신한 곳",
+        "theme": "🍷 와인·디저트",
+        "category": "local",
+        "is_landmark": false,
+        "highlight_tag": "#선리단길 #선화동카페 #주택개조감성",
+        "events_list": [
+          "선화 골목 아트마켓"
+        ],
+        "center": [
+          127.4205,
+          36.331233
+        ],
+        "bbox": [
+          127.418,
+          36.33,
+          127.423,
+          36.3325
+        ],
+        "total_length_m": 527.2,
+        "width_m": 3.4,
+        "car_control": 0.85,
+        "car_control_label": "주택가 보행우선로",
+        "slope_pct": 0.4,
+        "density_dist_m": 5.8,
+        "event_freq": 0.86,
+        "local_spot": 0.94,
+        "spots_per_100m": 7.2,
+        "linear_spot_score": 0.9009,
+        "cafe_interval_m": 14,
+        "transit_walk_min": 3.5,
+        "transit_diversity": 0.95,
+        "sub_score_env": 0.9375,
+        "sub_score_pop": 0.9938,
+        "sub_score_eve": 0.9,
+        "sub_score_tra": 0.955,
+        "score_100": 76,
+        "score_precise": 75.5,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 0.9714,
+          "s_car": 0.85,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 5.8,
+          "sigma": 1.8,
+          "status": "도란도란 (5.8m)",
+          "status_tag": "vibrant"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.86,
+          "s_local_spot": 0.94
+        },
+        "tra_detail": {
+          "s_walk": 0.9583,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.5
+        },
+        "line_coords": [
+          [
+            127.418,
+            36.33
+          ],
+          [
+            127.4205,
+            36.3312
+          ],
+          [
+            127.423,
+            36.3325
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_dunsan_rodeo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3824,
+              36.35315
+            ],
+            [
+              127.38188,
+              36.35457
+            ],
+            [
+              127.38045,
+              36.35561
+            ],
+            [
+              127.3785,
+              36.35599
+            ],
+            [
+              127.37655,
+              36.35561
+            ],
+            [
+              127.37512,
+              36.35457
+            ],
+            [
+              127.3746,
+              36.35315
+            ],
+            [
+              127.37512,
+              36.35173
+            ],
+            [
+              127.37655,
+              36.35069
+            ],
+            [
+              127.3785,
+              36.35031
+            ],
+            [
+              127.38045,
+              36.35069
+            ],
+            [
+              127.38188,
+              36.35173
+            ],
+            [
+              127.3824,
+              36.35315
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_dunsan_rodeo",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "서구",
+        "dong": "둔산동",
+        "dong_name": "대전 둔산동",
+        "street_name": "둔산동 갤러리아 번화가 보행로",
+        "vibe_desc": "대전 최대 번화가 타임월드 주변의 세련된 플래그십 스토어와 도심 보행로",
+        "theme": "🛍️ 도심·트렌드",
+        "category": "culture",
+        "is_landmark": true,
+        "highlight_tag": "#둔산동갤러리아 #타임월드 #도심쇼핑",
+        "events_list": [
+          "둔산 거리 축제"
+        ],
+        "center": [
+          127.3785,
+          36.3531
+        ],
+        "bbox": [
+          127.376,
+          36.3515,
+          127.381,
+          36.3548
+        ],
+        "total_length_m": 579.5,
+        "width_m": 5.5,
+        "car_control": 0.9,
+        "car_control_label": "도심 보행자전용도로",
+        "slope_pct": 0.1,
+        "density_dist_m": 4.6,
+        "event_freq": 0.95,
+        "local_spot": 0.98,
+        "spots_per_100m": 12.4,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 8,
+        "transit_walk_min": 2.5,
+        "transit_diversity": 0.98,
+        "sub_score_env": 0.965,
+        "sub_score_pop": 0.739,
+        "sub_score_eve": 0.965,
+        "sub_score_tra": 0.992,
+        "score_100": 61,
+        "score_precise": 61.1,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.9,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.6,
+          "sigma": 1.8,
+          "status": "북적북적 (4.6m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.95,
+          "s_local_spot": 0.98
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.98,
+          "transit_walk_min": 2.5
+        },
+        "line_coords": [
+          [
+            127.376,
+            36.3515
+          ],
+          [
+            127.3785,
+            36.353
+          ],
+          [
+            127.381,
+            36.3548
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_kaist_cherry",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3664,
+              36.37025
+            ],
+            [
+              127.36588,
+              36.37172
+            ],
+            [
+              127.36445,
+              36.3728
+            ],
+            [
+              127.3625,
+              36.37319
+            ],
+            [
+              127.36055,
+              36.3728
+            ],
+            [
+              127.35912,
+              36.37172
+            ],
+            [
+              127.3586,
+              36.37025
+            ],
+            [
+              127.35912,
+              36.36878
+            ],
+            [
+              127.36055,
+              36.3677
+            ],
+            [
+              127.3625,
+              36.36731
+            ],
+            [
+              127.36445,
+              36.3677
+            ],
+            [
+              127.36588,
+              36.36878
+            ],
+            [
+              127.3664,
+              36.37025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_kaist_cherry",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "유성구",
+        "dong": "구성동",
+        "dong_name": "대전 구성동",
+        "street_name": "카이스트 오리연못 & 벚꽃길",
+        "vibe_desc": "대한민국 과학의 요람 캠퍼스 잔디밭과 거위가 노니는 오리연못 둘레길",
+        "theme": "🎓 캠퍼스·벚꽃",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#카이스트오리연못 #카이스트벚꽃 #캠퍼스산책",
+        "events_list": [
+          "카이스트 벚꽃 축제"
+        ],
+        "center": [
+          127.3625,
+          36.370233
+        ],
+        "bbox": [
+          127.36,
+          36.3685,
+          127.365,
+          36.372
+        ],
+        "total_length_m": 593.2,
+        "width_m": 4.5,
+        "car_control": 1.0,
+        "car_control_label": "완전 캠퍼스 보행로",
+        "slope_pct": 0.3,
+        "density_dist_m": 7.5,
+        "event_freq": 0.88,
+        "local_spot": 0.82,
+        "spots_per_100m": 3.4,
+        "linear_spot_score": 0.4214,
+        "cafe_interval_m": 30,
+        "transit_walk_min": 5.0,
+        "transit_diversity": 0.85,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.85,
+        "sub_score_tra": 0.84,
+        "score_100": 71,
+        "score_precise": 71.1,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.5,
+          "sigma": 0.0,
+          "status": "오순도순 (7.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.88,
+          "s_local_spot": 0.82
+        },
+        "tra_detail": {
+          "s_walk": 0.8333,
+          "s_diversity": 0.85,
+          "transit_walk_min": 5.0
+        },
+        "line_coords": [
+          [
+            127.36,
+            36.3685
+          ],
+          [
+            127.3625,
+            36.3702
+          ],
+          [
+            127.365,
+            36.372
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_bomensan_forest",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.4224,
+              36.30515
+            ],
+            [
+              127.42188,
+              36.30657
+            ],
+            [
+              127.42045,
+              36.30761
+            ],
+            [
+              127.4185,
+              36.30799
+            ],
+            [
+              127.41655,
+              36.30761
+            ],
+            [
+              127.41512,
+              36.30657
+            ],
+            [
+              127.4146,
+              36.30515
+            ],
+            [
+              127.41512,
+              36.30373
+            ],
+            [
+              127.41655,
+              36.30269
+            ],
+            [
+              127.4185,
+              36.30231
+            ],
+            [
+              127.42045,
+              36.30269
+            ],
+            [
+              127.42188,
+              36.30373
+            ],
+            [
+              127.4224,
+              36.30515
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_bomensan_forest",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "중구",
+        "dong": "대사동",
+        "dong_name": "대전 대사동",
+        "street_name": "보문산 청년광장 솔숲길",
+        "vibe_desc": "대전 시민들의 안식처, 피톤치드 가득한 솔숲과 보문산 전망대가 잇는 숲길",
+        "theme": "🌲 솔숲·전망",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#보문산산책 #솔숲피톤치드 #대전전망",
+        "events_list": [
+          "보문산 숲속음악회"
+        ],
+        "center": [
+          127.4185,
+          36.3051
+        ],
+        "bbox": [
+          127.416,
+          36.3035,
+          127.421,
+          36.3068
+        ],
+        "total_length_m": 579.7,
+        "width_m": 4.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 보행전용 숲길",
+        "slope_pct": 2.5,
+        "density_dist_m": 9.2,
+        "event_freq": 0.78,
+        "local_spot": 0.8,
+        "spots_per_100m": 2.9,
+        "linear_spot_score": 0.3666,
+        "cafe_interval_m": 35,
+        "transit_walk_min": 6.0,
+        "transit_diversity": 0.82,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.79,
+        "sub_score_tra": 0.778,
+        "score_100": 61,
+        "score_precise": 61.0,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.2,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.2m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.78,
+          "s_local_spot": 0.8
+        },
+        "tra_detail": {
+          "s_walk": 0.75,
+          "s_diversity": 0.82,
+          "transit_walk_min": 6.0
+        },
+        "line_coords": [
+          [
+            127.416,
+            36.3035
+          ],
+          [
+            127.4185,
+            36.305
+          ],
+          [
+            127.421,
+            36.3068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_daecheongho_lake",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.4839,
+              36.3785
+            ],
+            [
+              127.48334,
+              36.3801
+            ],
+            [
+              127.48183,
+              36.38126
+            ],
+            [
+              127.47975,
+              36.38169
+            ],
+            [
+              127.47767,
+              36.38126
+            ],
+            [
+              127.47616,
+              36.3801
+            ],
+            [
+              127.4756,
+              36.3785
+            ],
+            [
+              127.47616,
+              36.37691
+            ],
+            [
+              127.47767,
+              36.37574
+            ],
+            [
+              127.47975,
+              36.37531
+            ],
+            [
+              127.48183,
+              36.37574
+            ],
+            [
+              127.48334,
+              36.37691
+            ],
+            [
+              127.4839,
+              36.3785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_daecheongho_lake",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "동구",
+        "dong": "마산동",
+        "dong_name": "대전 마산동",
+        "street_name": "대청호 오백리길 4구간 호반길",
+        "vibe_desc": "슬픈연가 촬영지 물속에 잠긴 버드나무와 잔잔한 대청호를 따라 걷는 비경",
+        "theme": "🌊 대청호·수변",
+        "category": "nature",
+        "is_landmark": true,
+        "highlight_tag": "#대청호오백리길 #슬픈연가촬영지 #호반데크길",
+        "events_list": [
+          "대청호 마라톤 & 걷기대회"
+        ],
+        "center": [
+          127.479667,
+          36.3785
+        ],
+        "bbox": [
+          127.477,
+          36.3765,
+          127.4825,
+          36.3805
+        ],
+        "total_length_m": 664.2,
+        "width_m": 3.8,
+        "car_control": 1.0,
+        "car_control_label": "완전 생태탐방 보행데크",
+        "slope_pct": 0.5,
+        "density_dist_m": 9.8,
+        "event_freq": 0.75,
+        "local_spot": 0.78,
+        "spots_per_100m": 2.0,
+        "linear_spot_score": 0.2447,
+        "cafe_interval_m": 50,
+        "transit_walk_min": 8.0,
+        "transit_diversity": 0.72,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.765,
+        "sub_score_tra": 0.638,
+        "score_100": 50,
+        "score_precise": 50.0,
+        "grade": "D",
+        "grade_label": "산책 비권장/과밀 구간",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 9.8,
+          "sigma": 0.0,
+          "status": "설렁설렁 (9.8m)",
+          "status_tag": "quiet"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.75,
+          "s_local_spot": 0.78
+        },
+        "tra_detail": {
+          "s_walk": 0.5833,
+          "s_diversity": 0.72,
+          "transit_walk_min": 8.0
+        },
+        "line_coords": [
+          [
+            127.477,
+            36.3765
+          ],
+          [
+            127.4795,
+            36.3785
+          ],
+          [
+            127.4825,
+            36.3805
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_gapcheon_trail",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3794,
+              36.36225
+            ],
+            [
+              127.37888,
+              36.36372
+            ],
+            [
+              127.37745,
+              36.3648
+            ],
+            [
+              127.3755,
+              36.36519
+            ],
+            [
+              127.37355,
+              36.3648
+            ],
+            [
+              127.37212,
+              36.36372
+            ],
+            [
+              127.3716,
+              36.36225
+            ],
+            [
+              127.37212,
+              36.36078
+            ],
+            [
+              127.37355,
+              36.3597
+            ],
+            [
+              127.3755,
+              36.35931
+            ],
+            [
+              127.37745,
+              36.3597
+            ],
+            [
+              127.37888,
+              36.36078
+            ],
+            [
+              127.3794,
+              36.36225
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_gapcheon_trail",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "유성구",
+        "dong": "어은동",
+        "dong_name": "대전 어은동",
+        "street_name": "어은동 갑천 수변 잔디밭길",
+        "vibe_desc": "너른 잔디밭과 코스모스가 만발하는 갑천 둔치를 따라 걷는 여유로운 산책로",
+        "theme": "🌾 잔디밭·수변",
+        "category": "nature",
+        "is_landmark": false,
+        "highlight_tag": "#갑천잔디밭 #어은동산책 #노을피크닉",
+        "events_list": [
+          "갑천 봄꽃 축제"
+        ],
+        "center": [
+          127.3755,
+          36.362167
+        ],
+        "bbox": [
+          127.373,
+          36.3605,
+          127.378,
+          36.364
+        ],
+        "total_length_m": 594.7,
+        "width_m": 5.2,
+        "car_control": 1.0,
+        "car_control_label": "완전 하천 보행전용길",
+        "slope_pct": 0.1,
+        "density_dist_m": 7.5,
+        "event_freq": 0.85,
+        "local_spot": 0.84,
+        "spots_per_100m": 4.0,
+        "linear_spot_score": 0.5044,
+        "cafe_interval_m": 25,
+        "transit_walk_min": 4.0,
+        "transit_diversity": 0.9,
+        "sub_score_env": 1.0,
+        "sub_score_pop": 1.0,
+        "sub_score_eve": 0.845,
+        "sub_score_tra": 0.91,
+        "score_100": 77,
+        "score_precise": 77.2,
+        "grade": "B",
+        "grade_label": "양호한 동네 산책길",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 1.0,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 7.5,
+          "sigma": 0.0,
+          "status": "오순도순 (7.5m)",
+          "status_tag": "optimal"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.85,
+          "s_local_spot": 0.84
+        },
+        "tra_detail": {
+          "s_walk": 0.9167,
+          "s_diversity": 0.9,
+          "transit_walk_min": 4.0
+        },
+        "line_coords": [
+          [
+            127.373,
+            36.3605
+          ],
+          [
+            127.3755,
+            36.362
+          ],
+          [
+            127.378,
+            36.364
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daejeon_gungdong_rodeo",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              127.3554,
+              36.363
+            ],
+            [
+              127.35488,
+              36.36435
+            ],
+            [
+              127.35345,
+              36.36533
+            ],
+            [
+              127.3515,
+              36.36569
+            ],
+            [
+              127.34955,
+              36.36533
+            ],
+            [
+              127.34812,
+              36.36435
+            ],
+            [
+              127.3476,
+              36.363
+            ],
+            [
+              127.34812,
+              36.36165
+            ],
+            [
+              127.34955,
+              36.36067
+            ],
+            [
+              127.3515,
+              36.36031
+            ],
+            [
+              127.35345,
+              36.36067
+            ],
+            [
+              127.35488,
+              36.36165
+            ],
+            [
+              127.3554,
+              36.363
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "daejeon_gungdong_rodeo",
+        "province": "대전",
+        "sido_code": "daejeon",
+        "sgg": "유성구",
+        "dong": "궁동",
+        "dong_name": "대전 궁동",
+        "street_name": "궁동 로데오 낭만 대학로",
+        "vibe_desc": "충남대 정문 앞 젊음과 활기, 가성비 맛집과 보드게임 카페가 모인 대학가",
+        "theme": "🎓 젊음·대학로",
+        "category": "local",
+        "is_landmark": false,
+        "highlight_tag": "#궁동로데오 #충남대대학가 #가성비맛집",
+        "events_list": [
+          "궁동 예술 페스티벌"
+        ],
+        "center": [
+          127.3515,
+          36.363
+        ],
+        "bbox": [
+          127.349,
+          36.3615,
+          127.354,
+          36.3645
+        ],
+        "total_length_m": 558.3,
+        "width_m": 3.8,
+        "car_control": 0.85,
+        "car_control_label": "대학가 보행우선로",
+        "slope_pct": 0.4,
+        "density_dist_m": 4.8,
+        "event_freq": 0.92,
+        "local_spot": 0.96,
+        "spots_per_100m": 10.0,
+        "linear_spot_score": 1.0,
+        "cafe_interval_m": 10,
+        "transit_walk_min": 3.0,
+        "transit_diversity": 0.95,
+        "sub_score_env": 0.9475,
+        "sub_score_pop": 0.8007,
+        "sub_score_eve": 0.94,
+        "sub_score_tra": 0.98,
+        "score_100": 62,
+        "score_precise": 61.8,
+        "grade": "C",
+        "grade_label": "산책 환경 보완 필요",
+        "env_detail": {
+          "s_width": 1.0,
+          "s_car": 0.85,
+          "s_slope": 1.0
+        },
+        "pop_detail": {
+          "density_dist_m": 4.8,
+          "sigma": 1.8,
+          "status": "북적북적 (4.8m)",
+          "status_tag": "crowded"
+        },
+        "eve_detail": {
+          "s_event_freq": 0.92,
+          "s_local_spot": 0.96
+        },
+        "tra_detail": {
+          "s_walk": 1.0,
+          "s_diversity": 0.95,
+          "transit_walk_min": 3.0
+        },
+        "line_coords": [
+          [
+            127.349,
+            36.3615
+          ],
+          [
+            127.3515,
+            36.363
+          ],
+          [
+            127.354,
+            36.3645
+          ]
+        ]
+      }
+    }
+  ]
+}
