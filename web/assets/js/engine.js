@@ -331,6 +331,26 @@ class WalkEngine {
     const score100 = Math.round(rawScore);
     const gradeMeta = this.scoreToGrade(score100);
 
+    // 4개 항목이 현재 산책 타입 총점(score100)에 실제로 기여한 점수(소수 1자리, 합계 === score100)
+    const keys = ['env', 'pop', 'eve', 'tra'];
+    const subs = { env: subEnv, pop: subPop, eve: subEve, tra: subTra };
+    const exactContrib = {};
+    const tenths = {};
+    keys.forEach((k) => {
+      const val = weightedSum > 0 ? score100 * ((w[k] * subs[k]) / weightedSum) : 0;
+      exactContrib[k] = val;
+      tenths[k] = Math.floor(val * 10);
+    });
+    const rem = score100 * 10 - keys.reduce((acc, k) => acc + tenths[k], 0);
+    const byFrac = [...keys].sort((a, b) => (exactContrib[b] * 10 - tenths[b]) - (exactContrib[a] * 10 - tenths[a]));
+    for (let i = 0; i < rem; i += 1) {
+      tenths[byFrac[i % keys.length]] += 1;
+    }
+    const contributions = {};
+    keys.forEach((k) => {
+      contributions[k] = Number((tenths[k] / 10).toFixed(1));
+    });
+
     return {
       score100,
       scorePrecise: Number(rawScore.toFixed(1)),
@@ -339,6 +359,7 @@ class WalkEngine {
       gradeMeta,
       weights: w,
       subScores: { env: subEnv, pop: subPop, eve: subEve, tra: subTra },
+      contributions,
       vibe: calcPop,
       env: calcEnv,
       pop: calcPop,

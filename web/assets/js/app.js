@@ -1988,10 +1988,10 @@
     syncUrlState();
   }
 
-  function metricTierClass(score) {
-    if (score >= 92) return 'tier-top';
-    if (score >= 75) return 'tier-strong';
-    if (score >= 58) return 'tier-mid';
+  function metricTierClass(fillRatio) {
+    if (fillRatio >= 0.85) return 'tier-top';
+    if (fillRatio >= 0.72) return 'tier-strong';
+    if (fillRatio >= 0.56) return 'tier-mid';
     return 'tier-weak';
   }
 
@@ -2010,12 +2010,35 @@
     const distVal = Number(p.density_dist_m || 6.0);
     const markerPct = Math.max(4, Math.min(96, ((distVal - 2.0) / 12.0) * 100));
 
-    const metrics = [
-      { name: '도보 환경', weightPct: (ev.weights.env * 100).toFixed(1), score: Math.round(ev.subScores.env * 100) },
-      { name: '쾌적 밀도', weightPct: (ev.weights.pop * 100).toFixed(1), score: Math.round(ev.subScores.pop * 100) },
-      { name: '볼거리·콘텐츠', weightPct: (ev.weights.eve * 100).toFixed(1), score: Math.round(ev.subScores.eve * 100) },
-      { name: '대중교통', weightPct: (ev.weights.tra * 100).toFixed(1), score: Math.round(ev.subScores.tra * 100) }
+    const metricDefs = [
+      { key: 'env', name: '도보 환경' },
+      { key: 'pop', name: '쾌적 밀도' },
+      { key: 'eve', name: '볼거리·콘텐츠' },
+      { key: 'tra', name: '대중교통' }
     ];
+    const topWeightKey = metricDefs.reduce(
+      (best, cur) => (ev.weights[cur.key] > ev.weights[best.key] ? cur : best),
+      metricDefs[0]
+    ).key;
+    const metrics = metricDefs.map(({ key, name }) => {
+      const budget = Number((ev.weights[key] * 100).toFixed(1));
+      const contrib = ev.contributions[key];
+      const rawScore = Math.round(ev.subScores[key] * 100);
+      const ratio = budget > 0 ? contrib / budget : 0;
+      const budgetBarPct = Math.min(100, (budget / 60) * 100);
+      const fillBarPct = Math.min(budgetBarPct, (contrib / 60) * 100);
+      return {
+        key,
+        name,
+        isKey: key === topWeightKey,
+        budget,
+        contrib,
+        rawScore,
+        ratio,
+        budgetBarPct,
+        fillBarPct
+      };
+    });
 
     const swingCells = MOOD_ORDER.map((mId) => {
       const m = allMoods.byMood[mId];
@@ -2107,14 +2130,21 @@
           </div>
           <div class="metric-bars-list">
             ${metrics.map((m) => `
-              <div class="metric-bar-row">
+              <div class="metric-bar-row" data-metric-key="${m.key}">
                 <div class="metric-bar-head">
-                  <span class="metric-bar-name">${m.name} <small class="tabular-nums">(${m.weightPct}%)</small></span>
-                  <span class="metric-bar-score tabular-nums">${m.score}점</span>
+                  <span class="metric-bar-name">${m.name}${m.isKey ? '<span class="metric-key-pill">핵심</span>' : ''} <small class="tabular-nums">원점수 ${m.rawScore}</small></span>
+                  <span class="metric-bar-score tabular-nums" data-contrib="${m.contrib.toFixed(1)}" data-budget="${m.budget.toFixed(1)}"><strong>${m.contrib.toFixed(1)}점</strong> <small>/ ${m.budget.toFixed(1)}</small></span>
                 </div>
-                <div class="metric-track"><div class="metric-fill ${metricTierClass(m.score)}" style="width: ${m.score}%"></div></div>
+                <div class="metric-track">
+                  <div class="metric-budget" style="width: ${m.budgetBarPct.toFixed(1)}%"></div>
+                  <div class="metric-fill ${metricTierClass(m.ratio)}" style="width: ${m.fillBarPct.toFixed(1)}%"></div>
+                </div>
               </div>
             `).join('')}
+          </div>
+          <div class="metric-sum-row">
+            <span>4개 항목 반영 합계 <small>(현재 타입 총점)</small></span>
+            <strong class="tabular-nums">${ev.score100}점</strong>
           </div>
 
           <div class="golden-gauge-card">
