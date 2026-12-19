@@ -6,6 +6,7 @@ Spins up server.py temporarily if port 8090 is closed, runs Headless Chrome CDP 
 and shuts down cleanly.
 """
 
+import base64
 import json
 import os
 import shutil
@@ -176,10 +177,150 @@ def run_checks():
         assert float(modal_res["openOpacity"]) > 0.95 and not modal_res["isOpenAfterClose"], f"Modal open/close failed: {modal_res}"
         print("[PASS] <dialog> top-layer entry & exit animation verified")
 
-        # 2. Mobile checks (390x844): Layer-OFF toast vs banner zero overlap & zero clipping
+        # Check G: Mathematical pin-to-polygon lock, mouse-wheel zoom stability & zero orphan TOP-5 polygons
+        scratch_dir = Path(r"C:\Users\jl_rb\.gemini\antigravity\brain\2861e10a-9f6b-408c-8384-06a90a4d574e\scratch")
+        scratch_dir.mkdir(parents=True, exist_ok=True)
+
+        def save_shot(name: str):
+            shot = cdp.call("Page.captureScreenshot", {"format": "png"})
+            out = scratch_dir / name
+            out.write_bytes(base64.b64decode(shot["data"]))
+            return out
+
+        def audit_pin_lock(label: str, max_px: float = 2.5):
+            res = cdp.eval_js("""
+            (() => {
+              const dbg = window.__walklistDebug;
+              const map = dbg.STATE.map;
+              const mapRect = map.getContainer().getBoundingClientRect();
+              const featMap = new Map(dbg.STATE.currentGeojson.features.map(f => [f.properties.id, f.properties]));
+
+              const markers = Array.from(document.querySelectorAll('.maplibregl-marker'));
+              const badHosts = markers.filter(el => {
+                const cs = getComputedStyle(el);
+                const tp = (cs.transitionProperty || '').toLowerCase();
+                return cs.position !== 'absolute' || tp.includes('transform') || tp === 'all';
+              }).map(el => ({
+                cls: el.className,
+                position: getComputedStyle(el).position,
+                transitionProperty: getComputedStyle(el).transitionProperty
+              }));
+
+              const pins = Array.from(document.querySelectorAll('.walk-pin-marker'));
+              const drifts = pins.map(pin => {
+                const id = pin.dataset.streetId;
+                const p = featMap.get(id);
+                const anchor = pin.dataset.anchor || 'bottom';
+                const proj = map.project(p.center);
+                const rect = pin.getBoundingClientRect();
+                const isSelected = pin.classList.contains('selected');
+                const tipX = (rect.left + rect.right) / 2;
+                // Account for MapLibre offset [0, -6] / [0, 6] and subtle selected lift (3px)
+                const selLift = isSelected ? (anchor === 'top' ? 3 : -3) : 0;
+                const tipY = anchor === 'top' ? (rect.top - 6 - selLift) : (rect.bottom + 6 - selLift);
+                const expX = mapRect.left + proj.x;
+                const expY = mapRect.top + proj.y;
+                return {
+                  id,
+                  name: p.street_name,
+                  anchor,
+                  isSelected,
+                  dx: Number((tipX - expX).toFixed(2)),
+                  dy: Number((tipY - expY).toFixed(2))
+                };
+              });
+
+              const renderedIds = new Set(pins.map(p => p.dataset.streetId));
+              const minorSrc = map.getSource('walklist-minor-source');
+              const minorData = minorSrc?.serialize ? minorSrc.serialize().data : minorSrc?._data;
+              const minorIds = new Set((minorData?.features || []).map(f => f.properties.id));
+              const orphanTop5 = dbg.STATE.currentGeojson.features
+                .filter(f => f.properties.is_top5 && !renderedIds.has(f.properties.id) && !minorIds.has(f.properties.id))
+                .map(f => f.properties.street_name);
+
+              return {
+                markerCount: markers.length,
+                pinCount: pins.length,
+                visibleInMapCount: drifts.filter(d => {
+                  const pin = pins.find(x => x.dataset.streetId === d.id);
+                  const r = pin.getBoundingClientRect();
+                  return r.right > mapRect.left && r.left < mapRect.right && r.bottom > mapRect.top && r.top < mapRect.bottom;
+                }).length,
+                badHosts,
+                drifts,
+                orphanTop5
+              };
+            })()
+            """)
+            assert res["pinCount"] >= 1 and res["visibleInMapCount"] >= 2, f"[{label}] Too few visible pins on map: {res}"
+            assert not res["badHosts"], f"[{label}] Bad marker host CSS: {res['badHosts']}"
+            assert not res["orphanTop5"], f"[{label}] Orphan unlabeled TOP-5 polygons: {res['orphanTop5']}"
+            max_err = 0.0
+            for d in res["drifts"]:
+                err = max(abs(d["dx"]), abs(d["dy"]))
+                max_err = max(max_err, err)
+                assert abs(d["dx"]) <= max_px and abs(d["dy"]) <= max_px, (
+                    f"[{label}] Pin drift exceeds {max_px}px: {d}"
+                )
+            print(f"[PASS] Pin-lock [{label}]: {res['visibleInMapCount']}/{res['pinCount']} visible pins locked (max error {max_err:.2f}px <= {max_px}px, 0 orphans)")
+
+        def wheel_zoom(delta_y: float, steps: int = 3):
+            for _ in range(steps):
+                cdp.call("Input.dispatchMouseEvent", {
+                    "type": "mouseWheel",
+                    "x": 900,
+                    "y": 450,
+                    "deltaX": 0,
+                    "deltaY": delta_y
+                })
+                time.sleep(0.12)
+            time.sleep(0.75)
+
+        # Reload clean Seoul state before Check G (no lingering search query / Incheon state from Check E)
+        cdp.call("Page.navigate", {"url": BASE_URL})
+        wait_map_ready(cdp)
+
+        # Seoul desktop check (Gwanghwamun / Deoksugung / Cheonggyecheon)
+        cdp.eval_js("""
+        (() => {
+          const dbg = window.__walklistDebug;
+          if (dbg.STATE.selectedId) document.getElementById('btn-blade-close')?.click();
+          dbg.STATE.map.jumpTo({ center: [126.983, 37.571], zoom: 14.3, padding: { top: 64, bottom: 32, left: 452, right: 56 } });
+        })()
+        """)
+        time.sleep(1.2)
+        audit_pin_lock("Seoul desktop base")
+        save_shot("qa_seoul_fixed.png")
+        wheel_zoom(-300, steps=2)
+        audit_pin_lock("Seoul desktop wheel zoom-in")
+        wheel_zoom(300, steps=2)
+        audit_pin_lock("Seoul desktop wheel zoom-out")
+
+        # Daegu desktop check (Kim Kwang-seok / Sincheon corridor)
+        cdp.eval_js("""
+        (async () => {
+          const dbg = window.__walklistDebug;
+          dbg.STATE.currentRegion = 'daegu';
+          dbg.STATE.searchQuery = '';
+          const sel = document.getElementById('pc-region-select');
+          if (sel) sel.value = 'daegu';
+          await dbg.loadRegionData('daegu', { autoFitMap: false });
+          dbg.STATE.map.jumpTo({ center: [128.6065, 35.857], zoom: 14.4, padding: { top: 64, bottom: 32, left: 452, right: 56 } });
+        })()
+        """)
+        time.sleep(1.2)
+        audit_pin_lock("Daegu desktop base")
+        save_shot("qa_daegu_fixed.png")
+        wheel_zoom(-300, steps=2)
+        audit_pin_lock("Daegu desktop wheel zoom-in")
+        wheel_zoom(300, steps=2)
+        audit_pin_lock("Daegu desktop wheel zoom-out")
+
+        # 2. Mobile checks (390x844): pin-lock + Layer-OFF toast vs banner zero overlap & zero clipping
         set_viewport(cdp, 390, 844, mobile=True, dpr=2.0)
         cdp.call("Page.navigate", {"url": BASE_URL})
         wait_map_ready(cdp)
+        audit_pin_lock("Seoul mobile base")
 
         mob_off = cdp.eval_js("""
         (async () => {
