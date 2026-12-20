@@ -51,7 +51,7 @@ const THEME_LABELS = {
 const GRADE_META = {
   S: { grade: 'S', label: '명품 산책로', color: '#0475F4', softBg: '#E6F0FF', mapFill: '#0475F4', mapStroke: '#0055CC' },
   A: { grade: 'A', label: '권역 대표 코스', color: '#029E47', softBg: '#E6F9EE', mapFill: '#03C75A', mapStroke: '#028E40' },
-  B: { grade: 'B', label: '일상 추천 산책길', color: '#15803D', softBg: '#DCFCE7', mapFill: '#22C55E', mapStroke: '#15803D' },
+  B: { grade: 'B', label: '일상 추천 산책길', color: '#B45309', softBg: '#FEF3C7', mapFill: '#F59E0B', mapStroke: '#D97706' },
   C: { grade: 'C', label: '테마·상권 특화', color: '#4B5563', softBg: '#F3F4F6', mapFill: '#94A3B8', mapStroke: '#64748B' },
   D: { grade: 'D', label: '혼잡·보행 주의', color: '#6B7280', softBg: '#F3F4F6', mapFill: '#94A3B8', mapStroke: '#475569' }
 };
