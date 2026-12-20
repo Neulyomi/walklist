@@ -51,6 +51,17 @@ def run_checks():
     try:
         cdp.call("Page.enable")
         cdp.call("Runtime.enable")
+        cdp.call("Page.addScriptToEvaluateOnNewDocument", {
+            "source": """
+            window.__e2eErrors = [];
+            window.addEventListener('error', (e) => {
+              window.__e2eErrors.push(e.message || String(e.error || 'error'));
+            });
+            window.addEventListener('unhandledrejection', (e) => {
+              window.__e2eErrors.push(String(e.reason || 'unhandledrejection'));
+            });
+            """
+        })
 
         # 1. Desktop checks (1440x900)
         set_viewport(cdp, 1440, 900, mobile=False, dpr=2.0)
@@ -403,11 +414,48 @@ def run_checks():
         print(f"[PASS] '거리 알아보기' rename + dynamic weighted bars verified (healing 49={h_map} -> culture 76={c_map})")
         print("[PASS] Dashed route line removed cleanly; '출발' entry marker remains locked")
 
-        # 2. Mobile checks (390x844): pin-lock + Layer-OFF toast vs banner zero overlap & zero clipping
+        # Check I: Zero external lucide CDN, inline SVG icons rendered, polygon glow layer, zero desktop JS errors
+        perf_desktop = cdp.eval_js("""
+        (() => {
+          const map = window.__walklistDebug.STATE.map;
+          return {
+            hasLucideCdn: Boolean(document.querySelector('script[src*="lucide"]')),
+            unconvertedIcons: document.querySelectorAll('i[data-lucide]').length,
+            renderedSvgs: document.querySelectorAll('svg[data-lucide]').length,
+            hasGlowLayer: Boolean(map.getLayer('walklist-polygons-glow')),
+            errors: window.__e2eErrors || []
+          };
+        })()
+        """)
+        assert not perf_desktop["hasLucideCdn"], f"External lucide script still present: {perf_desktop}"
+        assert perf_desktop["unconvertedIcons"] == 0 and perf_desktop["renderedSvgs"] >= 15, f"Inline SVG icon check failed: {perf_desktop}"
+        assert perf_desktop["hasGlowLayer"], f"Missing walklist-polygons-glow layer: {perf_desktop}"
+        assert not perf_desktop["errors"], f"Desktop uncaught JS errors: {perf_desktop['errors']}"
+        print(f"[PASS] Inline SVG icons ({perf_desktop['renderedSvgs']} SVGs, 0 CDN) + glow layer + 0 desktop JS errors")
+
+        # 2. Mobile checks (390x844): pin-lock + sheet toggle icon flip + Layer-OFF toast vs banner zero overlap & zero clipping
         set_viewport(cdp, 390, 844, mobile=True, dpr=2.0)
         cdp.call("Page.navigate", {"url": BASE_URL})
         wait_map_ready(cdp)
         audit_pin_lock("Seoul mobile base")
+
+        mob_icon_flip = cdp.eval_js("""
+        (() => {
+          const dbg = window.__walklistDebug;
+          dbg.setSheetSnap('peek');
+          const peekSvg = document.querySelector('#btn-sheet-toggle svg[data-lucide]');
+          const peekIcon = peekSvg?.getAttribute('data-lucide');
+          const peekChildren = peekSvg?.children?.length || 0;
+          dbg.setSheetSnap('half');
+          const halfSvg = document.querySelector('#btn-sheet-toggle svg[data-lucide]');
+          const halfIcon = halfSvg?.getAttribute('data-lucide');
+          const halfChildren = halfSvg?.children?.length || 0;
+          return { peekIcon, peekChildren, halfIcon, halfChildren };
+        })()
+        """)
+        assert mob_icon_flip["peekIcon"] == "list" and mob_icon_flip["peekChildren"] > 0, f"Peek icon flip failed: {mob_icon_flip}"
+        assert mob_icon_flip["halfIcon"] == "map" and mob_icon_flip["halfChildren"] > 0, f"Half icon flip failed: {mob_icon_flip}"
+        print("[PASS] Mobile bottom-sheet toggle inline SVG switches 'list' <-> 'map' cleanly")
 
         mob_off = cdp.eval_js("""
         (async () => {
@@ -419,13 +467,15 @@ def run_checks():
           return {
             toast: { left: toast.left, top: toast.top, right: toast.right, bottom: toast.bottom },
             banner: { left: banner.left, top: banner.top, right: banner.right, bottom: banner.bottom },
-            panel: { left: panel.left, top: panel.top, right: panel.right, bottom: panel.bottom }
+            panel: { left: panel.left, top: panel.top, right: panel.right, bottom: panel.bottom },
+            errors: window.__e2eErrors || []
           };
         })()
         """)
         assert not rects_overlap(mob_off["toast"], mob_off["banner"]), f"Mobile toast overlaps layer-off banner: {mob_off}"
         assert mob_off["banner"]["bottom"] <= mob_off["panel"]["bottom"] + 1, f"Mobile layer-off banner clipped by sheet: {mob_off}"
-        print("[PASS] Mobile layer-off toast and standby banner have zero overlap and zero clipping")
+        assert not mob_off["errors"], f"Mobile uncaught JS errors: {mob_off['errors']}"
+        print("[PASS] Mobile layer-off toast and standby banner have zero overlap, zero clipping, and 0 JS errors")
 
     finally:
         cdp.close()
