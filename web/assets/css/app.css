@@ -654,7 +654,7 @@ a:focus-visible {
 
 .legend-item .dot.s { background: #0475F4; }
 .legend-item .dot.a { background: #03C75A; }
-.legend-item .dot.b { background: #34D399; }
+.legend-item .dot.b { background: #F59E0B; }
 .legend-item .dot.cd { background: #94A3B8; }
 
 .mobile-sheet-toggle-pill {
@@ -1088,7 +1088,7 @@ a:focus-visible {
 
 .grade-pill.grade-s { background: var(--nm-blue-tint); color: var(--nm-blue); }
 .grade-pill.grade-a { background: var(--nm-green-tint); color: var(--nm-green-dark); }
-.grade-pill.grade-b { background: #DCFCE7; color: #15803D; }
+.grade-pill.grade-b { background: #FEF3C7; color: #B45309; }
 .grade-pill.grade-c { background: #F3F4F6; color: #4B5563; }
 .grade-pill.grade-d { background: #F3F4F6; color: #6B7280; }
 
@@ -1331,7 +1331,7 @@ a:focus-visible {
 
 .detail-score-badge.grade-s { background: var(--nm-blue-tint); color: var(--nm-blue); }
 .detail-score-badge.grade-a { background: var(--nm-green-tint); color: var(--nm-green-dark); }
-.detail-score-badge.grade-b { background: #DCFCE7; color: #15803D; }
+.detail-score-badge.grade-b { background: #FEF3C7; color: #B45309; }
 .detail-score-badge.grade-c { background: #F3F4F6; color: #4B5563; }
 .detail-score-badge.grade-d { background: #F3F4F6; color: #6B7280; }
 
@@ -1718,9 +1718,9 @@ a:focus-visible {
 
 .grade-text-s { color: #0475F4; }
 .grade-text-a { color: #029E47; }
-.grade-text-b { color: #10B981; }
+.grade-text-b { color: #D97706; }
 .grade-text-c { color: #64748B; }
-.grade-text-d { color: #D97706; }
+.grade-text-d { color: #E11D48; }
 
 /* Nearby Popular Spots (Naver Local API / Quick Search Shortcuts) */
 .hotspots-list {
@@ -2212,10 +2212,10 @@ a:focus-visible {
 .walk-pin-marker.grade-a.tail-top::after { border-top-color: transparent; border-bottom-color: #03C75A; }
 .walk-pin-marker.grade-a .walk-pin-badge { background: #03C75A; }
 
-.walk-pin-marker.grade-b { border-color: #10B981; }
-.walk-pin-marker.grade-b::after { border-top-color: #10B981; }
-.walk-pin-marker.grade-b.tail-top::after { border-top-color: transparent; border-bottom-color: #10B981; }
-.walk-pin-marker.grade-b .walk-pin-badge { background: #10B981; }
+.walk-pin-marker.grade-b { border-color: #D97706; }
+.walk-pin-marker.grade-b::after { border-top-color: #D97706; }
+.walk-pin-marker.grade-b.tail-top::after { border-top-color: transparent; border-bottom-color: #D97706; }
+.walk-pin-marker.grade-b .walk-pin-badge { background: #D97706; }
 
 .walk-pin-marker.grade-c,
 .walk-pin-marker.grade-d { border-color: #64748B; }
@@ -2245,7 +2245,7 @@ a:focus-visible {
 }
 
 .walk-pin-marker.selected.grade-s { background: #0475F4; }
-.walk-pin-marker.selected.grade-b { background: #10B981; }
+.walk-pin-marker.selected.grade-b { background: #D97706; }
 .walk-pin-marker.selected.grade-c,
 .walk-pin-marker.selected.grade-d { background: #475569; }
 
