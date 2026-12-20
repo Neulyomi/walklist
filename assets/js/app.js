@@ -50,8 +50,10 @@
     sheetSnap: 'half',
     pcCollapsed: false,
     isSelectingFocus: false,
+    isFlyingRegion: false,
     pendingResearchRegion: null,
     lastTop5Ids: '',
+    lastTopIdsKey: '',
     topMarkers: [],
     contextMarkers: [],
     hoverMarker: null,
@@ -197,10 +199,62 @@
     return window.innerWidth >= 1100;
   }
 
-  function refreshIcons() {
-    if (window.lucide) {
-      window.lucide.createIcons();
-    }
+  // 21개 실제 사용 아이콘만 인라인 SVG로 경량화 (외부 1.2MB lucide CDN 의존성 완전 제거)
+  const LUCIDE_ICONS = {
+    'arrow-left-right': '<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
+    'chevron-left': '<path d="m15 18-6-6 6-6"/>',
+    'chevron-right': '<path d="m9 18 6-6-6-6"/>',
+    'coffee': '<path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/>',
+    'compass': '<path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/>',
+    'footprints': '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/>',
+    'layers': '<path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/>',
+    'list': '<path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/>',
+    'locate-fixed': '<line x1="2" x2="5" y1="12" y2="12"/><line x1="19" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="5"/><line x1="12" x2="12" y1="19" y2="22"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/>',
+    'map': '<path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/>',
+    'map-pin': '<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/>',
+    'minus': '<path d="M5 12h14"/>',
+    'navigation': '<polygon points="3 11 22 2 13 21 11 13 3 11"/>',
+    'plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
+    'rotate-cw': '<path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>',
+    'search': '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+    'share-2': '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/>',
+    'sliders-horizontal': '<line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/>',
+    'star': '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+    'trees': '<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z"/><path d="M7 16v6"/><path d="M13 19v3"/><path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"/>',
+    'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'
+  };
+
+  function refreshIcons(root = document) {
+    const scope = root && root.querySelectorAll ? root : document;
+    scope.querySelectorAll('[data-lucide]').forEach((el) => {
+      const name = el.getAttribute('data-lucide');
+      const inner = LUCIDE_ICONS[name];
+      if (!inner) return;
+      if (el.tagName.toLowerCase() === 'svg') {
+        if (el.dataset.renderedIcon !== name) {
+          el.innerHTML = inner;
+          el.dataset.renderedIcon = name;
+        }
+        return;
+      }
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('width', '20');
+      svg.setAttribute('height', '20');
+      svg.setAttribute('fill', 'none');
+      svg.setAttribute('stroke', 'currentColor');
+      svg.setAttribute('stroke-width', '2');
+      svg.setAttribute('stroke-linecap', 'round');
+      svg.setAttribute('stroke-linejoin', 'round');
+      svg.setAttribute('data-lucide', name);
+      svg.dataset.renderedIcon = name;
+      if (el.id) svg.id = el.id;
+      const cls = el.getAttribute('class');
+      svg.setAttribute('class', cls ? `lucide lucide-${name} ${cls}` : `lucide lucide-${name}`);
+      if (el.hasAttribute('aria-hidden')) svg.setAttribute('aria-hidden', el.getAttribute('aria-hidden'));
+      svg.innerHTML = inner;
+      el.replaceWith(svg);
+    });
   }
 
   /**
@@ -783,6 +837,7 @@
     syncMoodChipsUI();
 
     if (STATE.mapLoaded) {
+      STATE.lastTopIdsKey = '';
       pushMapData();
       if (options.autoFitMap !== false) flyToRegion(sidoCode);
     }
@@ -853,6 +908,7 @@
   function flyToRegion(sidoCode) {
     const meta = STATE.regionsIndex?.regions[sidoCode];
     if (!meta || !STATE.map || !STATE.mapLoaded) return;
+    STATE.isFlyingRegion = true;
     STATE.map.flyTo({
       center: meta.center,
       zoom: isDesktop() ? (meta.default_zoom || 12.2) : Math.max(11.4, (meta.default_zoom || 12.2) - 0.5),
@@ -885,6 +941,7 @@
     syncMoodChipsUI();
     Object.values(STATE.cachedRegions).forEach((g) => recalculateGeojson(g, cfg.weights));
 
+    STATE.lastTopIdsKey = '';
     pushMapData();
     renderStreetList();
     if (STATE.activeTab === 'compare') renderCompareList();
@@ -918,6 +975,7 @@
     const vis = STATE.walkLayerVisible ? 'visible' : 'none';
     const layerIds = [
       'walklist-polygons-fill',
+      'walklist-polygons-glow',
       'walklist-polygons-stroke',
       'walklist-minor-circles',
       'walklist-minor-labels'
@@ -1020,6 +1078,7 @@
       });
 
       STATE.map.on('moveend', () => {
+        STATE.isFlyingRegion = false;
         if (STATE.isSelectingFocus) {
           STATE.isSelectingFocus = false;
           renderTopMarkers(getFilteredFeatures().slice(0, 5));
@@ -1056,7 +1115,7 @@
       setupWalkLayers();
       pushMapData();
       if (!STATE.walkLayerVisible) {
-        ['walklist-polygons-fill', 'walklist-polygons-stroke', 'walklist-minor-circles', 'walklist-minor-labels']
+        ['walklist-polygons-fill', 'walklist-polygons-glow', 'walklist-polygons-stroke', 'walklist-minor-circles', 'walklist-minor-labels']
           .forEach((id) => STATE.map.getLayer(id) && STATE.map.setLayoutProperty(id, 'visibility', 'none'));
       }
       if (STATE.selectedId) updateSelectedMapVisuals(STATE.selectedId);
@@ -1114,10 +1173,37 @@
           'fill-color': FILL_COLOR,
           'fill-opacity': [
             'case',
-            SELECTED, 0.34,
-            HOVERED, 0.28,
-            IS_TOP5, 0.22,
-            ['match', ['get', 'grade'], 'S', 0.17, 'A', 0.15, 'B', 0.13, 0.08]
+            SELECTED, 0.28,
+            HOVERED, 0.22,
+            IS_TOP5, 0.17,
+            ['match', ['get', 'grade'], 'S', 0.13, 'A', 0.11, 'B', 0.10, 0.06]
+          ]
+        }
+      });
+    }
+
+    if (!STATE.map.getLayer('walklist-polygons-glow')) {
+      STATE.map.addLayer({
+        id: 'walklist-polygons-glow',
+        type: 'line',
+        source: 'walklist-source',
+        layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: {
+          'line-color': FILL_COLOR,
+          'line-width': [
+            'case',
+            SELECTED, 12,
+            HOVERED, 10,
+            IS_TOP5, 8,
+            5
+          ],
+          'line-blur': 5,
+          'line-opacity': [
+            'case',
+            SELECTED, 0.30,
+            HOVERED, 0.24,
+            IS_TOP5, 0.16,
+            0.08
           ]
         }
       });
@@ -1133,17 +1219,17 @@
           'line-color': STROKE_COLOR,
           'line-width': [
             'case',
-            SELECTED, 2.8,
-            HOVERED, 2.4,
-            IS_TOP5, 1.9,
-            1.1
+            SELECTED, 2.6,
+            HOVERED, 2.2,
+            IS_TOP5, 1.7,
+            1.0
           ],
           'line-opacity': [
             'case',
-            SELECTED, 0.96,
-            HOVERED, 0.94,
-            IS_TOP5, 0.85,
-            ['match', ['get', 'grade'], 'S', 0.72, 'A', 0.68, 'B', 0.62, 0.45]
+            SELECTED, 0.94,
+            HOVERED, 0.90,
+            IS_TOP5, 0.80,
+            ['match', ['get', 'grade'], 'S', 0.65, 'A', 0.60, 'B', 0.55, 0.42]
           ]
         }
       });
@@ -1317,7 +1403,9 @@
     if (!STATE.map || !STATE.mapLoaded || !STATE.walkLayerVisible) return;
 
     const topIds = new Set(top5Features.map((f) => f.properties.id));
-    if (STATE.currentGeojson?.features) {
+    const topIdsKey = `${STATE.currentRegion}|${STATE.activePreset}|${top5Features.map((f) => f.properties.id).join(',')}`;
+    if (STATE.currentGeojson?.features && topIdsKey !== STATE.lastTopIdsKey) {
+      STATE.lastTopIdsKey = topIdsKey;
       STATE.currentGeojson.features.forEach((f) => {
         f.properties.is_top5 = topIds.has(f.properties.id);
       });
@@ -1553,8 +1641,8 @@
     if (!STATE.currentGeojson?.features) return [];
     let features = [...STATE.currentGeojson.features];
 
-    // 1. 실제 UI에 가려지지 않은 가시 지도 캔버스 내 산책 구역만 필터링 (검색 시에는 시/도 전체)
-    if (STATE.map && STATE.mapLoaded && !STATE.searchQuery) {
+    // 1. 실제 UI에 가려지지 않은 가시 지도 캔버스 내 산책길만 필터링 (검색 시·지역 전환 비행 중에는 시/도 전체)
+    if (STATE.map && STATE.mapLoaded && !STATE.searchQuery && !STATE.isFlyingRegion) {
       const visBounds = getVisibleMapBounds();
       if (visBounds) {
         features = features.filter((f) => isFeatureInVisibleBounds(f, visBounds));
@@ -1674,7 +1762,7 @@
     const vibe = p.vibe || WalkEngine.calcVibe(p.density_dist_m);
     const walkMin = WalkEngine.estimateWalkMinutes(p.total_length_m);
     const spotsText = p.spots_per_100m ? `100m당 카페·가게 ${Number(p.spots_per_100m).toFixed(1)}곳` : '';
-    const carLabel = (p.car_control_label || '보행우선').split('(')[0].trim();
+    const carLabel = (p.car_control_label || '보행 우선').split('(')[0].trim();
 
     return `
       <article class="street-row${isSelected ? ' selected' : ''}" data-id="${p.id}">
@@ -2129,7 +2217,7 @@
             </div>
             <div class="spec-box">
               <span class="spec-label">차량 통행</span>
-              <span class="spec-value">${(p.car_control_label || '보행자우선').split('(')[0].trim()}</span>
+              <span class="spec-value">${(p.car_control_label || '보행 우선').split('(')[0].trim()}</span>
             </div>
           </div>
         </div>
