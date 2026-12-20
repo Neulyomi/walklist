@@ -2652,12 +2652,6 @@ dialog.formula-dialog::backdrop {
     color: var(--nm-text-1);
   }
 
-  .pc-brand-sub {
-    font-size: 0.72rem;
-    font-weight: 600;
-    color: var(--nm-text-3);
-  }
-
   .pc-green-search-box {
     display: flex;
     align-items: center;
