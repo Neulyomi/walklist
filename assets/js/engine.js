@@ -10,7 +10,7 @@ const PRESET_CONFIGS = {
     shortLabel: '전체 추천',
     icon: 'compass',
     weights: { env: 0.331, pop: 0.306, eve: 0.128, tra: 0.235 },
-    summary: '도보 33.1% · 밀도 30.6% · 교통 23.5% · 볼거리 12.8%'
+    summary: '도보 환경 33.1% · 인구밀도 30.6% · 대중교통 접근성 23.5% · 로컬 콘텐츠 12.8%'
   },
   healing: {
     id: 'healing',
@@ -18,7 +18,7 @@ const PRESET_CONFIGS = {
     shortLabel: '조용히 힐링',
     icon: 'trees',
     weights: { env: 0.250, pop: 0.525, eve: 0.065, tra: 0.160 },
-    summary: '쾌적밀도 52.5% · 도보 25.0% · 교통 16.0% · 볼거리 6.5%'
+    summary: '인구밀도 52.5% · 도보 환경 25.0% · 대중교통 접근성 16.0% · 로컬 콘텐츠 6.5%'
   },
   living: {
     id: 'living',
@@ -26,7 +26,7 @@ const PRESET_CONFIGS = {
     shortLabel: '편하게 마실',
     icon: 'footprints',
     weights: { env: 0.567, pop: 0.263, eve: 0.046, tra: 0.124 },
-    summary: '도보환경 56.7% · 밀도 26.3% · 교통 12.4% · 볼거리 4.6%'
+    summary: '도보 환경 56.7% · 인구밀도 26.3% · 대중교통 접근성 12.4% · 로컬 콘텐츠 4.6%'
   },
   culture: {
     id: 'culture',
@@ -34,7 +34,7 @@ const PRESET_CONFIGS = {
     shortLabel: '문화·놀거리',
     icon: 'coffee',
     weights: { env: 0.197, pop: 0.128, eve: 0.263, tra: 0.412 },
-    summary: '대중교통 41.2% · 볼거리 26.3% · 도보 19.7% · 밀도 12.8%'
+    summary: '대중교통 접근성 41.2% · 로컬 콘텐츠 26.3% · 도보 환경 19.7% · 인구밀도 12.8%'
   }
 };
 

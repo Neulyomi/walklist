@@ -24,7 +24,7 @@
   const SORT_SHORT_LABELS = {
     score_desc: '추천',
     pop_desc: '여유간격',
-    env_desc: '안심도보',
+    env_desc: '도보 환경',
     length_desc: '산책길이'
   };
 
@@ -2049,9 +2049,9 @@
 
     const metricDefs = [
       { key: 'env', name: '도보 환경' },
-      { key: 'pop', name: '쾌적 밀도' },
-      { key: 'eve', name: '볼거리·콘텐츠' },
-      { key: 'tra', name: '대중교통' }
+      { key: 'pop', name: '인구밀도' },
+      { key: 'eve', name: '로컬 콘텐츠' },
+      { key: 'tra', name: '대중교통 접근성' }
     ];
     const topWeightKey = metricDefs.reduce(
       (best, cur) => (ev.weights[cur.key] > ev.weights[best.key] ? cur : best),
