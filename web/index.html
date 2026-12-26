@@ -294,7 +294,7 @@
           <select id="sort-select" class="list-sort-select" aria-label="정렬 기준">
             <option value="score_desc">추천점수순</option>
             <option value="pop_desc">여유간격순</option>
-            <option value="env_desc">안심도보순</option>
+            <option value="env_desc">도보 환경순</option>
             <option value="length_desc">산책길이순</option>
           </select>
         </div>
@@ -401,7 +401,7 @@
             </div>
             <div class="formula-card">
               <div class="fc-head">
-                <strong>② 쾌적 밀도</strong>
+                <strong>② 인구밀도</strong>
                 <span class="fc-weight">기본 30.6%</span>
               </div>
               <p class="fc-summary">사람이 너무 붐비지도, 지나치게 한산하지도 않을 때 가장 높은 점수를 받아요.</p>
@@ -409,7 +409,7 @@
             </div>
             <div class="formula-card">
               <div class="fc-head">
-                <strong>③ 볼거리·콘텐츠</strong>
+                <strong>③ 로컬 콘텐츠</strong>
                 <span class="fc-weight">기본 12.8%</span>
               </div>
               <p class="fc-summary">걷는 동안 들를 만한 카페·가게와 행사가 적당히 이어질수록 가점을 받아요.</p>
@@ -417,7 +417,7 @@
             </div>
             <div class="formula-card">
               <div class="fc-head">
-                <strong>④ 대중교통</strong>
+                <strong>④ 대중교통 접근성</strong>
                 <span class="fc-weight">기본 23.5%</span>
               </div>
               <p class="fc-summary">지하철역이나 버스 정류장에서 가깝고 갈아탈 노선이 다양할수록 편해요.</p>
@@ -450,22 +450,22 @@
         </div>
 
         <div class="formula-section">
-          <h3>산책 타입별 가점 분포</h3>
-          <p class="formula-lead">오늘 걷고 싶은 분위기에 따라 중요한 기준이 달라져요. 통계청 인구 비율을 본뜬 가상 한국인 100만 명 데이터를 바탕으로, 산책 타입(프리셋)마다 4대 기준의 반영 비중을 다르게 잡았어요.</p>
-          <div class="table-scroll-wrap" role="region" aria-label="산책 타입별 가점 분포 표" tabindex="0">
+          <h3>디폴트 및 3종 프리셋 가점 분포</h3>
+          <p class="formula-lead">오늘 걷고 싶은 분위기에 따라 중요한 기준이 달라져요. 통계청 인구 비율을 본뜬 가상 한국인 100만 명 데이터를 바탕으로, 디폴트(전체 추천)와 3종 프리셋마다 4대 기준의 반영 비중을 다르게 잡았어요.</p>
+          <div class="table-scroll-wrap" role="region" aria-label="디폴트 및 3종 프리셋 가점 분포 표" tabindex="0">
             <table class="ahp-table tabular-nums">
               <thead>
                 <tr>
                   <th scope="col">산책 타입</th>
                   <th scope="col">도보 환경</th>
-                  <th scope="col">쾌적 밀도</th>
-                  <th scope="col">볼거리</th>
-                  <th scope="col">대중교통</th>
+                  <th scope="col">인구밀도</th>
+                  <th scope="col">로컬 콘텐츠</th>
+                  <th scope="col">대중교통 접근성</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>전체 추천</strong> <small class="table-sub">균형 기준</small></td>
+                  <td><strong>전체 추천</strong> <small class="table-sub">디폴트</small></td>
                   <td>33.1%</td>
                   <td>30.6%</td>
                   <td>12.8%</td>

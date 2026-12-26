@@ -44,8 +44,8 @@ def main():
 
     assert os.path.isfile(os.path.join(WEB_ROOT, 'index.html')), 'web/index.html missing'
     assert os.path.isfile(os.path.join(REPO_ROOT, '제안서', '박성범_WalkList_제안서.docx')), '제안서 docx missing'
-    assert os.path.isfile(os.path.join(REPO_ROOT, '제안서', '박성범_WalkList_제안서.md')), '제안서 md missing'
-    assert os.path.isdir(os.path.join(REPO_ROOT, '제안서', 'research')), '제안서/research missing'
+    assert os.path.isfile(os.path.join(REPO_ROOT, '제안서', '기타', '박성범_WalkList_제안서.md')) or os.path.isfile(os.path.join(REPO_ROOT, '제안서', '박성범_WalkList_제안서.md')), '제안서 md missing'
+    assert os.path.isdir(os.path.join(REPO_ROOT, '제안서', '기타', 'research')) or os.path.isdir(os.path.join(REPO_ROOT, '제안서', 'research')), '제안서 research missing'
 
     # 2. Index & 295 features check
     with open(os.path.join(REGIONS_DIR, 'index.json'), encoding='utf-8') as f:
